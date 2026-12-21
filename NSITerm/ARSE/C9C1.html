@@ -16,7 +16,7 @@
         <link rel="prev" href="../BDD/C8TP3.html">
       
       
-        <link rel="next" href="c11e.html">
+        <link rel="next" href="C9E1.html">
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
@@ -107,7 +107,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#nsi-terminale-protocoles-de-routage" class="md-skip">
+        <a href="#cours-protocoles-de-routage" class="md-skip">
           Aller au contenu
         </a>
       
@@ -3782,72 +3782,81 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#1-pourquoi-le-routage-est-il-necessaire" class="md-nav__link">
+  <a href="#0-activite-damorce" class="md-nav__link">
     <span class="md-ellipsis">
-      1. Pourquoi le routage est-il nécessaire ?
+      0. 🔎 Activité d'amorce
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#2-role-dun-protocole-de-routage" class="md-nav__link">
+  <a href="#1-le-routeur-relais-entre-les-reseaux" class="md-nav__link">
     <span class="md-ellipsis">
-      2. Rôle d’un protocole de routage
+      1. 🌐 Le routeur, relais entre les réseaux
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#3-table-de-routage-idee-essentielle" class="md-nav__link">
+  <a href="#2-la-table-de-routage" class="md-nav__link">
     <span class="md-ellipsis">
-      3. Table de routage (idée essentielle)
+      2. 🧭 La table de routage
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#4-le-protocole-rip-routing-information-protocol" class="md-nav__link">
+  <a href="#3-le-protocole-rip-compter-les-sauts" class="md-nav__link">
     <span class="md-ellipsis">
-      4. Le protocole RIP (Routing Information Protocol)
+      3. 🔢 Le protocole RIP : compter les sauts
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#5-le-protocole-ospf-open-shortest-path-first" class="md-nav__link">
+  <a href="#4-le-protocole-ospf-minimiser-le-cout" class="md-nav__link">
     <span class="md-ellipsis">
-      5. Le protocole OSPF (Open Shortest Path First)
+      4. 💰 Le protocole OSPF : minimiser le coût
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#6-comparaison-rip-ospf" class="md-nav__link">
+  <a href="#5-comparer-rip-et-ospf" class="md-nav__link">
     <span class="md-ellipsis">
-      6. Comparaison RIP / OSPF
+      5. ⚖️ Comparer RIP et OSPF
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#7-lien-avec-linformatique-sans-aller-plus-loin" class="md-nav__link">
+  <a href="#6-routage-et-chemins-une-premiere-idee-des-graphes" class="md-nav__link">
     <span class="md-ellipsis">
-      7. Lien avec l’informatique (sans aller plus loin)
+      6. 🕸️ Routage et chemins : une première idée des graphes
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#a-retenir-synthese" class="md-nav__link">
+  <a href="#7-synthese" class="md-nav__link">
     <span class="md-ellipsis">
-      À retenir (synthèse)
+      7. 🧠 Synthèse
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-pour-sentrainer" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. 📝 Pour s'entraîner
     </span>
   </a>
   
@@ -3869,7 +3878,7 @@
   
   
     <li class="md-nav__item">
-      <a href="c11e.html" class="md-nav__link">
+      <a href="C9E1.html" class="md-nav__link">
         
   
   
@@ -5827,107 +5836,454 @@
 
 
 
-<h1 id="nsi-terminale-protocoles-de-routage">NSI Terminale – Protocoles de routage<a class="headerlink" href="#nsi-terminale-protocoles-de-routage" title="Permanent link">⚓︎</a></h1>
-<h2 id="1-pourquoi-le-routage-est-il-necessaire">1. Pourquoi le routage est-il nécessaire ?<a class="headerlink" href="#1-pourquoi-le-routage-est-il-necessaire" title="Permanent link">⚓︎</a></h2>
-<p>Internet est constitué d’un très grand nombre de réseaux interconnectés.
-Un ordinateur ne peut pas envoyer directement un paquet à tous les autres :
-il envoie ses paquets à un <strong>routeur</strong>, chargé de les transmettre vers la bonne direction.</p>
-<p>👉 Lorsqu’il existe <strong>plusieurs chemins possibles</strong>, il faut une règle pour choisir.</p>
-<p>C’est le rôle des <strong>protocoles de routage</strong>.</p>
-<hr />
-<h2 id="2-role-dun-protocole-de-routage">2. Rôle d’un protocole de routage<a class="headerlink" href="#2-role-dun-protocole-de-routage" title="Permanent link">⚓︎</a></h2>
-<p>Un protocole de routage permet à un routeur de :
-- décider vers quel autre routeur transmettre un paquet ;
-- choisir un chemin jugé <em>optimal</em> selon un critère donné.</p>
-<p>⚠️ Un routeur :</p>
-<ul>
-<li>ne connaît pas tout Internet ;</li>
-<li>applique simplement des règles à partir de sa <strong>table de routage</strong>.</li>
-</ul>
-<hr />
-<h2 id="3-table-de-routage-idee-essentielle">3. Table de routage (idée essentielle)<a class="headerlink" href="#3-table-de-routage-idee-essentielle" title="Permanent link">⚓︎</a></h2>
-<p>Une table de routage contient des informations de la forme :</p>
-<ul>
-<li>réseau de destination</li>
-<li>prochain routeur à contacter</li>
-</ul>
-<p>Le routeur :</p>
-<ol>
-<li>reçoit un paquet ;</li>
-<li>consulte sa table de routage ;</li>
-<li>transmet le paquet vers le routeur indiqué.</li>
-</ol>
-<p>👉 Le protocole de routage détermine <strong>comment ces choix sont faits</strong>.</p>
-<hr />
-<h2 id="4-le-protocole-rip-routing-information-protocol">4. Le protocole RIP (Routing Information Protocol)<a class="headerlink" href="#4-le-protocole-rip-routing-information-protocol" title="Permanent link">⚓︎</a></h2>
-<h3 id="principe">Principe<a class="headerlink" href="#principe" title="Permanent link">⚓︎</a></h3>
-<p>RIP choisit le chemin comportant le <strong>moins de routeurs intermédiaires</strong>.</p>
-<ul>
-<li>Chaque liaison compte pour <strong>1 saut</strong></li>
-<li>Le chemin retenu est celui avec le <strong>nombre minimal de sauts</strong>.</li>
-</ul>
-<h3 id="avantages">Avantages<a class="headerlink" href="#avantages" title="Permanent link">⚓︎</a></h3>
-<ul>
-<li>Simple à comprendre</li>
-<li>Simple à mettre en œuvre</li>
-</ul>
-<h3 id="limites">Limites<a class="headerlink" href="#limites" title="Permanent link">⚓︎</a></h3>
-<p>Ne tient pas compte :</p>
-<ul>
-<li>de la vitesse des liaisons</li>
-<li>de leur fiabilité</li>
-<li>de leur saturation</li>
-</ul>
-<p>Le chemin le plus court n’est pas toujours le meilleur</p>
-<hr />
-<h2 id="5-le-protocole-ospf-open-shortest-path-first">5. Le protocole OSPF (Open Shortest Path First)<a class="headerlink" href="#5-le-protocole-ospf-open-shortest-path-first" title="Permanent link">⚓︎</a></h2>
-<h3 id="principe_1">Principe<a class="headerlink" href="#principe_1" title="Permanent link">⚓︎</a></h3>
-<p>Avec OSPF, chaque liaison possède un <strong>coût</strong>.</p>
-<p>Le routeur choisit le chemin dont le <strong>coût total est le plus faible</strong>.</p>
-<p>Le coût peut représenter :</p>
-<ul>
-<li>le temps de transmission</li>
-<li>la qualité de la liaison</li>
-<li>la capacité du lien</li>
-</ul>
-<h3 id="avantages_1">Avantages<a class="headerlink" href="#avantages_1" title="Permanent link">⚓︎</a></h3>
-<ul>
-<li>Choix plus réaliste du chemin</li>
-<li>Adapté aux réseaux complexes</li>
-</ul>
-<hr />
-<h2 id="6-comparaison-rip-ospf">6. Comparaison RIP / OSPF<a class="headerlink" href="#6-comparaison-rip-ospf" title="Permanent link">⚓︎</a></h2>
+<h1 id="cours-protocoles-de-routage">📖 Cours Protocoles de routage<a class="headerlink" href="#cours-protocoles-de-routage" title="Permanent link">⚓︎</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Programme</p>
 <table>
 <thead>
 <tr>
-<th>Protocole</th>
-<th>Critère de choix</th>
+<th>Contenus</th>
+<th>Capacités attendues</th>
+<th>Commentaires</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>RIP</td>
-<td>Nombre de routeurs traversés</td>
-</tr>
-<tr>
-<td>OSPF</td>
-<td>Coût total du chemin</td>
+<td>Protocoles de routage.</td>
+<td>Identifier, suivant le protocole de routage utilisé, la route empruntée par un paquet.</td>
+<td>En mode débranché, les tables de routage étant données, on se réfère au nombre de sauts (protocole RIP) ou au coût des routes (protocole OSPF). Le lien avec les algorithmes de recherche de chemin sur un graphe est mis en évidence.</td>
 </tr>
 </tbody>
 </table>
-<p>➡️ Le choix du « meilleur chemin » dépend du <strong>critère utilisé</strong>.</p>
-<hr />
-<h2 id="7-lien-avec-linformatique-sans-aller-plus-loin">7. Lien avec l’informatique (sans aller plus loin)<a class="headerlink" href="#7-lien-avec-linformatique-sans-aller-plus-loin" title="Permanent link">⚓︎</a></h2>
-<p>Choisir un chemin dans un réseau revient à résoudre un <strong>problème de recherche de chemin optimal</strong>.</p>
-<p>Ce problème sera étudié plus tard à l’aide de représentations et d’algorithmes adaptés.</p>
-<hr />
-<h2 id="a-retenir-synthese">À retenir (synthèse)<a class="headerlink" href="#a-retenir-synthese" title="Permanent link">⚓︎</a></h2>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">À la fin de ce chapitre, je sais…</p>
+<ol>
+<li><strong>Expliquer</strong> le rôle d'un routeur et le principe d'un acheminement saut par saut.</li>
+<li><strong>Lire</strong> une table de routage pour <strong>identifier</strong> la route empruntée par un paquet.</li>
+<li><strong>Distinguer</strong> la table de routage, consultée pour chaque paquet, du protocole de routage, qui la remplit.</li>
+<li><strong>Déterminer</strong> une route et <strong>compléter</strong> une table de routage avec le protocole RIP (nombre de sauts).</li>
+<li><strong>Calculer</strong> le coût d'une liaison à partir de son débit, et retrouver un débit à partir d'un coût.</li>
+<li><strong>Déterminer</strong> une route et son coût avec le protocole OSPF.</li>
+<li><strong>Comparer</strong> les routes choisies par RIP et par OSPF, y compris après une panne.</li>
+<li><strong>Représenter</strong> un réseau de routeurs par des points et des liaisons, et <strong>reconnaître</strong> dans le choix d'une route la recherche d'un plus court chemin.</li>
+</ol>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Rappel : ce qui a été vu en Première</p>
 <ul>
-<li>Un protocole de routage permet de choisir un chemin pour acheminer des paquets.</li>
-<li>RIP utilise le nombre de routeurs traversés.</li>
-<li>OSPF utilise un coût associé aux liaisons.</li>
-<li>Le meilleur chemin dépend du critère choisi.</li>
+<li>Les données circulent sur un réseau découpées en <strong>paquets</strong> ; chaque paquet porte l'adresse IP de sa destination.</li>
+<li>Une adresse IPv4 compte 4 octets, notés <code>a.b.c.d</code>. La notation <code>a.b.c.d/n</code> (notation CIDR) indique que les <span class="arithmatex">\(n\)</span> premiers bits forment la <strong>partie réseau</strong> et les suivants la <strong>partie machine</strong>.</li>
+<li>Les machines d'un même <strong>réseau local</strong> ont la même partie réseau. Elles sont reliées par un <strong>commutateur</strong> (<em>switch</em>) et communiquent directement.</li>
 </ul>
+</div>
+<h2 id="0-activite-damorce">0. 🔎 Activité d'amorce<a class="headerlink" href="#0-activite-damorce" title="Permanent link">⚓︎</a></h2>
+<p><img alt="Cinq routeurs A, B, C, D et E. Le réseau local L1 est relié au routeur A, le réseau local L2 au routeur E. Liaisons et débits : A–B 10 Mbit/s, A–C 100 Mbit/s, B–C 10 Mbit/s, B–E 100 Mbit/s, C–D 100 Mbit/s, D–E 1 Gbit/s." src="img/reseau_cinq_routeurs_debits.svg" /></p>
+<div class="admonition question">
+<p class="admonition-title">À faire</p>
+<p>Une machine du réseau L1 envoie un paquet à une machine du réseau L2.</p>
+<ol>
+<li>Donner tous les chemins possibles de A à E qui ne passent pas deux fois par le même routeur.</li>
+<li>Quel chemin traverse le moins de routeurs ?</li>
+<li>Quel chemin vous paraît le plus rapide ? Justifier à l'aide des débits.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Ce qu'il faut en retenir</summary>
+<ol>
+<li>Il y a quatre chemins : A → B → E, A → C → D → E, A → C → B → E et A → B → C → D → E.</li>
+<li>A → B → E : il ne compte que deux liaisons entre routeurs.</li>
+<li>A → C → D → E : il est plus long, mais toutes ses liaisons ont un débit d'au moins 100 Mbit/s, alors que A → B → E emprunte la liaison A–B à 10 Mbit/s.</li>
+</ol>
+<p>👉 Entre deux réseaux, il existe souvent plusieurs chemins, et le « meilleur » dépend du critère choisi : c'est ce qui distingue les deux protocoles de ce chapitre.</p>
+</details>
+<h2 id="1-le-routeur-relais-entre-les-reseaux">1. 🌐 Le routeur, relais entre les réseaux<a class="headerlink" href="#1-le-routeur-relais-entre-les-reseaux" title="Permanent link">⚓︎</a></h2>
+<p>Quand une machine envoie un paquet, elle compare la partie réseau de l'adresse de destination à la sienne.</p>
+<ul>
+<li><strong>Même réseau</strong> : le paquet est livré directement à la machine destinataire, par l'intermédiaire du commutateur.</li>
+<li><strong>Réseau différent</strong> : le paquet est envoyé à la <strong>passerelle par défaut</strong> de la machine, c'est-à-dire au routeur de son réseau local.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Définition : routeur</p>
+<p>Un <strong>routeur</strong> est une machine qui possède plusieurs <strong>interfaces réseau</strong>, chacune reliée à un réseau différent, et qui relaie les paquets d'un réseau à un autre. Chaque interface a sa propre adresse IP, qui appartient au réseau auquel elle est reliée.</p>
+</div>
+<p>Internet est un <strong>réseau de réseaux</strong> : des millions de réseaux locaux reliés entre eux par des routeurs. Un paquet traverse en général plusieurs routeurs avant d'arriver à destination.</p>
+<div class="admonition note">
+<p class="admonition-title">Définition : saut</p>
+<p>Le passage d'un paquet d'un routeur au routeur suivant s'appelle un <strong>saut</strong>. Le routeur suivant est aussi appelé <strong>prochain saut</strong>.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Attention : un routeur ne connaît pas le chemin complet</p>
+<p>Pour chaque paquet, un routeur décide seulement <strong>à quel routeur voisin le transmettre</strong>. Le chemin complet n'est écrit nulle part : il résulte de la suite des décisions prises par chaque routeur traversé.</p>
+</div>
+<h2 id="2-la-table-de-routage">2. 🧭 La table de routage<a class="headerlink" href="#2-la-table-de-routage" title="Permanent link">⚓︎</a></h2>
+<p>Pour choisir le routeur voisin auquel transmettre un paquet, chaque routeur consulte sa <strong>table de routage</strong>.</p>
+<div class="admonition note">
+<p class="admonition-title">Définition : table de routage</p>
+<p>La table de routage d'un routeur contient une ligne par réseau de destination connu, avec :</p>
+<ul>
+<li>la <strong>destination</strong> : l'adresse d'un réseau, en notation CIDR ;</li>
+<li>la <strong>passerelle</strong> : l'adresse IP du routeur voisin à qui transmettre le paquet, ou l'indication que le réseau est <strong>directement relié</strong> au routeur ;</li>
+<li>l'<strong>interface</strong> de sortie du routeur ;</li>
+<li>la <strong>métrique</strong> : une mesure de la « distance » jusqu'à ce réseau. Elle dépend du protocole utilisé (sections 3 et 4).</li>
+</ul>
+</div>
+<p>On considère le réseau ci-dessous. Les adresses des réseaux sont écrites sur les liaisons, et le dernier octet de l'adresse de chaque interface est écrit près du routeur concerné : par exemple, l'interface de A reliée à B a l'adresse 10.0.1.1, et celle de B reliée à A a l'adresse 10.0.1.2.</p>
+<p><img alt="Le même réseau de cinq routeurs, avec les adresses. L1 : 192.168.1.0/24, relié à A par l'interface .254. L2 : 192.168.2.0/24, relié à E par l'interface .254. Réseaux des liaisons : A–B 10.0.1.0/24 (A .1, B .2), A–C 10.0.2.0/24 (A .1, C .2), B–C 10.0.3.0/24 (B .1, C .2), B–E 10.0.4.0/24 (B .1, E .2), C–D 10.0.5.0/24 (C .1, D .2), D–E 10.0.6.0/24 (D .1, E .2)." src="img/reseau_cinq_routeurs_adresses.svg" /></p>
+<p>Voici un extrait de la table de routage du routeur A. Son interface <code>eth0</code> est reliée à L1, <code>eth1</code> à B et <code>eth2</code> à C.</p>
+<table>
+<thead>
+<tr>
+<th>Destination</th>
+<th>Passerelle</th>
+<th>Interface</th>
+<th>Métrique</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>192.168.1.0/24</td>
+<td>directement relié</td>
+<td>eth0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>10.0.1.0/24</td>
+<td>directement relié</td>
+<td>eth1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>10.0.2.0/24</td>
+<td>directement relié</td>
+<td>eth2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>192.168.2.0/24</td>
+<td>10.0.1.2</td>
+<td>eth1</td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>La dernière ligne se lit : « pour atteindre le réseau 192.168.2.0/24, transmettre le paquet à la machine 10.0.1.2, par l'interface <code>eth1</code> ». L'adresse 10.0.1.2 appartient au réseau de la liaison A–B : c'est le routeur B.</p>
+<div class="admonition example">
+<p class="admonition-title">Exemple : suivre un paquet de L1 vers L2</p>
+<p>La machine 192.168.1.10 envoie un paquet à la machine 192.168.2.20. On dispose des extraits suivants.</p>
+<table>
+<thead>
+<tr>
+<th>Routeur</th>
+<th>Destination</th>
+<th>Passerelle</th>
+<th>Interface</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>192.168.2.0/24</td>
+<td>10.0.1.2</td>
+<td>eth1</td>
+</tr>
+<tr>
+<td>B</td>
+<td>192.168.2.0/24</td>
+<td>10.0.4.2</td>
+<td>eth2</td>
+</tr>
+<tr>
+<td>E</td>
+<td>192.168.2.0/24</td>
+<td>directement relié</td>
+<td>eth2</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Les deux adresses n'ont pas la même partie réseau (192.168.1 et 192.168.2, avec /24) : la machine envoie le paquet à sa passerelle par défaut, l'interface 192.168.1.254 du routeur A.</li>
+<li>A trouve la ligne 192.168.2.0/24 : il transmet le paquet à 10.0.1.2, c'est-à-dire à B.</li>
+<li>B transmet le paquet à 10.0.4.2. Cette adresse appartient au réseau 10.0.4.0/24 de la liaison B–E : c'est le routeur E.</li>
+<li>Le réseau 192.168.2.0/24 est directement relié à E, qui livre le paquet à la machine 192.168.2.20.</li>
+</ol>
+<p>La route empruntée est donc <strong>A → B → E</strong>.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Méthode : identifier la route empruntée par un paquet</p>
+<ol>
+<li>Déterminer le réseau de destination, en gardant les <span class="arithmatex">\(n\)</span> premiers bits de l'adresse (avec /24 : les trois premiers octets).</li>
+<li>Dans la table du routeur courant, trouver la ligne de ce réseau.</li>
+<li>Identifier le routeur qui porte l'adresse de la passerelle : c'est celui dont une interface appartient au même réseau de liaison.</li>
+<li>Recommencer avec ce routeur, jusqu'à la ligne « directement relié ».</li>
+</ol>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Définition : route par défaut</p>
+<p>Une table contient souvent une <strong>route par défaut</strong>, notée <code>0.0.0.0/0</code>, <code>default</code> ou « autre » selon les documents. Elle est utilisée quand aucune autre ligne ne correspond à la destination, par exemple pour envoyer vers Internet tout ce qui ne concerne pas le réseau de l'entreprise.</p>
+</div>
+<details class="info">
+<summary>Hors programme : quand plusieurs lignes correspondent</summary>
+<p>Une adresse peut appartenir à plusieurs réseaux de la table, par exemple à 172.16.0.0/16 et à 172.16.0.0/25. Le routeur choisit alors la ligne la plus précise, celle dont la partie réseau est la plus longue (ici /25). La route par défaut, avec /0, est la moins précise de toutes : elle ne sert qu'en dernier recours.</p>
+</details>
+<p>Qui remplit ces tables ? Les lignes « directement relié » sont connues du routeur dès qu'il est branché. Pour les autres, il y a deux possibilités :</p>
+<ul>
+<li>le <strong>routage statique</strong> : un administrateur écrit chaque ligne à la main. C'est envisageable pour un très petit réseau, mais la table ne s'adapte pas seule à une panne ;</li>
+<li>le <strong>routage dynamique</strong> : les routeurs échangent des informations et remplissent eux-mêmes leurs tables, en suivant un <strong>protocole de routage</strong>. Les tables se mettent à jour quand le réseau change.</li>
+</ul>
+<div class="admonition danger">
+<p class="admonition-title">À ne pas confondre : table de routage et protocole de routage</p>
+<ul>
+<li>La <strong>table de routage</strong> est consultée par le routeur <strong>pour chaque paquet</strong> : elle lui indique à quel voisin le transmettre.</li>
+<li>Le <strong>protocole de routage</strong> fixe les <strong>règles d'échange entre routeurs</strong> qui permettent de <strong>remplir</strong> les tables, et le critère (la métrique) qui désigne la meilleure route.</li>
+</ul>
+<p>Un protocole de routage ne transporte donc pas les paquets de données : il prépare les tables qui servent à les acheminer.</p>
+</div>
+<h2 id="3-le-protocole-rip-compter-les-sauts">3. 🔢 Le protocole RIP : compter les sauts<a class="headerlink" href="#3-le-protocole-rip-compter-les-sauts" title="Permanent link">⚓︎</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Définition : protocole RIP</p>
+<p>Avec le protocole <strong>RIP</strong> (<em>Routing Information Protocol</em>), la métrique est le <strong>nombre de sauts</strong> jusqu'au réseau de destination. Chaque routeur envoie régulièrement à ses <strong>voisins</strong> la liste des réseaux qu'il connaît, avec leur distance. Il ne connaît du reste du réseau que ce que ses voisins lui annoncent.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Attention : comment compter les sauts</p>
+<p>Dans ce cours, un réseau <strong>directement relié</strong> au routeur est à la distance 0, un réseau relié à un routeur voisin est à la distance 1, et ainsi de suite : la distance est le nombre de routeurs à traverser après le routeur considéré.</p>
+<p>Les sujets d'examen formulent cette métrique de plusieurs façons : « nombre de sauts », « nombre de routeurs traversés », « distance ». Certains comptent aussi le routeur de départ, ce qui ajoute 1 à toutes les distances. Avant de répondre, il faut lire la convention de l'énoncé et la vérifier sur les lignes déjà remplies de la table.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Règle de mise à jour de RIP</p>
+<p>Quand un routeur X reçoit de son voisin V l'annonce « je connais le réseau N à la distance <span class="arithmatex">\(d\)</span> », il peut atteindre N en passant par V à la distance <span class="arithmatex">\(d + 1\)</span>.</p>
+<ul>
+<li>Si N est absent de sa table, X ajoute la ligne : destination N, passerelle V, distance <span class="arithmatex">\(d + 1\)</span>.</li>
+<li>Si N est déjà présent avec une distance plus grande que <span class="arithmatex">\(d + 1\)</span>, X remplace la ligne.</li>
+<li>Sinon, X ne change rien.</li>
+</ul>
+</div>
+<div class="admonition example">
+<p class="admonition-title">Exemple : comment les routeurs apprennent la route vers L2</p>
+<p>On reprend le réseau de la section 2, en suivant seulement la destination L2. Au départ, seul E connaît L2, directement relié. Chaque ligne du tableau donne la distance connue de chaque routeur, et le voisin par lequel il passe, après un échange de plus.</p>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>A</th>
+<th>B</th>
+<th>C</th>
+<th>D</th>
+<th>E</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Au départ</td>
+<td>inconnu</td>
+<td>inconnu</td>
+<td>inconnu</td>
+<td>inconnu</td>
+<td>0 (direct)</td>
+</tr>
+<tr>
+<td>Après un premier échange</td>
+<td>inconnu</td>
+<td>1 (par E)</td>
+<td>inconnu</td>
+<td>1 (par E)</td>
+<td>0 (direct)</td>
+</tr>
+<tr>
+<td>Après un deuxième échange</td>
+<td>2 (par B)</td>
+<td>1 (par E)</td>
+<td>2 (par B)</td>
+<td>1 (par E)</td>
+<td>0 (direct)</td>
+</tr>
+<tr>
+<td>Après un troisième échange</td>
+<td>2 (par B)</td>
+<td>1 (par E)</td>
+<td>2 (par B)</td>
+<td>1 (par E)</td>
+<td>0 (direct)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Au deuxième échange, C reçoit la distance 1 de B <strong>et</strong> de D : les deux routes valent 2 sauts. Il garde la première annonce reçue. Les deux tables sont correctes au sens de RIP.</li>
+<li>Au troisième échange, A reçoit de C la distance 2, soit 3 sauts en passant par C : c'est plus que les 2 sauts par B, donc A ne change rien. Plus aucune table ne change : on dit que le routage a <strong>convergé</strong>.</li>
+</ul>
+<p>Avec RIP, un paquet de L1 vers L2 suit donc la route <strong>A → B → E</strong>, en 2 sauts.</p>
+</div>
+<p><strong>Et en cas de panne ?</strong> Si la liaison B–E est coupée, B ne reçoit plus d'annonce de E. Sa route vers L2 finit par être supprimée, et de nouveaux échanges reconstruisent les tables. La route de L1 vers L2 devient <strong>A → C → D → E</strong>, en 3 sauts.</p>
+<details class="info">
+<summary>Pour aller plus loin : les limites pratiques de RIP</summary>
+<ul>
+<li>Les annonces sont envoyées toutes les 30 secondes environ. Une route qui n'est plus annoncée n'est supprimée qu'au bout de plusieurs minutes : RIP réagit lentement aux pannes.</li>
+<li>La distance 16 signifie « inaccessible » : RIP ne convient qu'à des réseaux où l'on traverse au plus 15 routeurs.</li>
+<li>Chaque routeur envoie sa table entière, même si rien n'a changé, ce qui charge le réseau.</li>
+</ul>
+<p>RIP est donc réservé aux petits réseaux. La règle de mise à jour qu'il applique vient de l'algorithme de Bellman-Ford.</p>
+</details>
+<p>RIP a une limite de fond : <strong>il ignore le débit des liaisons</strong>. Dans l'activité d'amorce, la route A → B → E est la plus courte en sauts, mais elle emprunte la liaison A–B, dix fois plus lente que les autres.</p>
+<h2 id="4-le-protocole-ospf-minimiser-le-cout">4. 💰 Le protocole OSPF : minimiser le coût<a class="headerlink" href="#4-le-protocole-ospf-minimiser-le-cout" title="Permanent link">⚓︎</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Définition : protocole OSPF</p>
+<p>Avec le protocole <strong>OSPF</strong> (<em>Open Shortest Path First</em>), chaque liaison a un <strong>coût</strong>, et la métrique d'une route est la <strong>somme des coûts</strong> des liaisons traversées. Les routeurs se transmettent l'état de toutes les liaisons : chaque routeur connaît la <strong>carte complète</strong> du réseau et calcule lui-même les routes de coût minimal.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Coût d'une liaison</p>
+<p>Le coût d'une liaison est <strong>inversement proportionnel à son débit</strong> <span class="arithmatex">\(d\)</span>, exprimé en bit/s :</p>
+<div class="arithmatex">\[\text{coût} = \frac{10^8}{d}\]</div>
+<p>Plus le débit est élevé, plus le coût est faible. Par convention, la liaison entre un routeur et un réseau qui lui est directement relié a un coût nul.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Attention : la constante de la formule dépend du document</p>
+<p>On rencontre <span class="arithmatex">\(\dfrac{10^8}{d}\)</span>, <span class="arithmatex">\(\dfrac{10^9}{d}\)</span> ou <span class="arithmatex">\(\dfrac{10^{10}}{d}\)</span> selon les sujets, et parfois seulement « le coût est inversement proportionnel au débit ». On utilise toujours la formule de l'énoncé.</p>
+<p>Changer la constante multiplie tous les coûts par un même nombre : les routes choisies ne changent pas, seules les valeurs des coûts changent.</p>
+<p>Le débit doit être converti en bit/s : <span class="arithmatex">\(1~\text{kbit/s} = 10^3~\text{bit/s}\)</span>, <span class="arithmatex">\(1~\text{Mbit/s} = 10^6~\text{bit/s}\)</span>, <span class="arithmatex">\(1~\text{Gbit/s} = 10^9~\text{bit/s}\)</span>.</p>
+</div>
+<div class="admonition example">
+<p class="admonition-title">Exemple : la route OSPF de L1 vers L2</p>
+<p>On reprend le réseau de l'activité d'amorce. Coûts des liaisons, avec <span class="arithmatex">\(\text{coût} = \dfrac{10^8}{d}\)</span> :</p>
+<table>
+<thead>
+<tr>
+<th>Liaison</th>
+<th>Débit</th>
+<th>Débit en bit/s</th>
+<th>Coût</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A–B et B–C</td>
+<td>10 Mbit/s</td>
+<td><span class="arithmatex">\(10^7\)</span></td>
+<td><span class="arithmatex">\(\dfrac{10^8}{10^7} = 10\)</span></td>
+</tr>
+<tr>
+<td>A–C, B–E et C–D</td>
+<td>100 Mbit/s</td>
+<td><span class="arithmatex">\(10^8\)</span></td>
+<td><span class="arithmatex">\(\dfrac{10^8}{10^8} = 1\)</span></td>
+</tr>
+<tr>
+<td>D–E</td>
+<td>1 Gbit/s</td>
+<td><span class="arithmatex">\(10^9\)</span></td>
+<td><span class="arithmatex">\(\dfrac{10^8}{10^9} = 0{,}1\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Coûts des chemins de A à E :</p>
+<table>
+<thead>
+<tr>
+<th>Chemin</th>
+<th>Calcul</th>
+<th>Coût</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A → B → E</td>
+<td><span class="arithmatex">\(10 + 1\)</span></td>
+<td>11</td>
+</tr>
+<tr>
+<td>A → C → D → E</td>
+<td><span class="arithmatex">\(1 + 1 + 0{,}1\)</span></td>
+<td>2,1</td>
+</tr>
+<tr>
+<td>A → C → B → E</td>
+<td><span class="arithmatex">\(1 + 10 + 1\)</span></td>
+<td>12</td>
+</tr>
+<tr>
+<td>A → B → C → D → E</td>
+<td><span class="arithmatex">\(10 + 10 + 1 + 0{,}1\)</span></td>
+<td>21,1</td>
+</tr>
+</tbody>
+</table>
+<p>Avec OSPF, un paquet de L1 vers L2 suit donc la route <strong>A → C → D → E</strong>, de coût 2,1. RIP choisissait A → B → E : les deux protocoles ne donnent pas la même route.</p>
+<p>Si la liaison C–D tombe en panne, il reste A → B → E (coût 11) et A → C → B → E (coût 12) : OSPF choisit alors A → B → E.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Méthode : retrouver un débit à partir d'un coût</p>
+<p>On inverse la formule : <span class="arithmatex">\(d = \dfrac{10^8}{\text{coût}}\)</span>. Par exemple, une liaison de coût 0,1 a un débit <span class="arithmatex">\(d = \dfrac{10^8}{0{,}1} = 10^9~\text{bit/s}\)</span>, soit 1 Gbit/s.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Méthode : trouver la route OSPF à la main</p>
+<p>Sur un petit réseau, on liste les chemins qui ne passent pas deux fois par le même routeur et on calcule leur coût, comme ci-dessus. On écarte tout de suite un chemin dès que son coût partiel dépasse le coût d'un chemin complet déjà trouvé.</p>
+<p>Sur un réseau plus grand, la liste des chemins devient trop longue : les routeurs utilisent un algorithme de recherche de plus court chemin (section 6), dont on verra des exemples au chapitre XIII.</p>
+</div>
+<h2 id="5-comparer-rip-et-ospf">5. ⚖️ Comparer RIP et OSPF<a class="headerlink" href="#5-comparer-rip-et-ospf" title="Permanent link">⚓︎</a></h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>RIP</th>
+<th>OSPF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Métrique</td>
+<td>nombre de sauts</td>
+<td>somme des coûts des liaisons</td>
+</tr>
+<tr>
+<td>Prise en compte du débit</td>
+<td>non</td>
+<td>oui, le coût est inversement proportionnel au débit</td>
+</tr>
+<tr>
+<td>Ce que connaît un routeur</td>
+<td>les distances annoncées par ses voisins</td>
+<td>la carte complète du réseau</td>
+</tr>
+<tr>
+<td>Après une panne</td>
+<td>les tables se reconstruisent lentement, échange après échange</td>
+<td>chaque routeur recalcule rapidement ses routes</td>
+</tr>
+<tr>
+<td>Usage</td>
+<td>petits réseaux</td>
+<td>réseaux d'entreprises et d'opérateurs</td>
+</tr>
+</tbody>
+</table>
+<p>Sur un même réseau, les deux protocoles peuvent choisir des routes différentes : RIP privilégie la route qui traverse le moins de routeurs, OSPF celle dont les liaisons ont les meilleurs débits.</p>
+<h2 id="6-routage-et-chemins-une-premiere-idee-des-graphes">6. 🕸️ Routage et chemins : une première idée des graphes<a class="headerlink" href="#6-routage-et-chemins-une-premiere-idee-des-graphes" title="Permanent link">⚓︎</a></h2>
+<p>On peut oublier le matériel et ne garder du réseau que des points et des liaisons : chaque routeur devient un <strong>sommet</strong>, chaque liaison entre deux routeurs une <strong>arête</strong>, et l'on écrit sur chaque arête un <strong>poids</strong>, ici le coût OSPF de la liaison. Ce schéma s'appelle un <strong>graphe</strong> ; ce vocabulaire sera repris et approfondi au chapitre XIII.</p>
+<p><img alt="Le graphe pondéré du réseau de l'activité d'amorce : sommets A, B, C, D et E ; arêtes A–B de poids 10, A–C de poids 1, B–C de poids 10, B–E de poids 1, C–D de poids 1, D–E de poids 0,1." src="img/graphe_pondere_cinq_routeurs.svg" /></p>
+<p>Les deux protocoles résolvent alors le même problème, avec deux mesures différentes :</p>
+<ul>
+<li><strong>RIP</strong> cherche un chemin qui comporte le <strong>moins d'arêtes</strong> possible : de A à E, c'est A – B – E, avec 2 arêtes ;</li>
+<li><strong>OSPF</strong> cherche un chemin dont la <strong>somme des poids</strong> est la plus petite possible : de A à E, c'est A – C – D – E, de poids total 2,1.</li>
+</ul>
+<p>Choisir une route revient donc à chercher un <strong>plus court chemin dans un graphe</strong>, au sens du nombre d'arêtes ou au sens des poids.</p>
+<details class="info">
+<summary>Vers les graphes (chapitre XIII)</summary>
+<p>Au chapitre XIII, on verra des algorithmes qui trouvent ces plus courts chemins sans énumérer tous les chemins, et l'on reviendra sur ce réseau.</p>
+</details>
+<h2 id="7-synthese">7. 🧠 Synthèse<a class="headerlink" href="#7-synthese" title="Permanent link">⚓︎</a></h2>
+<div class="admonition abstract">
+<p class="admonition-title">À retenir</p>
+<ul>
+<li>Un routeur relie plusieurs réseaux. Pour chaque paquet, il choisit seulement le <strong>prochain saut</strong>, en consultant sa <strong>table de routage</strong>.</li>
+<li>Une ligne de table de routage indique une destination, une passerelle (ou « directement relié »), une interface et une métrique.</li>
+<li>Pour identifier la route d'un paquet, on suit les tables de routeur en routeur, jusqu'à celui qui est directement relié au réseau de destination.</li>
+<li>Un <strong>protocole de routage</strong> remplit les tables par des échanges entre routeurs et fixe la métrique.</li>
+<li><strong>RIP</strong> : métrique = <strong>nombre de sauts</strong> ; chaque routeur ne connaît que ce que lui annoncent ses voisins.</li>
+<li><strong>OSPF</strong> : métrique = <strong>somme des coûts</strong> des liaisons, avec un coût inversement proportionnel au débit (par exemple <span class="arithmatex">\(\dfrac{10^8}{d}\)</span>, <span class="arithmatex">\(d\)</span> en bit/s) ; chaque routeur connaît tout le réseau.</li>
+<li>Un réseau de routeurs se représente par un <strong>graphe</strong> (sommets, arêtes, poids) ; choisir une route, c'est chercher un <strong>plus court chemin</strong> : en nombre d'arêtes pour RIP, en somme des poids pour OSPF.</li>
+</ul>
+</div>
+<h2 id="8-pour-sentrainer">8. 📝 Pour s'entraîner<a class="headerlink" href="#8-pour-sentrainer" title="Permanent link">⚓︎</a></h2>
+<p>La feuille d'exercices du chapitre IX reprend chacun des objectifs du cours, dans des situations proches de celles des sujets d'examen.</p>
 
 
 
