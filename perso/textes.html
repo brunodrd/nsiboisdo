@@ -107,7 +107,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#a-lire-pour-les-rares-curieux-sinteressant-a-linformatique" class="md-skip">
+        <a href="#textes-pour-aller-plus-loin" class="md-skip">
           Aller au contenu
         </a>
       
@@ -5607,6 +5607,19 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    Textes
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="textes.html" class="md-nav__link md-nav__link--active">
         
   
@@ -5618,6 +5631,70 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#memoire" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. 🔗 Les objets en mémoire
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#listes" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. 📏 Comment grandit une liste Python
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tas" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. 🔺 Le tas binaire
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#labyrinthes" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. 🌀 Labyrinthes et arbres
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#pile" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. 🧱 La pile, les registres et l'assembleur
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -5719,16 +5796,483 @@
 
 
 
-<h1 id="a-lire-pour-les-rares-curieux-sinteressant-a-linformatique">À lire (...pour les rares curieux s'intéressant à l'informatique &#128187; )<a class="headerlink" href="#a-lire-pour-les-rares-curieux-sinteressant-a-linformatique" title="Permanent link">⚓︎</a></h1>
+<h1 id="textes-pour-aller-plus-loin">📰 Textes : pour aller plus loin<a class="headerlink" href="#textes-pour-aller-plus-loin" title="Permanent link">⚓︎</a></h1>
+<p>Cette page s'adresse aux <strong>curieux</strong>, et presque exclusivement à eux ! Aucun de ces textes n'est exigible au baccalauréat, et plusieurs dépassent largement le lycée. Chacun part pourtant d'une notion vue en classe, et montre ce qui se cache en dessous.</p>
+<div class="admonition tip">
+<p class="admonition-title">Méthode : lire un texte technique</p>
 <ul>
-<li><a href="https://fr.wikipedia.org/wiki/Tas_binaire">Le tas binaire</a></li>
-<li><a href="https://www.laurentluce.com/posts/python-list-implementation/">Python list implementation</a></li>
-<li><a href="https://framagit.org/judicael/upa-formation-projets-2018/uploads/4b995d12aec8d3e0807b73f6a39ff4f7/aliasing.pdf">Representation des objets en mémoire - Python</a></li>
-<li><a href="https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_math%C3%A9matique_d%27un_labyrinthe">Les labyrinthes - Wikipedia</a></li>
-<li><a href="https://weblog.jamisbuck.org/2011/1/17/maze-generation-aldous-broder-algorithm">l'algorithme Aldous-Broder - Génération de labyrinthes</a></li>
+<li>Lire une première fois <strong>sans s'arrêter</strong>, pour repérer le plan et la question posée.</li>
+<li>Relire ensuite crayon en main : refaire chaque schéma, recopier chaque exemple de code et <strong>l'exécuter</strong>.</li>
+<li>Noter la date du texte : en informatique, un détail vrai en 2010 peut être faux aujourd'hui. Plusieurs textes de cette page en donnent un exemple.</li>
+<li>Garder une trace : une idée comprise, une idée à creuser, une question. C'est un bon point de départ pour un projet ou pour le Grand oral.</li>
 </ul>
-<hr />
-<p>Une <a href="https://blog.holbertonschool.com/hack-virtual-memory-stack-registers-assembly-code/">ressource exceptionnelle</a> pour ceux qui souhaitent comprendre le fonctionnement de la pile et des registres (assembleur + C requis).</p>
+</div>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Texte</th>
+<th style="text-align: left;">Langue</th>
+<th style="text-align: left;">Quand le lire</th>
+<th style="text-align: left;">Difficulté</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="#memoire">1. Les objets en mémoire</a></td>
+<td style="text-align: left;">français</td>
+<td style="text-align: left;">après le chapitre V de Première</td>
+<td style="text-align: left;">⭐</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="#listes">2. Comment grandit une liste Python</a></td>
+<td style="text-align: left;">anglais</td>
+<td style="text-align: left;">en Terminale, après les piles</td>
+<td style="text-align: left;">⭐⭐</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="#tas">3. Le tas binaire</a></td>
+<td style="text-align: left;">français</td>
+<td style="text-align: left;">après les arbres binaires (Terminale)</td>
+<td style="text-align: left;">⭐⭐</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="#labyrinthes">4. Labyrinthes et arbres</a></td>
+<td style="text-align: left;">français et anglais</td>
+<td style="text-align: left;">après les graphes (Terminale)</td>
+<td style="text-align: left;">⭐⭐</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="#pile">5. La pile, les registres et l'assembleur</a></td>
+<td style="text-align: left;">anglais</td>
+<td style="text-align: left;">en Terminale, avec des bases de langage C</td>
+<td style="text-align: left;">⭐⭐⭐</td>
+</tr>
+</tbody>
+</table>
+<p>Pour compléter, la page <a href="videos.html">Vidéos</a> propose des conférences sur des sujets voisins.</p>
+<h2 id="memoire">1. 🔗 Les objets en mémoire<a class="headerlink" href="#memoire" title="Permanent link">⚓︎</a></h2>
+<p><a href="https://framagit.org/judicael/upa-formation-projets-2018/uploads/4b995d12aec8d3e0807b73f6a39ff4f7/aliasing.pdf">Représentation mémoire</a> – Judicaël Courant, lycée La Martinière-Monplaisir (Lyon), 2018, diapositives en français (56 pages, sous licence Art libre)</p>
+<p><strong>Ce qu'on y lit.</strong> Pourquoi <code>b = a</code> ne copie-t-il pas un tableau ? Pourquoi <code>t.sort()</code> modifie-t-il aussi <code>u</code> ? Judicaël Courant répond avec une seule « règle d'or » : en Python, une variable contient l'<strong>adresse</strong> d'un objet. Il en tire une « distinction fondamentale » : <strong>modifier une variable</strong> (lui faire désigner un autre objet) n'est pas <strong>modifier un objet</strong>. Chaque exemple est accompagné d'un schéma de la mémoire.</p>
+<p><strong>L'intérêt en NSI.</strong> C'est l'explication complète des pièges du <a href="../NSI1/S5/C5C1.html">cours C5C1</a> (section 5, alias et copie) et du <a href="../NSI1/S5/C5C3.html">cours C5C3</a> (la fausse grille <code>[[0] * p] * n</code>). C'est aussi le texte le plus accessible de cette page, et le complément écrit de la <a href="videos.html#memoire">vidéo de Nina Zakharenko</a>.</p>
+<details class="info">
+<summary>Hors programme</summary>
+<p>Le modèle de la mémoire (tas et pile), l'opérateur <code>+=</code> sur un tableau, <code>copy</code>, <code>deepcopy</code> et les tableaux NumPy sont hors programme.</p>
+</details>
+<div class="admonition warning">
+<p class="admonition-title">Attention : un modèle, pas la réalité</p>
+<p>L'auteur le dit dès la diapositive 4 : ses cases de 64 bits et ses adresses sont une <strong>représentation</strong> simplifiée. Elle suffit pour prévoir le comportement d'un programme, mais une vraie mémoire n'est pas organisée exactement ainsi.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">À faire</p>
+<p>Ces deux exercices viennent des diapositives 45 et 49. Prévoir les affichages <strong>sans machine</strong>, en dessinant la mémoire, puis vérifier.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">u</span> <span class="o">=</span> <span class="p">[[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">],</span> <span class="p">[</span><span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">]]</span>
+<span class="n">v</span> <span class="o">=</span> <span class="n">u</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">w</span> <span class="o">=</span> <span class="n">v</span>
+<span class="n">u</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">]</span>
+<span class="n">u</span><span class="p">[</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mi">17</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">u</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">w</span><span class="p">)</span>
+
+<span class="n">m</span> <span class="o">=</span> <span class="p">[[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="mi">3</span><span class="p">]</span> <span class="o">*</span> <span class="mi">4</span>
+<span class="n">m</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="mi">17</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">m</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+</div>
+<details class="success">
+<summary>Éléments de correction</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code>[[7, 8, 9], [17, 5, 6]] [[1, 2, 3], [17, 5, 6]] [[1, 2, 3], [17, 5, 6]]
+[[0, 17, 0], [0, 17, 0], [0, 17, 0], [0, 17, 0]]
+</code></pre></div></td></tr></table></div>
+<ul>
+<li><code>v</code> est un <strong>nouveau</strong> tableau, mais il contient les mêmes adresses que <code>u</code> : les deux tableaux partagent leurs lignes. Remplacer la ligne 0 de <code>u</code> ne touche pas <code>v</code>, alors que modifier la ligne 1, commune aux deux, se voit dans les deux. <code>w</code> est un deuxième nom de <code>v</code>.</li>
+<li><code>[0] * 3</code> est construit <strong>une seule fois</strong> ; <code>* 4</code> recopie quatre fois son adresse. Les quatre « lignes » sont donc la même ligne.</li>
+</ul>
+</details>
+<h2 id="listes">2. 📏 Comment grandit une liste Python<a class="headerlink" href="#listes" title="Permanent link">⚓︎</a></h2>
+<p><a href="https://www.laurentluce.com/posts/python-list-implementation/">Python list implementation</a> – Laurent Luce, article de blog en anglais, écrit pour Python 2</p>
+<p><strong>Ce qu'on y lit.</strong> Laurent Luce ouvre le code source de Python, écrit en C. Une liste y est un tableau d'adresses, avec deux nombres : le nombre d'éléments présents et le nombre de cases <strong>réservées</strong>. L'article suit ensuite <code>append</code>, <code>insert</code>, <code>pop</code> et <code>remove</code>, et en déduit leur coût.</p>
+<p><strong>L'intérêt en NSI.</strong> En Première, on travaille avec des tableaux de taille fixe. L'article montre comment Python construit, à partir d'eux, la liste qui grandit utilisée en Terminale avec les <a href="../NSITerm/SD/C2C1.html">piles</a>. C'est la version écrite de la <a href="videos.html#structures">conférence de Brandon Rhodes</a>.</p>
+<details class="info">
+<summary>Hors programme</summary>
+<p>Le code source de Python, la surallocation et le coût amorti sont hors programme.</p>
+</details>
+<div class="admonition warning">
+<p class="admonition-title">Attention : l'article date de Python 2</p>
+<p>La règle d'agrandissement qu'il donne a changé depuis : avec un Python récent, on ne retrouve pas sa suite de capacités. C'est l'objet de l'activité.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">À faire</p>
+<p>La capacité d'une liste est son nombre de cases réservées. Sur un ordinateur actuel, chaque case occupe 8 octets : on peut donc la mesurer avec <code>sys.getsizeof</code>.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span>
+<span class="normal">26</span>
+<span class="normal">27</span>
+<span class="normal">28</span>
+<span class="normal">29</span>
+<span class="normal">30</span>
+<span class="normal">31</span>
+<span class="normal">32</span>
+<span class="normal">33</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+
+<span class="n">VIDE</span> <span class="o">=</span> <span class="n">sys</span><span class="o">.</span><span class="n">getsizeof</span><span class="p">([])</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">capacites_mesurees</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie les capacités successives d&#39;une liste à laquelle on ajoute n éléments&quot;&quot;&quot;</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">resultat</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+        <span class="n">t</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+        <span class="n">capacite</span> <span class="o">=</span> <span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">getsizeof</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="o">-</span> <span class="n">VIDE</span><span class="p">)</span> <span class="o">//</span> <span class="mi">8</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">resultat</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">capacite</span> <span class="o">!=</span> <span class="n">resultat</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]:</span>
+            <span class="n">resultat</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">capacite</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">resultat</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">capacites_simulees</span><span class="p">(</span><span class="n">regle</span><span class="p">,</span> <span class="n">n</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Simule les capacités successives, quand la liste s&#39;agrandit selon regle&quot;&quot;&quot;</span>
+    <span class="n">capacite</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">resultat</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">taille</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">taille</span> <span class="o">&gt;</span> <span class="n">capacite</span><span class="p">:</span>
+            <span class="n">capacite</span> <span class="o">=</span> <span class="n">regle</span><span class="p">(</span><span class="n">taille</span><span class="p">)</span>
+            <span class="n">resultat</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">capacite</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">resultat</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">regle_luce</span><span class="p">(</span><span class="n">taille</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Règle donnée dans l&#39;article : taille + taille // 8, plus 3 ou 6&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="n">taille</span> <span class="o">&lt;</span> <span class="mi">9</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">taille</span> <span class="o">+</span> <span class="n">taille</span> <span class="o">//</span> <span class="mi">8</span> <span class="o">+</span> <span class="mi">3</span>
+    <span class="k">return</span> <span class="n">taille</span> <span class="o">+</span> <span class="n">taille</span> <span class="o">//</span> <span class="mi">8</span> <span class="o">+</span> <span class="mi">6</span>
+</code></pre></div></td></tr></table></div>
+<ol>
+<li>Afficher <code>capacites_simulees(regle_luce, 100)</code>. Retrouve-t-on la suite de l'article, 4, 8, 16, 25, 35, 46… ?</li>
+<li>Afficher <code>capacites_mesurees(100)</code>. La règle de l'article est-elle encore celle de votre Python ?</li>
+<li>Les versions récentes de Python ajoutent 6 à <code>taille + taille // 8</code>, puis arrondissent au multiple de 4 inférieur. Écrire la fonction <code>regle_recente</code>, et vérifier qu'elle reproduit la mesure.</li>
+</ol>
+</div>
+<details class="success">
+<summary>Éléments de correction</summary>
+<ol>
+<li>Oui : la simulation donne 4, 8, 16, 25, 35, 46, 58, 72, 88, 106.</li>
+<li>Non : avec Python 3.13, on mesure 4, 8, 16, 24, 32, 40, 52, 64, 76, 92, 108. La règle a donc changé depuis l'article.</li>
+<li>Arrondir au multiple de 4 inférieur, c'est diviser par 4 puis multiplier par 4 :</li>
+</ol>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">regle_recente</span><span class="p">(</span><span class="n">taille</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Règle des versions récentes de Python&quot;&quot;&quot;</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">taille</span> <span class="o">+</span> <span class="n">taille</span> <span class="o">//</span> <span class="mi">8</span> <span class="o">+</span> <span class="mi">6</span><span class="p">)</span> <span class="o">//</span> <span class="mi">4</span> <span class="o">*</span> <span class="mi">4</span>
+
+
+<span class="k">assert</span> <span class="n">capacites_simulees</span><span class="p">(</span><span class="n">regle_recente</span><span class="p">,</span> <span class="mi">100</span><span class="p">)</span> <span class="o">==</span> <span class="n">capacites_mesurees</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+<p>Les deux règles ont le même principe : réserver environ un huitième de place en plus. Le coût d'un ajout reste donc constant <strong>en moyenne</strong>. Le texte explique encore très bien le principe ; seuls les nombres ont vieilli.</p>
+</details>
+<h2 id="tas">3. 🔺 Le tas binaire<a class="headerlink" href="#tas" title="Permanent link">⚓︎</a></h2>
+<p><a href="https://fr.wikipedia.org/wiki/Tas_binaire">Tas binaire</a> – article de Wikipédia, en français</p>
+<p><strong>Ce qu'on y lit.</strong> Un tas binaire est un arbre binaire <strong>complet</strong> où chaque nœud est plus grand que ses enfants. On le range dans un simple tableau, sans aucun pointeur. L'article décrit l'insertion (on ajoute à la fin, puis on fait <strong>remonter</strong> l'élément), le retrait du maximum (on le remplace par le dernier, que l'on fait <strong>descendre</strong>), et une construction en temps linéaire.</p>
+<p><strong>L'intérêt en NSI.</strong> C'est l'implémentation classique de la <strong>file de priorité</strong>, et une belle application des <a href="../NSITerm/SD/C11C1b.html">arbres binaires</a> : une opération coûte au plus la hauteur de l'arbre, soit environ <span class="arithmatex">\(\log_2 n\)</span>. Il complète la <a href="videos.html#tas">vidéo sur le tas</a>, où l'on vérifie qu'un tableau est un tas.</p>
+<details class="info">
+<summary>Hors programme</summary>
+<p>Le tas, la file de priorité, le tri par tas et la construction en temps linéaire sont hors programme.</p>
+</details>
+<div class="admonition warning">
+<p class="admonition-title">Attention : deux numérotations</p>
+<p>L'article présente deux façons de numéroter les cases : la racine à l'indice 0 ou à l'indice 1. Avec un tableau Python, qui commence à 0, les enfants du nœud <code>i</code> sont en <code>2 * i + 1</code> et <code>2 * i + 2</code>, et son parent en <code>(i - 1) // 2</code>.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">À faire</p>
+<p>Écrire la fonction <code>inserer(tas, v)</code>, qui ajoute <code>v</code> à un tas max sans en détruire la propriété. On utilise la fonction <code>est_tas_max</code> de la <a href="videos.html#tas">page Vidéos</a>, recopiée ici.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">random</span><span class="w"> </span><span class="kn">import</span> <span class="n">randint</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">est_tas_max</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si le tableau t représente un tas max, False sinon&quot;&quot;&quot;</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">t</span><span class="p">)):</span>
+        <span class="k">if</span> <span class="n">t</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">t</span><span class="p">[(</span><span class="n">i</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span><span class="p">]:</span>
+            <span class="k">return</span> <span class="kc">False</span>
+    <span class="k">return</span> <span class="kc">True</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">inserer</span><span class="p">(</span><span class="n">tas</span><span class="p">,</span> <span class="n">v</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Ajoute v au tas max tas, en conservant la propriété de tas&quot;&quot;&quot;</span>
+    <span class="o">...</span>
+
+
+<span class="n">tas</span> <span class="o">=</span> <span class="p">[</span><span class="mi">16</span><span class="p">,</span> <span class="mi">14</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
+<span class="n">inserer</span><span class="p">(</span><span class="n">tas</span><span class="p">,</span> <span class="mi">15</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">tas</span> <span class="o">==</span> <span class="p">[</span><span class="mi">16</span><span class="p">,</span> <span class="mi">15</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">14</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">7</span><span class="p">]</span>
+<span class="n">tas</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">200</span><span class="p">):</span>
+    <span class="n">inserer</span><span class="p">(</span><span class="n">tas</span><span class="p">,</span> <span class="n">randint</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1000</span><span class="p">))</span>
+    <span class="k">assert</span> <span class="n">est_tas_max</span><span class="p">(</span><span class="n">tas</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Tests réussis&quot;</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+</div>
+<details class="tip">
+<summary>Coup de pouce : l'idée</summary>
+<p>On place <code>v</code> à la fin du tableau. Tant qu'il n'est pas à la racine et qu'il est plus grand que son parent, on l'échange avec ce parent.</p>
+</details>
+<details class="success">
+<summary>Éléments de correction</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">inserer</span><span class="p">(</span><span class="n">tas</span><span class="p">,</span> <span class="n">v</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Ajoute v au tas max tas, en conservant la propriété de tas&quot;&quot;&quot;</span>
+    <span class="n">tas</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">v</span><span class="p">)</span>
+    <span class="n">i</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">tas</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span>
+    <span class="k">while</span> <span class="n">i</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">tas</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">tas</span><span class="p">[(</span><span class="n">i</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span><span class="p">]:</span>
+        <span class="n">parent</span> <span class="o">=</span> <span class="p">(</span><span class="n">i</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span>
+        <span class="n">tas</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">tas</span><span class="p">[</span><span class="n">parent</span><span class="p">]</span> <span class="o">=</span> <span class="n">tas</span><span class="p">[</span><span class="n">parent</span><span class="p">],</span> <span class="n">tas</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
+        <span class="n">i</span> <span class="o">=</span> <span class="n">parent</span>
+</code></pre></div></td></tr></table></div>
+<p>Dans l'exemple, 15 est ajouté à l'indice 10, sous 7. Il est échangé avec 7, puis avec 14, et s'arrête sous 16. Chaque tour de boucle remonte d'un niveau : le nombre d'échanges ne dépasse jamais la hauteur de l'arbre.</p>
+</details>
+<h2 id="labyrinthes">4. 🌀 Labyrinthes et arbres<a class="headerlink" href="#labyrinthes" title="Permanent link">⚓︎</a></h2>
+<p><a href="https://fr.wikipedia.org/wiki/Mod%C3%A9lisation_math%C3%A9matique_d%27un_labyrinthe">Modélisation mathématique d'un labyrinthe</a> – article de Wikipédia, en français</p>
+<p><a href="https://weblog.jamisbuck.org/2011/1/17/maze-generation-aldous-broder-algorithm">Maze Generation: Aldous-Broder algorithm</a> – Jamis Buck, 17 janvier 2011, article de blog en anglais</p>
+<p><strong>Ce qu'on y lit.</strong> Un labyrinthe <strong>parfait</strong> relie chaque case à toutes les autres par un chemin et un seul. L'article de Wikipédia compte les murs à ouvrir et présente deux familles d'algorithmes de génération : la fusion de chemins et l'exploration exhaustive. Jamis Buck en présente un troisième, d'une simplicité étonnante : marcher <strong>au hasard</strong>, et abattre un mur chaque fois que l'on entre dans une case jamais visitée. Sa page propose une animation, à faire tourner.</p>
+<p><strong>L'intérêt en NSI.</strong> Une case est un sommet, un passage est une arête : un labyrinthe parfait est un <strong>arbre</strong>, c'est-à-dire un graphe connexe sans cycle (<a href="../NSITerm/SD/C13C1.html">cours sur les graphes</a>). L'exploration exhaustive est exactement la méthode de la question 2 du <a href="../NSITerm/ALGO/C10TP3.html">TP Labyrinthe</a>, avec une pile. La vérification de l'activité utilise un <a href="../NSITerm/ALGO/C10C2.html">parcours en profondeur</a>.</p>
+<details class="info">
+<summary>Hors programme</summary>
+<p>Les arbres couvrants, l'algorithme d'Aldous-Broder, celui de Wilson et la structure Union-Find sont hors programme.</p>
+</details>
+<div class="admonition warning">
+<p class="admonition-title">Attention : deux remarques sur l'article de Wikipédia</p>
+<ul>
+<li>Il dit que les chemins d'un labyrinthe parfait se représentent par des « graphes orientés acycliques ». Le mot le plus juste est plus simple : le labyrinthe lui-même est un <strong>arbre</strong>, sans orientation.</li>
+<li>Il signale qu'une exploration <strong>récursive</strong> peut échouer sur un grand labyrinthe, faute de place dans la pile. Python limite la profondeur des appels récursifs à 1 000 par défaut : un labyrinthe de 40 × 40 cases peut déjà la dépasser. C'est une raison d'utiliser une pile, comme dans le TP.</li>
+</ul>
+</div>
+<div class="admonition question">
+<p class="admonition-title">À faire</p>
+<p>Les cases d'une grille de <code>n</code> lignes et <code>p</code> colonnes sont des couples <code>(i, j)</code>. Un passage entre deux cases voisines est rangé sous la forme d'un couple de cases, la plus petite en premier.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span>
+<span class="normal">26</span>
+<span class="normal">27</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">random</span><span class="w"> </span><span class="kn">import</span> <span class="n">choice</span><span class="p">,</span> <span class="n">randrange</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">voisines</span><span class="p">(</span><span class="n">case</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">p</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie la liste des cases voisines de case dans une grille n x p&quot;&quot;&quot;</span>
+    <span class="n">i</span><span class="p">,</span> <span class="n">j</span> <span class="o">=</span> <span class="n">case</span>
+    <span class="n">resultat</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">di</span><span class="p">,</span> <span class="n">dj</span> <span class="ow">in</span> <span class="p">[(</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">),</span> <span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]:</span>
+        <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">i</span> <span class="o">+</span> <span class="n">di</span> <span class="o">&lt;</span> <span class="n">n</span> <span class="ow">and</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">j</span> <span class="o">+</span> <span class="n">dj</span> <span class="o">&lt;</span> <span class="n">p</span><span class="p">:</span>
+            <span class="n">resultat</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">i</span> <span class="o">+</span> <span class="n">di</span><span class="p">,</span> <span class="n">j</span> <span class="o">+</span> <span class="n">dj</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">resultat</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">aldous_broder</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="n">p</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie l&#39;ensemble des passages d&#39;un labyrinthe parfait n x p, et le nombre de pas&quot;&quot;&quot;</span>
+    <span class="n">case</span> <span class="o">=</span> <span class="p">(</span><span class="n">randrange</span><span class="p">(</span><span class="n">n</span><span class="p">),</span> <span class="n">randrange</span><span class="p">(</span><span class="n">p</span><span class="p">))</span>
+    <span class="n">visitees</span> <span class="o">=</span> <span class="p">{</span><span class="n">case</span><span class="p">}</span>
+    <span class="n">passages</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
+    <span class="n">pas</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">while</span> <span class="nb">len</span><span class="p">(</span><span class="n">visitees</span><span class="p">)</span> <span class="o">&lt;</span> <span class="n">n</span> <span class="o">*</span> <span class="n">p</span><span class="p">:</span>
+        <span class="n">suivante</span> <span class="o">=</span> <span class="n">choice</span><span class="p">(</span><span class="n">voisines</span><span class="p">(</span><span class="n">case</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">p</span><span class="p">))</span>
+        <span class="n">pas</span> <span class="o">=</span> <span class="n">pas</span> <span class="o">+</span> <span class="mi">1</span>
+        <span class="k">if</span> <span class="n">suivante</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">visitees</span><span class="p">:</span>
+            <span class="n">visitees</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">suivante</span><span class="p">)</span>
+            <span class="n">passages</span><span class="o">.</span><span class="n">add</span><span class="p">((</span><span class="nb">min</span><span class="p">(</span><span class="n">case</span><span class="p">,</span> <span class="n">suivante</span><span class="p">),</span> <span class="nb">max</span><span class="p">(</span><span class="n">case</span><span class="p">,</span> <span class="n">suivante</span><span class="p">)))</span>
+        <span class="n">case</span> <span class="o">=</span> <span class="n">suivante</span>
+    <span class="k">return</span> <span class="n">passages</span><span class="p">,</span> <span class="n">pas</span>
+</code></pre></div></td></tr></table></div>
+<ol>
+<li>Sans machine : combien de passages faut-il ouvrir pour relier toutes les cases d'une grille de <span class="arithmatex">\(n \times p\)</span> cases, sans créer de cycle ?</li>
+<li>Écrire la fonction <code>est_connexe(passages, n, p)</code>, qui vérifie par un parcours en profondeur que toutes les cases sont reliées à la case <code>(0, 0)</code>. En déduire un test qui vérifie que le résultat d'<code>aldous_broder(10, 10)</code> est bien un labyrinthe parfait.</li>
+<li>Afficher le nombre de pas pour une grille de 10 × 10, puis de 20 × 20. Pourquoi Jamis Buck qualifie-t-il cet algorithme d'inefficace ?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Éléments de correction</summary>
+<ol>
+<li>Un arbre à <span class="arithmatex">\(k\)</span> sommets a exactement <span class="arithmatex">\(k - 1\)</span> arêtes : il faut <span class="arithmatex">\(n \times p - 1\)</span> passages.</li>
+<li>Un graphe à <span class="arithmatex">\(k\)</span> sommets, connexe et avec <span class="arithmatex">\(k - 1\)</span> arêtes, est un arbre : les deux tests suffisent.</li>
+</ol>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">est_connexe</span><span class="p">(</span><span class="n">passages</span><span class="p">,</span> <span class="n">n</span><span class="p">,</span> <span class="n">p</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si toutes les cases sont reliées à la case (0, 0)&quot;&quot;&quot;</span>
+    <span class="n">voisins</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">passages</span><span class="p">:</span>
+        <span class="n">voisins</span><span class="o">.</span><span class="n">setdefault</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="p">[])</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
+        <span class="n">voisins</span><span class="o">.</span><span class="n">setdefault</span><span class="p">(</span><span class="n">b</span><span class="p">,</span> <span class="p">[])</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
+    <span class="n">vues</span> <span class="o">=</span> <span class="p">{(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)}</span>
+    <span class="n">pile</span> <span class="o">=</span> <span class="p">[(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)]</span>
+    <span class="k">while</span> <span class="nb">len</span><span class="p">(</span><span class="n">pile</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="n">case</span> <span class="o">=</span> <span class="n">pile</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
+        <span class="k">for</span> <span class="n">autre</span> <span class="ow">in</span> <span class="n">voisins</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">case</span><span class="p">,</span> <span class="p">[]):</span>
+            <span class="k">if</span> <span class="n">autre</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">vues</span><span class="p">:</span>
+                <span class="n">vues</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">autre</span><span class="p">)</span>
+                <span class="n">pile</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">autre</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="n">vues</span><span class="p">)</span> <span class="o">==</span> <span class="n">n</span> <span class="o">*</span> <span class="n">p</span>
+
+
+<span class="n">passages</span><span class="p">,</span> <span class="n">pas</span> <span class="o">=</span> <span class="n">aldous_broder</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">passages</span><span class="p">)</span> <span class="o">==</span> <span class="mi">10</span> <span class="o">*</span> <span class="mi">10</span> <span class="o">-</span> <span class="mi">1</span>
+<span class="k">assert</span> <span class="n">est_connexe</span><span class="p">(</span><span class="n">passages</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+<ol>
+<li>Il faut quelques milliers de pas pour 100 cases, et plusieurs dizaines de milliers pour 400 cases, alors que 99 et 399 passages suffisent. La marche repasse sans cesse par des cases déjà visitées, surtout à la fin, quand il ne reste que quelques cases isolées à trouver. Sa qualité est ailleurs : il tire <strong>chaque</strong> labyrinthe parfait possible avec la même probabilité, ce que ne fait pas l'exploration exhaustive.</li>
+</ol>
+</details>
+<h2 id="pile">5. 🧱 La pile, les registres et l'assembleur<a class="headerlink" href="#pile" title="Permanent link">⚓︎</a></h2>
+<p><a href="https://blog.holbertonschool.com/hack-virtual-memory-stack-registers-assembly-code/">Hack the virtual memory: the stack, registers and assembly code</a> – Holberton School, 2017, article de blog en anglais. <strong>Prérequis</strong> : le langage C, en particulier les pointeurs, et la ligne de commande Linux.</p>
+<p><strong>Ce qu'on y lit.</strong> Que se passe-t-il vraiment quand une fonction est appelée ? L'article compile de petits programmes en C, puis lit le code machine produit, en assembleur x86-64. On y voit la fonction réserver sa place sur la <strong>pile</strong>, ranger ses variables locales, puis rendre la main grâce à une <strong>adresse de retour</strong> stockée juste à côté. Pour finir, l'auteur modifie cette adresse, et son programme exécute une fonction qu'il n'a jamais appelée.</p>
+<p><strong>L'intérêt en NSI.</strong> On y retrouve les registres et le langage machine du <a href="../NSI1/S4/C4C2.html">cours sur l'architecture de von Neumann</a>, et la <strong>pile d'appels</strong> qui rend possible la <a href="../NSITerm/LP2/C1C1.html">récursivité</a>. Le dernier exemple montre aussi pourquoi un débordement de tableau, en C, est une faille de sécurité, et pas un simple bug.</p>
+<details class="info">
+<summary>Hors programme</summary>
+<p>Le langage C, l'assembleur x86-64, les registres <code>rbp</code> et <code>rsp</code> et la mémoire virtuelle sont hors programme.</p>
+</details>
+<div class="admonition warning">
+<p class="admonition-title">Attention : un texte de 2017, sur une machine précise</p>
+<p>L'auteur travaille sous Ubuntu 14.04, avec gcc 4.8. Avec un système et un compilateur récents, les adresses et une partie du code produit seront différentes. Et comme l'auteur, on ne fait ces expériences que sur ses <strong>propres</strong> programmes.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">À faire</p>
+<p>Python aussi empile un « cadre » à chaque appel de fonction, et limite le nombre de cadres empilés.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">descendre</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie la profondeur atteinte avant que Python refuse un appel de plus&quot;&quot;&quot;</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">descendre</span><span class="p">(</span><span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+    <span class="k">except</span> <span class="ne">RecursionError</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">n</span>
+
+
+<span class="nb">print</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">getrecursionlimit</span><span class="p">(),</span> <span class="n">descendre</span><span class="p">(</span><span class="mi">1</span><span class="p">))</span>
+</code></pre></div></td></tr></table></div>
+<ol>
+<li>Exécuter ce programme. Comparer les deux nombres affichés.</li>
+<li>Dessiner la pile d'appels de <code>factorielle(3)</code>, au moment où <code>factorielle(1)</code> s'exécute, avec la fonction récursive du cours. Que contient chaque cadre ?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Éléments de correction</summary>
+<ol>
+<li>La limite est de 1 000 par défaut, et <code>descendre</code> s'arrête un peu avant : quelques cadres sont déjà occupés par le programme principal et par <code>print</code>. Sans cette limite, une récursion sans fin finirait par épuiser la mémoire.</li>
+<li>Trois cadres sont empilés : <code>factorielle(3)</code>, <code>factorielle(2)</code> et, au sommet, <code>factorielle(1)</code>. Chacun contient <strong>son propre</strong> <code>n</code> et l'endroit où reprendre le calcul, qui attend le résultat de l'appel suivant : c'est l'équivalent de l'adresse de retour de l'article.</li>
+</ol>
+</details>
 
 
 
