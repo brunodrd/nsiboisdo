@@ -5828,8 +5828,8 @@ Glissez les composants depuis la liste de gauche, reliez-les en tirant un fil d'
 </ol>
 <iframe style="width: 100%; height: 450px; border: 0" src="https://logic.modulo-info.ch/?showonly=in,out,and,or,not"></iframe>
 
-<details class="success">
-<summary>À retenir : le ou exclusif</summary>
+<div class="admonition note">
+<p class="admonition-title">Définition : le ou exclusif</p>
 <p>Le <strong>ou exclusif</strong>, noté <strong>xor</strong> (<span class="arithmatex">\(\oplus\)</span>), est vrai si <strong>une seule</strong> des deux entrées est vraie, c'est-à-dire si elles sont <strong>différentes</strong>.</p>
 <table>
 <thead>
@@ -5873,7 +5873,7 @@ Mais <code>a xor b</code> est vrai exactement quand <code>a</code> et <code>b</c
 <span class="nb">print</span><span class="p">(</span><span class="n">a</span> <span class="o">!=</span> <span class="n">b</span><span class="p">)</span>   <span class="c1"># True, comme a xor b</span>
 </code></pre></div></td></tr></table></div>
 <p>⚠️ Cette astuce ne vaut que pour des booléens. Avec d'autres valeurs, <code>!=</code> compare simplement les valeurs : <code>2 != 3</code> vaut <code>True</code> parce que 2 et 3 sont différents, pas parce qu'il s'agirait d'un « ou exclusif ».</p>
-</details>
+</div>
 <h2 id="partie-b-les-lois-de-de-morgan">Partie B : les lois de De Morgan<a class="headerlink" href="#partie-b-les-lois-de-de-morgan" title="Permanent link">⚓︎</a></h2>
 <ol>
 <li>Dressez la table de vérité de <code>not (a or b)</code>.</li>
@@ -5883,15 +5883,15 @@ Mais <code>a xor b</code> est vrai exactement quand <code>a</code> et <code>b</c
 </ol>
 <iframe style="width: 100%; height: 450px; border: 0" src="https://logic.modulo-info.ch/?showonly=in,out,and,or,not"></iframe>
 
-<details class="success">
-<summary>À retenir : les lois de De Morgan</summary>
+<div class="admonition note">
+<p class="admonition-title">Propriété : les lois de De Morgan</p>
 <p>Deux expressions sont <strong>équivalentes</strong> si elles ont la même table de vérité.</p>
 <ul>
 <li><code>not (a or b)</code> est équivalent à <code>(not a) and (not b)</code></li>
 <li><code>not (a and b)</code> est équivalent à <code>(not a) or (not b)</code></li>
 </ul>
 <p>Exemple : « il ne pleut pas et il ne neige pas » veut dire la même chose que « il n'est pas vrai qu'il pleut ou qu'il neige ».</p>
-</details>
+</div>
 <h2 id="partie-c-faire-calculer-les-portes-logiques">Partie C : faire calculer les portes logiques<a class="headerlink" href="#partie-c-faire-calculer-les-portes-logiques" title="Permanent link">⚓︎</a></h2>
 <h3 id="c1-le-demi-additionneur">C.1 Le demi-additionneur<a class="headerlink" href="#c1-le-demi-additionneur" title="Permanent link">⚓︎</a></h3>
 <p>On veut additionner deux nombres <code>A</code> et <code>B</code> qui ne peuvent valoir que <strong>0 ou 1</strong>.</p>
@@ -6024,15 +6024,15 @@ Mais <code>a xor b</code> est vrai exactement quand <code>a</code> et <code>b</c
 <li>Dans chaque cas, pourquoi une ligne fonctionne-t-elle et pas l'autre ?</li>
 <li>Complétez : « dans <code>x and y</code>, Python n'évalue <code>y</code> que si … » ; « dans <code>x or y</code>, Python n'évalue <code>y</code> que si … ».</li>
 </ol>
-<details class="success">
-<summary>À retenir : évaluation séquentielle</summary>
+<div class="admonition note">
+<p class="admonition-title">Propriété : évaluation séquentielle</p>
 <p>Python évalue <code>and</code> et <code>or</code> <strong>de gauche à droite</strong> et s'arrête dès que le résultat est connu :</p>
 <ul>
 <li>dans <code>x and y</code>, <code>y</code> n'est évalué que si <code>x</code> est vrai ;</li>
 <li>dans <code>x or y</code>, <code>y</code> n'est évalué que si <code>x</code> est faux.</li>
 </ul>
 <p>On s'en sert pour <strong>protéger</strong> une opération risquée en plaçant le test en premier : <code>i &lt; len(t) and t[i] == v</code>.</p>
-</details>
+</div>
 <h2 id="defi-la-porte-mystere-a-3-entrees">Défi : la porte mystère à 3 entrées<a class="headerlink" href="#defi-la-porte-mystere-a-3-entrees" title="Permanent link">⚓︎</a></h2>
 <p><a href="https://logic.modulo-info.ch/?mode=tryout&amp;data=N4KABGBEBukFxgEwBpxQJYDt5gNrEgAcB7AZx1wFYAGZMAFmoF07J0ATHWqaAQwBsuAXzoES5BFW4AOZqw44AjKz6CE1EWDFkKNOosRyMnBCh4DhLNJGIBXAC4VtEvIll1ZLYzgDsQqxCQAOa89gCmLviQ9gCehGE4kAAaAPIASgDMkKziFIruYJ7y2JIZdPR0lF42DjgAbKykABbEAO4AgqQAqpgA1phtJWD2AE62Yf6oga3oIxEUuNwZXrjKDCtmVXS4DWA+TEwgQkA">Ce circuit</a> contient une porte à 3 entrées dont le type est masqué. Retrouvez sa table de vérité, puis décrivez en une phrase quand sa sortie vaut 1.</p>
 

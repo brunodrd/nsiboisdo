@@ -6169,7 +6169,7 @@ qui respecte l'interface.</p>
 d'où ils viennent, et ils peuvent en écraser d'autres. Ici, la liste des noms importés est
 <strong>exactement l'interface</strong> du TAD : la ligne d'import indique à elle seule ce dont le programme a besoin.</p>
 </div>
-<div class="admonition success">
+<div class="admonition abstract">
 <p class="admonition-title">Interface et implémentation</p>
 <p>C'est tout l'intérêt de séparer <strong>interface</strong> et <strong>implémentation</strong> : on peut changer
 l'implémentation sans réécrire les programmes qui l'utilisent (programmation modulaire, chapitre III).</p>
@@ -6298,13 +6298,13 @@ Chaque pas (lecture de la queue) coûte un temps constant.</p>
 <span class="o">&gt;&gt;&gt;</span> <span class="n">L</span>                       <span class="c1"># L n&#39;a pas changé</span>
 <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="kc">None</span><span class="p">))</span>
 </code></pre></div></td></tr></table></div>
-<div class="admonition success">
+<div class="admonition tip">
 <p class="admonition-title">Comment lire une fonction récursive</p>
 <p>On ne suit pas tous les appels mentalement. On <strong>suppose</strong> que l'appel sur <code>queue(L)</code> renvoie le bon résultat, et on vérifie deux choses : ce qu'on fait de ce résultat, et le cas de base.</p>
 </div>
 <p><img alt="Après L2 = ajouter_en_fin(L, 9) : L désigne toujours les cellules 1 et 2, la dernière valant None. L2 désigne une copie de la cellule 1, qui pointe vers une copie de la cellule 2, qui pointe vers une nouvelle cellule 9. L et L2 n'ont aucune cellule en commun." src="img/ajout_fin_immuable.svg" width="62%" /></p>
 <p><strong>Pourquoi tout recopier ?</strong> La dernière cellule de <code>L</code> a pour suivante <code>None</code>. Pour que <code>9</code> vienne après elle, il faudrait changer sa référence, donc modifier <code>L</code>. On crée à la place une copie de cette cellule, qui pointe vers <code>9</code>. L'avant-dernière cellule doit alors pointer vers cette copie : elle est recopiée à son tour, et ainsi de suite jusqu'à la tête.</p>
-<div class="admonition success">
+<div class="admonition abstract">
 <p class="admonition-title">La règle à retenir</p>
 <p>Sans modification, <strong>une cellule dont la suivante change doit être recopiée</strong>, ainsi que toutes celles qui la précèdent.</p>
 </div>
@@ -6737,7 +6737,7 @@ et c'est la classe qui gère la référence vers la première cellule.</p>
 </tbody>
 </table>
 <p>Ces coûts découlent du modèle « cases numérotées » pour le tableau, et du parcours depuis la tête pour la liste chaînée.</p>
-<div class="admonition success">
+<div class="admonition abstract">
 <p class="admonition-title">À retenir</p>
 <ul>
 <li>Beaucoup d'<strong>accès par indice</strong> → tableau.</li>

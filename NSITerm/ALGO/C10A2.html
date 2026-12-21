@@ -6009,14 +6009,11 @@
 <div class="admonition question">
 <p class="admonition-title">Exercice 9</p>
 <p>On considère les séquences 'AGTACG' et 'ACATAG'.  </p>
-<div class="admonition success">
+<div class="admonition question">
 <p class="admonition-title">Question 1</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Énoncé</label><label for="__tabbed_1_2">Solution</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
 <p>Calculer le score d'un alignement de 'AGTACG' et 'ACATAG' sans trous insérés.</p>
-</div>
-<div class="tabbed-block">
+<details class="success">
+<summary>Solution</summary>
 <table>
 <thead>
 <tr>
@@ -6051,15 +6048,10 @@
 </tbody>
 </table>
 <p>Le score de cet alignement est de <span class="arithmatex">\(2-4=-2\)</span>.</p>
+</details>
 </div>
-</div>
-</div>
-</div>
-<div class="admonition success">
+<div class="admonition question">
 <p class="admonition-title">Question 2</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">Énoncé</label><label for="__tabbed_2_2">Solution</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
 <p>On considère l'alignement ci-dessous :</p>
 <table>
 <thead>
@@ -6088,8 +6080,8 @@
 </tbody>
 </table>
 <p>Calculer le score de cet alignement.</p>
-</div>
-<div class="tabbed-block">
+<details class="success">
+<summary>Solution</summary>
 <table>
 <thead>
 <tr>
@@ -6127,18 +6119,13 @@
 </tbody>
 </table>
 <p>Le score de cet alignement est de <span class="arithmatex">\(3-4=-1\)</span>.</p>
+</details>
 </div>
-</div>
-</div>
-</div>
-<div class="admonition success">
+<div class="admonition question">
 <p class="admonition-title">Question 3</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><input id="__tabbed_3_2" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">Énoncé</label><label for="__tabbed_3_2">Solution</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
 <p>Proposer un alignement avec un trou inséré dans chaque séquence dont le score est supérieur au précédent.</p>
-</div>
-<div class="tabbed-block">
+<details class="success">
+<summary>Solution</summary>
 <table>
 <thead>
 <tr>
@@ -6176,28 +6163,21 @@
 </tbody>
 </table>
 <p>Le score de cet alignement est de <span class="arithmatex">\(4-3=1\)</span>.</p>
+</details>
 </div>
-</div>
-</div>
-</div>
-<div class="admonition success">
+<div class="admonition question">
 <p class="admonition-title">Question 4</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="4:2"><input checked="checked" id="__tabbed_4_1" name="__tabbed_4" type="radio" /><input id="__tabbed_4_2" name="__tabbed_4" type="radio" /><div class="tabbed-labels"><label for="__tabbed_4_1">Énoncé</label><label for="__tabbed_4_2">Solution</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
 <p>Quel est le <em>score de Needleman-Wunsch</em> des séquences 'AGTACG' et 'ACATAG' ? 
 Justifier.</p>
-</div>
-<div class="tabbed-block">
+<details class="success">
+<summary>Solution</summary>
 <ul>
 <li>Le seul alignement de <span class="arithmatex">\(6\)</span> caractères est celui sans trous dont le score, calculé en question 1, est de <span class="arithmatex">\(-2\)</span>.</li>
 <li>Un alignement de <span class="arithmatex">\(7\)</span> caractères est obtenu en insérant un trou dans chaque séquence. Le nombre maximum de caractères correspondants est celui de la  plus longue sous-séquence commune à 'AGTACG' et 'ACATAG', qui est 'ATAG'. Le score d'un tel alignement est de <span class="arithmatex">\(4-3=1\)</span> car on a <span class="arithmatex">\(4\)</span> caractères correspondants et <span class="arithmatex">\(3\)</span> caractères différents.</li>
 <li>Un alignement de <span class="arithmatex">\(n \geqslant 8\)</span> caractères ou plus ne peut faire mieux qu'un score de <span class="arithmatex">\(4 - (n - 4) = 8  - n \leqslant 0\)</span> car le nombre maximum de  caractères correspondants est <span class="arithmatex">\(4\)</span>, celui de la plus longue sous-séquence commune.</li>
 </ul>
 <p>Le <em>score de Needleman-Wunsch</em> des séquences 'AGTACG' et 'ACATAG'  est donc 1.</p>
-</div>
-</div>
-</div>
+</details>
 </div>
 </div>
 <h2 id="resolution-du-probleme-de-lalignement-de-sequences-par-programmation-dynamique">Résolution du problème de l'alignement de séquences par programmation dynamique<a class="headerlink" href="#resolution-du-probleme-de-lalignement-de-sequences-par-programmation-dynamique" title="Permanent link">⚓︎</a></h2>
@@ -6306,11 +6286,8 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
 </div>
 <div class="admonition question">
 <p class="admonition-title">Exercice 10</p>
-<div class="admonition success">
+<div class="admonition question">
 <p class="admonition-title">Question 1</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="5:2"><input checked="checked" id="__tabbed_5_1" name="__tabbed_5" type="radio" /><input id="__tabbed_5_2" name="__tabbed_5" type="radio" /><div class="tabbed-labels"><label for="__tabbed_5_1">Énoncé</label><label for="__tabbed_5_2">Solution</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
 <ol>
 <li>Compléter  le code de la fonction <code>meilleur_score_rec</code> pour implémenter l'algorithme récursif de résolution du <em>problème de l'alignement de séquences</em> par <strong>programmation dynamique</strong>.</li>
 <li>Construire l'arbre d'appels récursifs de <code>s(2, 2)</code> où <code>s</code> est  la fonction auxiliaire récursive de calcul de score maximal pour deux séquences de longueur 2 ?  Fort de l'expérience des problèmes de <code>rendu de monnaie</code>, quelle situation retrouve-t-on ?</li>
@@ -6318,8 +6295,8 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
 <p><div class="py_mk_ide"  data-max="5"  data-max_size="90"  data-exclude="eval,exec" ><div class="wrapper" ><span id="comment_editor_81510f6aea385b20410bf2b328e871650a253204" class="comment">###</span><div class="line" id="editor_81510f6aea385b20410bf2b328e871650a253204"></div><div id="term_editor_81510f6aea385b20410bf2b328e871650a253204"  class="term_editor" ></div></div><button class="tooltip" onclick='play("editor_81510f6aea385b20410bf2b328e871650a253204","")'>            <img src="../../pyodide-mkdocs/icons8-play-64.png">            <span class="tooltiptext">Lancer</span>            </button><span style="display: inline-block; width:1em"></span><button class="tooltip" onclick='download("editor_81510f6aea385b20410bf2b328e871650a253204","C10/meilleur_score_rec")'>            <img src="../../pyodide-mkdocs/icons8-download-64.png">            <span class="tooltiptext">Télécharger</span>            </button><span style="display: inline-block; width:0.3em"></span><button class="tooltip" onclick="document.getElementById('input_editor_81510f6aea385b20410bf2b328e871650a253204').click()" >            <img src="../../pyodide-mkdocs/icons8-upload-64.png">            <span class="tooltiptext">Téléverser</span>            </button>                <input type="file" id="input_editor_81510f6aea385b20410bf2b328e871650a253204" name="file" enctype="multipart/form-data" class="py_mk_hide"/><span style="display: inline-block; width:1em"></span><button class="tooltip" onclick='restart("editor_81510f6aea385b20410bf2b328e871650a253204")'>            <img src="../../pyodide-mkdocs/icons8-restart-64.png">            <span class="tooltiptext">Recharger</span>            </button><span style="display: inline-block; width:0.3em"></span><button class="tooltip" onclick='save("editor_81510f6aea385b20410bf2b328e871650a253204")'>            <img src="../../pyodide-mkdocs/icons8-save-64.png">            <span class="tooltiptext">Sauvegarder</span>            </button><span style="display: inline-block; width:1em"></span></div><span id="content_editor_81510f6aea385b20410bf2b328e871650a253204" class="py_mk_hide">def meilleurpy-undscorepy-undrec(seq1, seq2):bksl-nl    """bksl-nl    Prend en paramètres deux chaines de caractères seq1 et seq2bksl-nl    Renvoie le meilleur score d'alignementbksl-nl    """bksl-nl    bksl-nl    def s(i, j):bksl-nl        """Fonction récursive auxiliairebksl-nl        Calcule et renvoie score[i][j]bksl-nl        """bksl-nl        if i == 0:bksl-nl            if j == 0:bksl-nl                return ...bksl-nl            else:bksl-nl                return  ...bksl-nl        elif j == 0:bksl-nl             return ...bksl-nl        else:bksl-nl            # premier sous-problème : alignement des derniers caractères des préfixes seq1[:i] et seq2[:j]bksl-nl            s1 = ...bksl-nl            # second sous-problème : le dernier caractère de seq1[:i]  est aligné avec un troubksl-nl            s2 =  ...bksl-nl            # troisième sous-problème  : le dernier caractère de seq1[:j]  est aligné avec un troubksl-nl            s3 =  ...bksl-nl            # formule de récurrence pour le calcul de score[i][j]bksl-nl            # sous-cas où les derniers caractères sont identiques dans le premier sous-problèmebksl-nl            if seq1[i - 1] == seq2[j - 1]:bksl-nl                return ...bksl-nl            # sous-cas où les derniers caractères sont différentsbksl-nl            else:bksl-nl                return  ...bksl-nl    bksl-nl    bksl-nl    n = len(seq1)bksl-nl    m = len(seq2)bksl-nl    return s(n, m)bksl-nlbksl-nldef testpy-undmeilleurpy-undscorepy-undrec():bksl-nl    assert meilleurpy-undscorepy-undrec('AGTC', 'ACTG') == 0bksl-nl    assert meilleurpy-undscorepy-undrec('GTT', 'CGTT') == 2bksl-nl    print("tests réussis")bksl-nl    bksl-nl#testpy-undmeilleurpy-undscorepy-undrec()bksl-nl</span><span id="corr_content_editor_81510f6aea385b20410bf2b328e871650a253204" class="py_mk_hide" data-strudel=""></span></p>
 <p><strong>A</strong></p>
 <p><strong>Z</strong></p>
-</div>
-<div class="tabbed-block">
+<details class="success">
+<summary>Solution</summary>
 <ol>
 <li>
 <p>Code  :</p>
@@ -6410,15 +6387,10 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
 </li>
 </ol>
 <p>On peut estimer que le nombre d'appels récursifs va croître de façopn exponentielle  avec les tailles <span class="arithmatex">\(n\)</span> et <span class="arithmatex">\(m\)</span>  des séquences car chaque appel engendre au moins deux nouveaux appels récursifs sur une profondeur égale à la taille maximale des deux séquences.  Une implémentation naïve de la solution récursive par <strong>programmation dynamique</strong> aura une <em>complexité exponentielle</em>, ce qui n'est pas mieux que pour une solution par <em>force brute</em>.</p>
+</details>
 </div>
-</div>
-</div>
-</div>
-<div class="admonition success">
+<div class="admonition question">
 <p class="admonition-title">Question 2</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="6:2"><input checked="checked" id="__tabbed_6_1" name="__tabbed_6" type="radio" /><input id="__tabbed_6_2" name="__tabbed_6" type="radio" /><div class="tabbed-labels"><label for="__tabbed_6_1">Énoncé</label><label for="__tabbed_6_2">Solution</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
 <ol>
 <li>Si on résout le problème d'alignement pour des séquences de longueur <span class="arithmatex">\(n\)</span> et <span class="arithmatex">\(m\)</span> en calculant <code>s(n,m)</code>, quel  nombre de sous-problèmes  <code>s(i,j)</code> faut-il résoudre avec <span class="arithmatex">\(i \in [0;n]\)</span> et <span class="arithmatex">\(j \in [0;m]\)</span> ?</li>
 <li>Quelle technique utilisée pour les problèmes de <em>rendu de monnaie</em> et de <em>somme maximale dans un triangle</em> permet d'éviter les calculs redondants et de calculer une seule fois les solutions des sous-problèmes ?</li>
@@ -6427,8 +6399,8 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
 <p><div class="py_mk_ide"  data-max="5"  data-max_size="90"  data-exclude="eval,exec" ><div class="wrapper" ><span id="comment_editor_660996b8f32f27de67f7246406eaff20d5bfed4d" class="comment">###</span><div class="line" id="editor_660996b8f32f27de67f7246406eaff20d5bfed4d"></div><div id="term_editor_660996b8f32f27de67f7246406eaff20d5bfed4d"  class="term_editor" ></div></div><button class="tooltip" onclick='play("editor_660996b8f32f27de67f7246406eaff20d5bfed4d","")'>            <img src="../../pyodide-mkdocs/icons8-play-64.png">            <span class="tooltiptext">Lancer</span>            </button><span style="display: inline-block; width:1em"></span><button class="tooltip" onclick='download("editor_660996b8f32f27de67f7246406eaff20d5bfed4d","C10/meilleur_score_rec_memo")'>            <img src="../../pyodide-mkdocs/icons8-download-64.png">            <span class="tooltiptext">Télécharger</span>            </button><span style="display: inline-block; width:0.3em"></span><button class="tooltip" onclick="document.getElementById('input_editor_660996b8f32f27de67f7246406eaff20d5bfed4d').click()" >            <img src="../../pyodide-mkdocs/icons8-upload-64.png">            <span class="tooltiptext">Téléverser</span>            </button>                <input type="file" id="input_editor_660996b8f32f27de67f7246406eaff20d5bfed4d" name="file" enctype="multipart/form-data" class="py_mk_hide"/><span style="display: inline-block; width:1em"></span><button class="tooltip" onclick='restart("editor_660996b8f32f27de67f7246406eaff20d5bfed4d")'>            <img src="../../pyodide-mkdocs/icons8-restart-64.png">            <span class="tooltiptext">Recharger</span>            </button><span style="display: inline-block; width:0.3em"></span><button class="tooltip" onclick='save("editor_660996b8f32f27de67f7246406eaff20d5bfed4d")'>            <img src="../../pyodide-mkdocs/icons8-save-64.png">            <span class="tooltiptext">Sauvegarder</span>            </button><span style="display: inline-block; width:1em"></span></div><span id="content_editor_660996b8f32f27de67f7246406eaff20d5bfed4d" class="py_mk_hide">from math import infbksl-nlbksl-nldef meilleurpy-undscorepy-undrecpy-undmemo(seq1, seq2):bksl-nl    """bksl-nl    Prend en paramètres deux chaines de caractères seq1 et seq2bksl-nl    Renvoie le meilleur score d'alignementbksl-nl    """bksl-nl    bksl-nl    def s(i, j):bksl-nl        """Fonction récursive auxiliairebksl-nl        Calcule et renvoie score[i][j]bksl-nl        """bksl-nl        if score[i][j] == -inf:     bksl-nl            # cas de basebksl-nl            if i == 0:bksl-nl                if j == 0:bksl-nl                    score[i][j] = ...bksl-nl                else:bksl-nl                    score[i][j] = ...bksl-nl            elif j == 0:bksl-nl                 score[i][j] = ...bksl-nl            else:bksl-nl                # premier sous-problème : alignement des derniers caractères des préfixes seq1[:i] et seq2[:j]bksl-nl                s1 = ...bksl-nl                # second sous-problème : le dernier caractère de seq1[:i]  est aligné avec un troubksl-nl                s2 =  ...bksl-nl                # troisième sous-problème  : le dernier caractère de seq1[:j]  est aligné avec un troubksl-nl                s3 =  ...bksl-nl                # formule de récurrence pour le calcul de score[i][j]bksl-nl                # sous-cas où les derniers caractères sont identiques dans le premier sous-problèmebksl-nl                if seq1[i - 1] == seq2[j - 1]:bksl-nl                    score[i][j] = ...bksl-nl                # sous-cas où les derniers caractères sont différentsbksl-nl                else:bksl-nl                    score[i][j] = ...bksl-nl        return score[i][j]bksl-nl    bksl-nl    bksl-nl    n = len(seq1)bksl-nl    m = len(seq2)bksl-nl    # tableau de mémoisationbksl-nl    # score[i][j] est le meilleur score d'alignement de seq1[:i] et seq2[:j]bksl-nl    score = [[-inf for j in range(m + 1)] for i in range(n + 1)]bksl-nl    return s(n, m)bksl-nlbksl-nldef testpy-undmeilleurpy-undscorepy-undrecpy-undmemo():bksl-nl    assert meilleurpy-undscorepy-undrecpy-undmemo('AGTACG', 'ACATAG') == 1bksl-nl    assert meilleurpy-undscorepy-undrecpy-undmemo('GTTAACC', 'CGTAAC') == 2bksl-nl    assert meilleurpy-undscorepy-undrecpy-undmemo('GTAGTAAACGTTCACC', 'CGGTCAGTAAC') == -1bksl-nl    print("tests réussis")bksl-nl    bksl-nltestpy-undmeilleurpy-undscorepy-undrecpy-undmemo()bksl-nl</span><span id="corr_content_editor_660996b8f32f27de67f7246406eaff20d5bfed4d" class="py_mk_hide" data-strudel=""></span></p>
 <p><strong>A</strong></p>
 <p><strong>Z</strong></p>
-</div>
-<div class="tabbed-block">
+<details class="success">
+<summary>Solution</summary>
 <ol>
 <li>Le nombre de sous-problèmes <span class="arithmatex">\(s(i,j)\)</span>  à résoudre avec <span class="arithmatex">\(i \in [0;n]\)</span> et <span class="arithmatex">\(j \in [0;m]\)</span> est <span class="arithmatex">\((n + 1) \times (m +1)\)</span>.</li>
 <li>La complexité de l'implémentation  naïve  de la solution récursive par programmation dynamique a une <em>complexité exponentielle</em> par rapport aux tailles <span class="arithmatex">\(n\)</span> et <span class="arithmatex">\(m\)</span> des séquences, alors que le nombre de sous-problèmes est polynomial. La technique de <strong>mémoïsation</strong>  consiste à enregistrer dans une structure (tableau ou dictionnaire) la solution de chaque sous-problème une fois qu'elle est calculée et d'aller la lire dans cette structure (il faut que la lecture soit en temps constant) quand on en a besoin.</li>
@@ -6536,15 +6508,13 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
 </code></pre></div></td></tr></table></div>
 </li>
 </ol>
-</div>
-</div>
-</div>
+</details>
 </div>
 </div>
 <h1 id="resolution-iterative-par-programmation-dynamique">Résolution itérative par programmation dynamique<a class="headerlink" href="#resolution-iterative-par-programmation-dynamique" title="Permanent link">⚓︎</a></h1>
 <div class="admonition question">
 <p class="admonition-title">Exercice 11</p>
-<div class="admonition success">
+<div class="admonition question">
 <p class="admonition-title">Question 1</p>
 <p>On reprend l'exemple  de l'exercice 9 avec le calcul du score maximal d'alignment pour la séquence  <code>seq1</code> = 'AGTACG' et la séquence <code>seq2</code>= 'ACATAG'.</p>
 <div class="admonition note">
@@ -6563,9 +6533,6 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
 </ul>
 <p><img alt="alt" src="img/schema_recurrence.png" /> </p>
 </div>
-<div class="tabbed-set tabbed-alternate" data-tabs="7:2"><input checked="checked" id="__tabbed_7_1" name="__tabbed_7" type="radio" /><input id="__tabbed_7_2" name="__tabbed_7" type="radio" /><div class="tabbed-labels"><label for="__tabbed_7_1">Énoncé</label><label for="__tabbed_7_2">Solution</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
 <p>Le score maximal d'alignement des séquences <code>seq1</code> et <code>seq2</code>  sera contenu dans <code>score[6][6]</code>. Pour le calculer on va procéder du <em>bas</em> (les plus petits sous-problèmes) vers le <em>haut</em> (le problème global) en progressant par index <code>i</code> de ligne et <code>j</code> de colonne  croissants. </p>
 <p>C'est la version <em>itérative</em> de résolution du <em>problème d'alignement de séquences</em> par <strong>programmation dynamique</strong>.</p>
 <p>Recopier et compléter le tableau ci-dessous.</p>
@@ -6674,8 +6641,8 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
 </tr>
 </tbody>
 </table>
-</div>
-<div class="tabbed-block">
+<details class="success">
+<summary>Solution</summary>
 <table>
 <thead>
 <tr>
@@ -6782,21 +6749,16 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
 </tbody>
 </table>
 <p>On retrouve que le score maximal d'alignement de la séquence  <code>seq1</code> = 'AGTACG' et la séquence <code>seq2</code>= 'ACATAG' est 1.</p>
+</details>
 </div>
-</div>
-</div>
-</div>
-<div class="admonition success">
+<div class="admonition question">
 <p class="admonition-title">Question 2</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="8:2"><input checked="checked" id="__tabbed_8_1" name="__tabbed_8" type="radio" /><input id="__tabbed_8_2" name="__tabbed_8" type="radio" /><div class="tabbed-labels"><label for="__tabbed_8_1">Énoncé</label><label for="__tabbed_8_2">Solution</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
 <p>Compléter le code ci-dessous qui implémente cette méthode itérative de résolution par <strong>programmation dynamique</strong>.  Les solutions des sous-problèmes sont mémorisées dans un tableau  <code>score</code> à deux dimensions.</p>
 <p><div class="py_mk_ide"  data-max="5"  data-max_size="90"  data-exclude="eval,exec" ><div class="wrapper" ><span id="comment_editor_88e2824077895bb04b6235a8b5ffd99e77743ba4" class="comment">###</span><div class="line" id="editor_88e2824077895bb04b6235a8b5ffd99e77743ba4"></div><div id="term_editor_88e2824077895bb04b6235a8b5ffd99e77743ba4"  class="term_editor" ></div></div><button class="tooltip" onclick='play("editor_88e2824077895bb04b6235a8b5ffd99e77743ba4","")'>            <img src="../../pyodide-mkdocs/icons8-play-64.png">            <span class="tooltiptext">Lancer</span>            </button><span style="display: inline-block; width:1em"></span><button class="tooltip" onclick='download("editor_88e2824077895bb04b6235a8b5ffd99e77743ba4","C10/meilleur_score_iter")'>            <img src="../../pyodide-mkdocs/icons8-download-64.png">            <span class="tooltiptext">Télécharger</span>            </button><span style="display: inline-block; width:0.3em"></span><button class="tooltip" onclick="document.getElementById('input_editor_88e2824077895bb04b6235a8b5ffd99e77743ba4').click()" >            <img src="../../pyodide-mkdocs/icons8-upload-64.png">            <span class="tooltiptext">Téléverser</span>            </button>                <input type="file" id="input_editor_88e2824077895bb04b6235a8b5ffd99e77743ba4" name="file" enctype="multipart/form-data" class="py_mk_hide"/><span style="display: inline-block; width:1em"></span><button class="tooltip" onclick='restart("editor_88e2824077895bb04b6235a8b5ffd99e77743ba4")'>            <img src="../../pyodide-mkdocs/icons8-restart-64.png">            <span class="tooltiptext">Recharger</span>            </button><span style="display: inline-block; width:0.3em"></span><button class="tooltip" onclick='save("editor_88e2824077895bb04b6235a8b5ffd99e77743ba4")'>            <img src="../../pyodide-mkdocs/icons8-save-64.png">            <span class="tooltiptext">Sauvegarder</span>            </button><span style="display: inline-block; width:1em"></span></div><span id="content_editor_88e2824077895bb04b6235a8b5ffd99e77743ba4" class="py_mk_hide">def meilleurpy-undscorepy-unditer(seq1, seq2):bksl-nl    """bksl-nl    Prend en paramètres deux chaines de caractères seq1 et seq2bksl-nl    Renvoie le meilleur score d'alignementbksl-nl    """bksl-nl    n = len(seq1)bksl-nl    m = len(seq2)bksl-nl    # score[i][j] est le meilleur score d'alignement de seq1[:i] et seq2[:j]bksl-nl    score = [[0 for j in range(m + 1)] for i in range(n + 1)]bksl-nl    for i in range(n + 1):bksl-nl        score[i][0] = ...bksl-nl    for j in range(m + 1):bksl-nl        score[0][j] = ...bksl-nl    for i in range(1, n + 1):bksl-nl        for j in range(1, m + 1):            bksl-nl            # premier sous-problème : alignement des derniers caractères des préfixes seq1[:i] et seq2[:j]bksl-nl            s1 = ...bksl-nl            # second sous-problème : le dernier caractère de seq1[:i]  est aligné avec un troubksl-nl            s2 =  ...bksl-nl            # troisième sous-problème  : le dernier caractère de seq1[:j]  est aligné avec un troubksl-nl            s3 =  ...bksl-nl            # formule de récurrence pour le calcul de score[i][j]bksl-nl            # sous-cas où les derniers caractères sont identiques dans le premier sous-problèmebksl-nl            if seq1[i - 1] == seq2[j - 1]:bksl-nl                score[i][j] = ...bksl-nl            # sous-cas où les derniers caractères sont différentsbksl-nl            else:bksl-nl                score[i][j] = ...bksl-nl    # le score de Needle-Wunsch de seq1 et seq2 est la valeur de la dernière cas du tableaubksl-nl    return score[n][m]bksl-nlbksl-nldef testpy-undmeilleurpy-undscorepy-unditer():bksl-nl    assert meilleurpy-undscorepy-unditer('AGTACG', 'ACATAG') == 1bksl-nl    assert meilleurpy-undscorepy-unditer('GTTAACC', 'CGTAAC') == 2bksl-nl    print("tests réussis")bksl-nl</span><span id="corr_content_editor_88e2824077895bb04b6235a8b5ffd99e77743ba4" class="py_mk_hide" data-strudel=""></span></p>
 <p><strong>A</strong></p>
 <p><strong>Z</strong></p>
-</div>
-<div class="tabbed-block">
+<details class="success">
+<summary>Solution</summary>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
 <span class="normal"> 2</span>
 <span class="normal"> 3</span>
@@ -6867,9 +6829,7 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
     <span class="k">assert</span> <span class="n">meilleur_score_iter</span><span class="p">(</span><span class="s1">&#39;GTTAACC&#39;</span><span class="p">,</span> <span class="s1">&#39;CGTAAC&#39;</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span>
     <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;tests réussis&quot;</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
-</div>
-</div>
-</div>
+</details>
 </div>
 </div>
 <h1 id="reconstruction-dune-alignement-optimal">Reconstruction d'une alignement optimal<a class="headerlink" href="#reconstruction-dune-alignement-optimal" title="Permanent link">⚓︎</a></h1>
@@ -6877,17 +6837,14 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
 <p class="admonition-title">Exercice 12</p>
 <p>Dans cet exercice, on met en oeuvre l'étape 3 caractéristique de la <strong>programmation dynamique</strong> : la construction d'un alignement de deux séquences qui   réalise un score maximal.</p>
 <p>Comme pour le problème de la somme dans un triangle, on remplit d'abord le tableau <code>score</code> à deux dimensions             pour tous les sous-problèmes <code>score[i][j]</code>. Pour cela, on procède par <strong>programmation dynamique</strong> itérativement ou récursivement avec mémoïsation, comme dans les exercices 10 et 11. Une fois le tableau rempli on le parcourt du <em>haut</em> (<code>i</code> égal à <code>n</code> et <code>j</code> égal à <code>m</code>) vers le <em>bas</em>  (les cas de bases avec <code>i</code> ou <code>j</code> égal à 0). On  tient à jour une liste <code>alignement</code> de deux chaînes de caractères avec <code>alignement[0]</code> pour l'alignement de la séquence <code>seq1</code> et <code>alignement[1]</code> pour l'alignement de la séquence <code>seq2</code>.</p>
-<div class="admonition success">
+<div class="admonition question">
 <p class="admonition-title">Question 1</p>
-<div class="tabbed-set tabbed-alternate" data-tabs="9:2"><input checked="checked" id="__tabbed_9_1" name="__tabbed_9" type="radio" /><input id="__tabbed_9_2" name="__tabbed_9" type="radio" /><div class="tabbed-labels"><label for="__tabbed_9_1">Énoncé</label><label for="__tabbed_9_2">Solution</label></div>
-<div class="tabbed-content">
-<div class="tabbed-block">
 <p>Compléter le code de <code>meilleur_alignement_iter</code> qui prend en paramètres deux séquences sous forme de chaînes de caractères et qui renvoie un couple avec le score maximal d'alignement et un alignement  le réalisant, qui est une liste de deux chaînes de caractères.</p>
 <p><div class="py_mk_ide"  data-max="5"  data-max_size="90"  data-exclude="eval,exec" ><div class="wrapper" ><span id="comment_editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880" class="comment">###</span><div class="line" id="editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880"></div><div id="term_editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880"  class="term_editor" ></div></div><button class="tooltip" onclick='play("editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880","")'>            <img src="../../pyodide-mkdocs/icons8-play-64.png">            <span class="tooltiptext">Lancer</span>            </button><span style="display: inline-block; width:1em"></span><button class="tooltip" onclick='download("editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880","C10/meilleur_alignement_iter")'>            <img src="../../pyodide-mkdocs/icons8-download-64.png">            <span class="tooltiptext">Télécharger</span>            </button><span style="display: inline-block; width:0.3em"></span><button class="tooltip" onclick="document.getElementById('input_editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880').click()" >            <img src="../../pyodide-mkdocs/icons8-upload-64.png">            <span class="tooltiptext">Téléverser</span>            </button>                <input type="file" id="input_editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880" name="file" enctype="multipart/form-data" class="py_mk_hide"/><span style="display: inline-block; width:1em"></span><button class="tooltip" onclick='restart("editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880")'>            <img src="../../pyodide-mkdocs/icons8-restart-64.png">            <span class="tooltiptext">Recharger</span>            </button><span style="display: inline-block; width:0.3em"></span><button class="tooltip" onclick='save("editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880")'>            <img src="../../pyodide-mkdocs/icons8-save-64.png">            <span class="tooltiptext">Sauvegarder</span>            </button><span style="display: inline-block; width:1em"></span></div><span id="content_editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880" class="py_mk_hide">def meilleurpy-undalignementpy-unditer(seq1, seq2):bksl-nl    """bksl-nl    Prend en paramètres deux chaines de caractères seq1 et seq2bksl-nl    Renvoie un couple le score maximal d'alignement et un alignementbksl-nl    le réalisant qui est une liste de deux chaînes de caractèresbksl-nl    """bksl-nl    # ---------------------------------------------------- #bksl-nl    # Calcul du score maximal par prog dynamique          #bksl-nl    #  on remplit le tableau score du bas vers le haut     #bksl-nl    #  on parcourt les sous-problèmes par index croissants #bksl-nl    # ---------------------------------------------------- #bksl-nl    n = len(seq1)bksl-nl    m = len(seq2)bksl-nl    # score[i][j] est le meilleur score d'alignement de seq1[:i] et seq2[:j]bksl-nl    score = [[0 for j in range(m + 1)] for i in range(n + 1)]bksl-nl    for i in range(n + 1):bksl-nl        score[i][0] = -ibksl-nl    for j in range(m + 1):bksl-nl        score[0][j] = -jbksl-nl    for i in range(1, n + 1):bksl-nl        for j in range(1, m + 1):            bksl-nl            # premier sous-problème : alignement des derniers caractères des préfixes seq1[:i] et seq2[:j]bksl-nl            s1 = ...bksl-nl            # second sous-problème : le dernier caractère de seq1[:i]  est aligné avec un troubksl-nl            s2 =  ...bksl-nl            # troisième sous-problème  : le dernier caractère de seq1[:j]  est aligné avec un troubksl-nl            s3 =  ...bksl-nl            # formule de récurrence pour le calcul de score[i][j]bksl-nl            # sous-cas où les derniers caractères sont identiques dans le premier sous-problèmebksl-nl            if seq1[i - 1] == seq2[j - 1]:bksl-nl                score[i][j] = ...bksl-nl            # sous-cas où les derniers caractères sont différentsbksl-nl            else:bksl-nl                score[i][j] = ...bksl-nl    # le score de Needle-Wunsch de seq1 et seq2 est la valeur de la dernière cas du tableaubksl-nl    # index du sous-problème : i index de ligne et j index de colonnebksl-nl    i, j = n, mbksl-nl    s = score[i][j]bksl-nl    # ----------------------------------------------- #bksl-nl    # Reconstruction d'un alignement de score maximal #bksl-nl    # On redescend du haut vers le bas                #bksl-nl    # On parcourt les choix successifs  à rebours     #bksl-nl    # Jusqu'à ce que i ou j soit nul (cas de base)    #bksl-nl    # ----------------------------------------------- #bksl-nl    bksl-nl    # alignement[0] est un alignement optimal pour seq1bksl-nl    # alignement[1] est un alignement optimal pour seq2bksl-nl    alignement = ['', '']    bksl-nl    while i != 0 and j != 0:bksl-nl        s1 = score[i - 1][j - 1]bksl-nl        s2 = score[i][j - 1]bksl-nl        s3 =  score[i - 1][j]bksl-nl        # à compléterbksl-nl        ...bksl-nl    # si i différent de 0 on aligne seq1[:i] avec i py-str 'py-und' bksl-nl    if i != 0:bksl-nl        alignement[0] = ...bksl-nl        alignement[1] = ...bksl-nl    # si j différent de 0 on aligne j py-str 'py-und'  avec seq2[:j]bksl-nl    if j != 0:bksl-nl        alignement[0] = ...bksl-nl        alignement[1] = ...bksl-nl    return (score[n][m], alignement)bksl-nl        bksl-nlbksl-nldef testpy-undmeilleurpy-undalignementpy-unditer():bksl-nl    assert meilleurpy-undalignementpy-unditer('GTTAACC', 'CGTAAC') == (2, ['py-undGTTAACC', 'CGpy-undTAApy-undC'])bksl-nl    assert meilleurpy-undalignementpy-unditer('AGTACG', 'ACATAG') == (1, ['Apy-undGTACG', 'ACATApy-undG'])bksl-nl    print("tests réussis")bksl-nl    bksl-nlbksl-nl</span><span id="corr_content_editor_d5f7373bfc2c180b8b4c40f50c3893c67fc18880" class="py_mk_hide" data-strudel=""></span></p>
 <p><strong>A</strong></p>
 <p><strong>Z</strong></p>
-</div>
-<div class="tabbed-block">
+<details class="success">
+<summary>Solution</summary>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
 <span class="normal"> 2</span>
 <span class="normal"> 3</span>
@@ -7058,9 +7015,7 @@ Cette <strong>sous-structure optimale</strong> est caractéristique de la possib
     <span class="k">assert</span> <span class="n">meilleur_alignement_iter</span><span class="p">(</span><span class="s1">&#39;AGTACG&#39;</span><span class="p">,</span> <span class="s1">&#39;ACATAG&#39;</span><span class="p">)</span> <span class="o">==</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="p">[</span><span class="s1">&#39;A_GTACG&#39;</span><span class="p">,</span> <span class="s1">&#39;ACATA_G&#39;</span><span class="p">])</span>
     <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;tests réussis&quot;</span><span class="p">)</span>
 </code></pre></div></td></tr></table></div>
-</div>
-</div>
-</div>
+</details>
 </div>
 </div>
 
