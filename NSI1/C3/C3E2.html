@@ -107,7 +107,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#exercices-entiers-relatifs-et-complement-a-2" class="md-skip">
+        <a href="#exercices-entiers-relatifs-et-complement-a-2-serie-1" class="md-skip">
           Aller au contenu
         </a>
       
@@ -1208,27 +1208,99 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#partie-a-automatismes" class="md-nav__link">
+  <a href="#exercice-1-additions-binaires-sur-4-et-8-bits" class="md-nav__link">
     <span class="md-ellipsis">
-      Partie A – Automatismes
+      Exercice 1 – Additions binaires sur 4 et 8 bits
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#partie-b-raisonner" class="md-nav__link">
+  <a href="#exercice-2-la-fausse-bonne-idee" class="md-nav__link">
     <span class="md-ellipsis">
-      Partie B – Raisonner
+      Exercice 2 – La fausse bonne idée
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#partie-c-sur-machine" class="md-nav__link">
+  <a href="#exercice-3-lire-le-cercle" class="md-nav__link">
     <span class="md-ellipsis">
-      Partie C – Sur machine
+      Exercice 3 – Lire le cercle
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-4-coder-et-decoder-sur-8-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exercice 4 – Coder et décoder sur 8 bits
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-5-vrai-ou-faux" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exercice 5 – Vrai ou faux ?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-6-calculer-avec-ladditionneur" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exercice 6 – Calculer avec l'additionneur
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-7-combien-de-bits" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exercice 7 – Combien de bits ?
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-8-le-bug-de-lan-2038" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exercice 8 – Le bug de l'an 2038
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-9-programmer-le-complement-a-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exercice 9 – Programmer le complément à 2
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-10-analyser-le-code-dune-ressource" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⭐ Exercice 10 – Analyser le code d'une ressource
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-11-une-astuce-de-calcul-mental" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⭐ Exercice 11 – Une astuce de calcul mental
     </span>
   </a>
   
@@ -6035,71 +6107,63 @@
 
 
 
-<h1 id="exercices-entiers-relatifs-et-complement-a-2">Exercices – Entiers relatifs et complément à 2<a class="headerlink" href="#exercices-entiers-relatifs-et-complement-a-2" title="Permanent link">⚓︎</a></h1>
+<h1 id="exercices-entiers-relatifs-et-complement-a-2-serie-1">✏️ Exercices Entiers relatifs et complément à 2 (Série 1)<a class="headerlink" href="#exercices-entiers-relatifs-et-complement-a-2-serie-1" title="Permanent link">⚓︎</a></h1>
 <div class="admonition abstract">
-<p class="admonition-title">Repères</p>
-<p>Cours associé : <a href="C3C2.html">Coder un entier relatif : le complément à 2</a>.</p>
-<p>★ : automatismes, pour tous. ★★ : raisonnement. ★★★ : approfondissement. Les exercices 1 à 8 se font <strong>sans machine</strong> ; les exercices 9 et 10 sur machine, avec le fichier <a href="code/relatifs_tp.py"><code>relatifs_tp.py</code></a>.</p>
+<p class="admonition-title">Objectifs de la série</p>
+<ol>
+<li><strong>Expliquer</strong> pourquoi on n'utilise pas un simple « bit de signe » (exercice 2).</li>
+<li><strong>Coder</strong> et <strong>décoder</strong> un entier relatif en complément à 2 (exercices 3, 4, 5, 9, 10 et 11).</li>
+<li><strong>Donner</strong> l'intervalle des entiers représentables sur <span class="arithmatex">\(n\)</span> bits (exercices 5 et 8).</li>
+<li><strong>Additionner</strong> deux codes et <strong>repérer</strong> un dépassement de capacité (exercices 1, 3, 6 et 8).</li>
+<li><strong>Évaluer</strong> le nombre de bits nécessaires pour une somme ou un produit (exercice 7).</li>
+</ol>
 </div>
-<h2 id="partie-a-automatismes">Partie A – Automatismes<a class="headerlink" href="#partie-a-automatismes" title="Permanent link">⚓︎</a></h2>
-<div class="admonition question">
-<p class="admonition-title">Exercice 1 ★ – Additions binaires sur 4 et 8 bits</p>
+<p>Ces exercices accompagnent le cours <a href="C3C2.html">C3C2</a>. Les exercices 1 à 4 sont des automatismes, pour tous. Les exercices 5 à 8 demandent de raisonner, l'exercice 9 de programmer. Les exercices marqués ⭐ sont des prolongements, pour ceux qui ont terminé les autres.</p>
+<p>Les exercices 1 à 8 se font <strong>sans machine</strong>. Les exercices 9 à 11 se font sur machine, avec le fichier <a href="code/relatifs_tp.py"><code>relatifs_tp.py</code></a>.</p>
+<h2 id="exercice-1-additions-binaires-sur-4-et-8-bits">Exercice 1 – Additions binaires sur 4 et 8 bits<a class="headerlink" href="#exercice-1-additions-binaires-sur-4-et-8-bits" title="Permanent link">⚓︎</a></h2>
 <p>Posez les additions suivantes en faisant apparaître les retenues. Donnez le résultat <strong>sur le nombre de bits indiqué</strong>, puis dites s'il y a une retenue sortante.</p>
-<ul>
+<ol>
 <li><span class="arithmatex">\(0110 + 0101\)</span> (4 bits)</li>
 <li><span class="arithmatex">\(1111 + 0001\)</span> (4 bits)</li>
 <li><span class="arithmatex">\(1011\,0110 + 0101\,1011\)</span> (8 bits)</li>
-</ul>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Exercice 2 ★ – La fausse bonne idée</p>
+</ol>
+<h2 id="exercice-2-la-fausse-bonne-idee">Exercice 2 – La fausse bonne idée<a class="headerlink" href="#exercice-2-la-fausse-bonne-idee" title="Permanent link">⚓︎</a></h2>
 <p>On code les entiers sur 4 bits en « signe et valeur absolue ».</p>
 <ol>
 <li>Donnez le code de <span class="arithmatex">\(3\)</span>, de <span class="arithmatex">\(-3\)</span> et de <span class="arithmatex">\(-6\)</span>.</li>
 <li>Donnez les deux codes de zéro.</li>
 <li>Additionnez les codes de <span class="arithmatex">\(3\)</span> et de <span class="arithmatex">\(-3\)</span> avec un additionneur à 4 bits. Quel entier ce code représente-t-il ? Concluez.</li>
 </ol>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Exercice 3 ★ – Lire le cercle</p>
-<p>À l'aide du cercle du cours (§ 3) :</p>
+<h2 id="exercice-3-lire-le-cercle">Exercice 3 – Lire le cercle<a class="headerlink" href="#exercice-3-lire-le-cercle" title="Permanent link">⚓︎</a></h2>
+<p>Le cercle suivant, vu dans le cours (section 3.2), donne les 16 codes sur 4 bits et les entiers relatifs qu'ils représentent en complément à 2.</p>
+<p><img alt="Les 16 codes sur 4 bits disposés sur un cercle. De 0000 à 0111, ils codent 0 à 7 ; de 1000 à 1111, ils codent -8 à -1. Ajouter 1 fait tourner d'un cran dans le sens des aiguilles d'une montre. Passer de 1111 à 0000 donne -1 + 1 = 0, résultat juste ; passer de 0111 à 1000 donne 7 + 1 = -8 : c'est un dépassement" src="img/cercle_4bits.svg" /></p>
 <ol>
 <li>Quel entier relatif est codé par <span class="arithmatex">\(1111\)</span> ? par <span class="arithmatex">\(1000\)</span> ? par <span class="arithmatex">\(0111\)</span> ?</li>
 <li>Que donne l'additionneur pour <span class="arithmatex">\(0111 + 0001\)</span> ? Quel entier relatif ce code représente-t-il ? Comment s'appelle ce phénomène ?</li>
 <li>Que donne l'additionneur pour <span class="arithmatex">\(1111 + 0001\)</span> ? Le résultat est-il juste ?</li>
 </ol>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Exercice 4 ★ – Coder et décoder sur 8 bits</p>
+<h2 id="exercice-4-coder-et-decoder-sur-8-bits">Exercice 4 – Coder et décoder sur 8 bits<a class="headerlink" href="#exercice-4-coder-et-decoder-sur-8-bits" title="Permanent link">⚓︎</a></h2>
 <ol>
-<li>
-<p>Donnez le code en complément à 2 sur 8 bits de</p>
-<ul>
+<li>Donnez le code en complément à 2 sur 8 bits des entiers suivants.<ol>
 <li><span class="arithmatex">\(-1\)</span></li>
 <li><span class="arithmatex">\(-128\)</span></li>
 <li><span class="arithmatex">\(-42\)</span></li>
 <li><span class="arithmatex">\(100\)</span></li>
 <li><span class="arithmatex">\(-100\)</span></li>
 <li><span class="arithmatex">\(127\)</span></li>
-</ul>
+</ol>
 </li>
-<li>
-<p>Quel entier relatif est codé par :</p>
-<ul>
+<li>Quel entier relatif est représenté par chacun des codes suivants ? Utilisez au moins une fois chacune des deux méthodes du cours (section 6).<ol>
 <li><span class="arithmatex">\(1111\,1110\)</span></li>
 <li><span class="arithmatex">\(1000\,0000\)</span></li>
 <li><span class="arithmatex">\(0111\,1111\)</span></li>
 <li><span class="arithmatex">\(1101\,0110\)</span></li>
 <li><span class="arithmatex">\(1011\,0110\)</span></li>
 <li><span class="arithmatex">\(0010\,1010\)</span></li>
-</ul>
+</ol>
 </li>
 </ol>
-<p>Pour la question 2, utilisez au moins une fois chacune des deux méthodes du cours.</p>
-</div>
-<h2 id="partie-b-raisonner">Partie B – Raisonner<a class="headerlink" href="#partie-b-raisonner" title="Permanent link">⚓︎</a></h2>
-<div class="admonition question">
-<p class="admonition-title">Exercice 5 ★★ – Vrai ou faux ?</p>
+<h2 id="exercice-5-vrai-ou-faux">Exercice 5 – Vrai ou faux ?<a class="headerlink" href="#exercice-5-vrai-ou-faux" title="Permanent link">⚓︎</a></h2>
 <p>Justifiez chaque réponse, au besoin par un contre-exemple.</p>
 <ol>
 <li>En complément à 2, le code de <span class="arithmatex">\(-x\)</span> s'obtient en changeant seulement le bit de poids fort du code de <span class="arithmatex">\(x\)</span>.</li>
@@ -6108,29 +6172,23 @@
 <li>Sur 16 bits, le plus grand entier représentable est <span class="arithmatex">\(32\,767\)</span>.</li>
 <li>Le code <span class="arithmatex">\(1111\,1111\)</span> représente <span class="arithmatex">\(255\)</span>.</li>
 </ol>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Exercice 6 ★★ – Calculer avec l'additionneur</p>
+<h2 id="exercice-6-calculer-avec-ladditionneur">Exercice 6 – Calculer avec l'additionneur<a class="headerlink" href="#exercice-6-calculer-avec-ladditionneur" title="Permanent link">⚓︎</a></h2>
 <p>Les entiers sont codés en complément à 2 sur 8 bits. Pour chaque calcul : codez les deux nombres, posez l'addition (une soustraction devient l'addition de l'opposé), donnez le code obtenu et l'entier qu'il représente. Dites si le résultat est juste ; sinon, expliquez pourquoi.</p>
-<ul>
+<ol>
 <li><span class="arithmatex">\(100 + (-30)\)</span></li>
 <li><span class="arithmatex">\(45 - 60\)</span></li>
 <li><span class="arithmatex">\(100 + 50\)</span></li>
 <li><span class="arithmatex">\((-100) + (-100)\)</span></li>
 <li><span class="arithmatex">\((-1) + (-1)\)</span></li>
-</ul>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Exercice 7 ★★ – Combien de bits ?</p>
+</ol>
+<h2 id="exercice-7-combien-de-bits">Exercice 7 – Combien de bits ?<a class="headerlink" href="#exercice-7-combien-de-bits" title="Permanent link">⚓︎</a></h2>
 <ol>
 <li>Combien de bits faut-il pour écrire <span class="arithmatex">\(200\)</span> ? et <span class="arithmatex">\(150\)</span> ?</li>
 <li>Sans les calculer, donnez un nombre de bits suffisant pour écrire <span class="arithmatex">\(200 + 150\)</span> et <span class="arithmatex">\(200 \times 150\)</span>.</li>
 <li>Vérifiez en calculant ces deux nombres et leur nombre de bits. Les nombres de bits trouvés à la question 2 sont-ils atteints ?</li>
 <li>Un programme multiplie deux entiers naturels de 32 bits. Sur combien de bits faut-il prévoir le résultat pour être certain qu'il tienne ?</li>
 </ol>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Exercice 8 ★★ – Le bug de l'an 2038</p>
+<h2 id="exercice-8-le-bug-de-lan-2038">Exercice 8 – Le bug de l'an 2038<a class="headerlink" href="#exercice-8-le-bug-de-lan-2038" title="Permanent link">⚓︎</a></h2>
 <p>De nombreux systèmes enregistrent une date comme le nombre de secondes écoulées depuis le 1ᵉʳ janvier 1970 à 0 h (UTC), dans un entier signé de 32 bits codé en complément à 2.</p>
 <ol>
 <li>Quel est le plus grand nombre de secondes que l'on peut enregistrer ?</li>
@@ -6138,10 +6196,7 @@
 <li>Que contient le compteur une seconde plus tard ? Quelle date le système affichera-t-il alors, à peu près ?</li>
 <li>Proposez deux solutions pour corriger ce problème.</li>
 </ol>
-</div>
-<h2 id="partie-c-sur-machine">Partie C – Sur machine<a class="headerlink" href="#partie-c-sur-machine" title="Permanent link">⚓︎</a></h2>
-<div class="admonition question">
-<p class="admonition-title">Exercice 9 ★★ – Programmer le complément à 2</p>
+<h2 id="exercice-9-programmer-le-complement-a-2">Exercice 9 – Programmer le complément à 2<a class="headerlink" href="#exercice-9-programmer-le-complement-a-2" title="Permanent link">⚓︎</a></h2>
 <p>Dans le fichier <code>relatifs_tp.py</code>, complétez les fonctions suivantes en respectant leur <strong>spécification</strong> (docstring), puis exécutez le fichier pour lancer les tests.</p>
 <ol>
 <li><code>code_c2(x, n)</code> renvoie le code de l'entier relatif <code>x</code> sur <code>n</code> bits, sous forme de chaîne. Elle vérifie ses préconditions avec <code>assert</code>.</li>
@@ -6154,28 +6209,57 @@
 </details>
 <details class="tip">
 <summary>Coup de pouce pour <code>valeur_c2</code></summary>
-<p>Convertissez d'abord le code comme un entier naturel <span class="arithmatex">\(v\)</span> (cours 1). Si le premier caractère est <code>'1'</code>, l'entier codé est <span class="arithmatex">\(v - 2^n\)</span>, où <span class="arithmatex">\(n\)</span> est la longueur du code.</p>
+<p>Convertissez d'abord le code comme un entier naturel <span class="arithmatex">\(v\)</span> (cours <a href="C3C1.html">C3C1</a>, section 4). Si le premier caractère est <code>'1'</code>, l'entier codé est <span class="arithmatex">\(v - 2^n\)</span>, où <span class="arithmatex">\(n\)</span> est la longueur du code.</p>
 </details>
-</div>
-<div class="admonition question">
-<p class="admonition-title">Exercice 10 ★★★ – Analyser le code d'une ressource</p>
-<p>Le fichier <code>relatifs_tp.py</code> contient deux fonctions <code>cp1</code> et <code>cp2</code>, tirées d'une ressource officielle.</p>
+<h2 id="exercice-10-analyser-le-code-dune-ressource">⭐ Exercice 10 – Analyser le code d'une ressource<a class="headerlink" href="#exercice-10-analyser-le-code-dune-ressource" title="Permanent link">⚓︎</a></h2>
+<p>Le fichier <code>relatifs_tp.py</code> contient deux fonctions <code>cp1</code> et <code>cp2</code>, tirées de la ressource officielle « Représentation des entiers relatifs » (Eduscol). La fonction <code>cp1</code> renvoie le complément à 1 d'un code : elle remplace chaque <code>'0'</code> par <code>'1'</code>, et chaque <code>'1'</code> par <code>'0'</code>. Voici la fonction <code>cp2</code>.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">cp2</span><span class="p">(</span><span class="n">code</span><span class="p">):</span>
+    <span class="n">taille</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">code</span><span class="p">)</span>
+    <span class="n">code_cp1</span> <span class="o">=</span> <span class="n">cp1</span><span class="p">(</span><span class="n">code</span><span class="p">)</span>
+    <span class="n">retenue</span> <span class="o">=</span> <span class="mi">1</span>
+    <span class="n">code_cp2</span> <span class="o">=</span> <span class="s2">&quot;&quot;</span>
+    <span class="n">j</span> <span class="o">=</span> <span class="n">taille</span>
+    <span class="k">while</span> <span class="n">j</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="n">j</span> <span class="o">-=</span> <span class="mi">1</span>
+        <span class="k">if</span> <span class="n">retenue</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">code_cp1</span><span class="p">[</span><span class="n">j</span><span class="p">]</span> <span class="o">==</span> <span class="s1">&#39;0&#39;</span><span class="p">:</span>
+                <span class="n">code_cp2</span> <span class="o">=</span> <span class="s1">&#39;1&#39;</span> <span class="o">+</span> <span class="n">code_cp2</span>
+                <span class="n">retenue</span> <span class="o">=</span> <span class="mi">0</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">code_cp2</span> <span class="o">=</span> <span class="s1">&#39;0&#39;</span> <span class="o">+</span> <span class="n">code_cp2</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">code_cp2</span> <span class="o">=</span> <span class="n">code_cp1</span><span class="p">[</span><span class="n">j</span><span class="p">]</span> <span class="o">+</span> <span class="n">code_cp2</span>
+    <span class="k">return</span> <span class="n">code_cp2</span>
+</code></pre></div></td></tr></table></div>
 <ol>
 <li>Exécutez <strong>à la main</strong> <code>cp2("0110")</code> en présentant dans un tableau les valeurs de <code>j</code>, <code>code_cp1[j]</code>, <code>retenue</code> et <code>code_cp2</code> à chaque tour de boucle. Vérifiez sur machine.</li>
 <li>Quel est le rôle de la variable <code>retenue</code> ? Quelle opération du cours la fonction <code>cp2</code> réalise-t-elle ?</li>
 <li>Complétez <code>test_cp2</code> pour vérifier, pour <strong>tous</strong> les codes de 8 bits (<code>format(k, "08b")</code> pour <code>k</code> de 0 à 255), que <code>cp2(cp2(c)) == c</code>.</li>
 <li>Écrivez une boucle qui affiche tous les codes <code>c</code> de 8 bits tels que <code>cp2(c) == c</code>. Interprétez chacun d'eux. La ressource affirme que <code>cp2</code> transforme le code de <span class="arithmatex">\(n\)</span> en celui de <span class="arithmatex">\(-n\)</span> « pour tout entier <span class="arithmatex">\(n\)</span> » : qu'en pensez-vous ?</li>
 </ol>
-</div>
-<div class="admonition example">
-<p class="admonition-title">Défi ★★★ – Une astuce de calcul mental</p>
-<p>Pour obtenir le code de <span class="arithmatex">\(-x\)</span> à partir de celui de <span class="arithmatex">\(x\)</span>, on peut aussi : en lisant <strong>de droite à gauche</strong>, recopier les bits jusqu'au <strong>premier 1 inclus</strong>, puis inverser tous les bits suivants.</p>
+<h2 id="exercice-11-une-astuce-de-calcul-mental">⭐ Exercice 11 – Une astuce de calcul mental<a class="headerlink" href="#exercice-11-une-astuce-de-calcul-mental" title="Permanent link">⚓︎</a></h2>
+<p>Pour obtenir le code de <span class="arithmatex">\(-x\)</span> à partir de celui de <span class="arithmatex">\(x\)</span>, on peut aussi, en lisant <strong>de droite à gauche</strong>, recopier les bits jusqu'au <strong>premier 1 inclus</strong>, puis inverser tous les bits suivants.</p>
 <ol>
 <li>Vérifiez l'astuce sur <span class="arithmatex">\(0110\,1011\)</span> et sur <span class="arithmatex">\(0010\,1000\)</span>.</li>
 <li>Expliquez pourquoi elle donne le même résultat que « inverser puis ajouter 1 ». <em>Indication : que deviennent, lors de l'ajout de 1, les bits à droite du premier 0 du complément à 1 ?</em></li>
 <li>Programmez-la dans une fonction <code>astuce(code)</code> et testez-la contre <code>cp2</code> sur tous les codes de 8 bits.</li>
 </ol>
-</div>
 
 
 

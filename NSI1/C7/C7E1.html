@@ -6128,8 +6128,8 @@
 <h2 id="exercice-3-minimum-et-position-du-minimum">Exercice 3 – Minimum et position du minimum<a class="headerlink" href="#exercice-3-minimum-et-position-du-minimum" title="Permanent link">⚓︎</a></h2>
 <ol>
 <li>Écrire la fonction <code>minimum(t)</code> qui renvoie le plus petit élément d'un tableau non vide.</li>
-<li>Écrire la fonction <code>indice_min(t)</code> qui renvoie l'<strong>indice</strong> du plus petit élément d'un tableau non vide. Si le minimum apparaît plusieurs fois, on renvoie le plus petit indice.</li>
-</ol>
+<li>
+<p>Écrire la fonction <code>indice_min(t)</code> qui renvoie l'<strong>indice</strong> du plus petit élément d'un tableau non vide. Si le minimum apparaît plusieurs fois, on renvoie le plus petit indice.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
 <span class="normal">2</span>
 <span class="normal">3</span>
@@ -6140,8 +6140,10 @@
 <span class="k">assert</span> <span class="n">indice_min</span><span class="p">([</span><span class="mi">5</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span> <span class="o">==</span> <span class="mi">1</span>
 <span class="k">assert</span> <span class="n">indice_min</span><span class="p">([</span><span class="mi">4</span><span class="p">])</span> <span class="o">==</span> <span class="mi">0</span>
 </code></pre></div></td></tr></table></div>
-<ol>
-<li>Pourquoi la condition <code>t[i] &lt;= t[k]</code> à la place de <code>t[i] &lt; t[k]</code> ferait-elle échouer la quatrième assertion ?</li>
+</li>
+<li>
+<p>Pourquoi la condition <code>t[i] &lt;= t[k]</code> à la place de <code>t[i] &lt; t[k]</code> ferait-elle échouer la quatrième assertion ?</p>
+</li>
 </ol>
 <h2 id="exercice-4-compter-les-occurrences">Exercice 4 – Compter les occurrences<a class="headerlink" href="#exercice-4-compter-les-occurrences" title="Permanent link">⚓︎</a></h2>
 <p>Écrire la fonction <code>nb_occurrences(x, t)</code> qui renvoie le nombre de cases de <code>t</code> égales à <code>x</code>.</p>
