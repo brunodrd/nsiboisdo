@@ -107,7 +107,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#puissance-4" class="md-skip">
+        <a href="#projet-de-fin-dannee-puissance-4" class="md-skip">
           Aller au contenu
         </a>
       
@@ -5571,27 +5571,81 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#presentation" class="md-nav__link">
+  <a href="#1-les-regles-du-jeu" class="md-nav__link">
     <span class="md-ellipsis">
-      Présentation
+      1. 📜 Les règles du jeu
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#regles-du-jeu" class="md-nav__link">
+  <a href="#2-la-grille-en-python" class="md-nav__link">
     <span class="md-ellipsis">
-      Règles du jeu
+      2. 📚 La grille en Python
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#travail-a-realiser" class="md-nav__link">
+  <a href="#3-le-decoupage-en-fonctions" class="md-nav__link">
     <span class="md-ellipsis">
-      Travail à réaliser
+      3. 🧩 Le découpage en fonctions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-sorganiser-dans-le-groupe" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. 👥 S'organiser dans le groupe
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-etape-1-la-grille-3-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. 🔢 Étape 1 : la grille (3 h)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-etape-2-jouer-a-deux-3-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. 🎮 Étape 2 : jouer à deux (3 h)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-etape-3-reconnaitre-la-victoire-4-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. 🏆 Étape 3 : reconnaître la victoire (4 h)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. 🎯 Évaluation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-synthese" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. 🧠 Synthèse
     </span>
   </a>
   
@@ -6035,54 +6089,952 @@
 
 
 
-<h1 id="puissance-4">Puissance 4<a class="headerlink" href="#puissance-4" title="Permanent link">⚓︎</a></h1>
-<p><a href="https://commons.wikimedia.org/wiki/File:Puissance4_01.svg#/media/Fichier:Puissance4_01.svg"><img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Puissance4_01.svg" alt="Puissance4 01.svg" height="480" width="554"></a><br>Par User <a href="https://fr.wikipedia.org/wiki/UTilisateur:Fran%C3%A7ois_Haffner" class="extiw" title="fr:UTilisateur:François Haffner">François Haffner</a> on <a class="external text" href="https://fr.wikipedia.org">fr.wikipedia</a>, Domaine public, <a href="https://commons.wikimedia.org/w/index.php?curid=497215">Lien</a></p>
-
-<h2 id="presentation">Présentation<a class="headerlink" href="#presentation" title="Permanent link">⚓︎</a></h2>
-<p>Puissance 4 (appelé aussi parfois 4 en ligne) est un jeu de stratégie combinatoire abstrait, commercialisé pour la première fois en 1974 par la Milton Bradley Company, plus connue sous le nom de MB et détenue depuis 1984 par la société Hasbro. <a href="https://fr.wikipedia.org/wiki/Puissance_4">Voir la page Wikipedia associée</a>.</p>
-<h2 id="regles-du-jeu">Règles du jeu<a class="headerlink" href="#regles-du-jeu" title="Permanent link">⚓︎</a></h2>
-<p>Le but du jeu est d'aligner une suite de 4 pions de même couleur sur une grille comptant 6 rangées et 7 colonnes.  </p>
-<p>Chaque joueur dispose de 21 pions d'une couleur (par convention, en général jaune ou rouge). Tour à tour, les deux joueurs placent un pion dans la colonne de leur choix, le pion coulisse alors jusqu'à la position la plus basse possible dans ladite colonne à la suite de quoi c'est à l'adversaire de jouer.  </p>
-<p>Le vainqueur est le joueur qui réalise le premier un alignement (horizontal, vertical ou diagonal) consécutif d'au moins quatre pions de sa couleur.  </p>
-<p>Si, alors que toutes les cases de la grille de jeu sont remplies, aucun des deux joueurs n'a réalisé un tel alignement, la partie est déclarée nulle.</p>
-<h2 id="travail-a-realiser">Travail à réaliser<a class="headerlink" href="#travail-a-realiser" title="Permanent link">⚓︎</a></h2>
-<p>Il s'agit de programmer un jeu de puissance 4 <strong>en ligne de commande</strong>.</p>
-<p>La grille est modélisée, par un tableau de tableaux de taille 6 X 7. On choisit le codage (<em>totalement arbitraire</em>) suivant:</p>
-<ul>
-<li>0 : case vide;</li>
-<li>1 : pion rouge;</li>
-<li>2 : pion jaune;</li>
-</ul>
-<p>Ainsi, la grille de présentation ci-dessus, est modélisée par:</p>
+<h1 id="projet-de-fin-dannee-puissance-4">🧪 Projet de fin d'année – Puissance 4<a class="headerlink" href="#projet-de-fin-dannee-puissance-4" title="Permanent link">⚓︎</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Programme</p>
+<table>
+<thead>
+<tr>
+<th>Contenus</th>
+<th>Capacités attendues</th>
+<th>Commentaires</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tableau indexé, tableau donné en compréhension</td>
+<td>Utiliser des tableaux de tableaux pour représenter des matrices : notation <code>a[i][j]</code>. Itérer sur les éléments d'un tableau.</td>
+<td>Seuls les tableaux dont les éléments sont du même type sont présentés. Aucune connaissance des tranches (<em>slices</em>) n'est exigible. L'aspect dynamique des tableaux de Python n'est pas évoqué.</td>
+</tr>
+<tr>
+<td>Spécification</td>
+<td>Prototyper une fonction. Décrire les préconditions sur les arguments. Décrire des postconditions sur les résultats.</td>
+<td>Des assertions peuvent être utilisées pour garantir des préconditions ou des postconditions.</td>
+</tr>
+<tr>
+<td>Mise au point de programmes</td>
+<td>Utiliser des jeux de tests.</td>
+<td>L'importance de la qualité et du nombre des tests est mise en évidence. Le succès d'un jeu de tests ne garantit pas la correction d'un programme.</td>
+</tr>
+</tbody>
+</table>
+<p>Extrait du programme de première (rubriques « Représentation des données : types construits » et « Langages et programmation »). Ce projet relève aussi de la démarche de projet, conduite « par des groupes de deux à quatre élèves » avec « des points d'étape ». Le programme cite parmi les exemples « un programme de jeu de stratégie ».</p>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">À la fin de ce projet, je sais…</p>
+<ol>
+<li><strong>Représenter</strong> une grille de jeu par un tableau de tableaux.</li>
+<li><strong>Écrire</strong> des fonctions qui respectent une spécification, et les <strong>tester</strong> avec des assertions.</li>
+<li><strong>Parcourir</strong> une grille en ligne, en colonne et en diagonale, sans sortir de ses limites.</li>
+<li><strong>Répartir</strong> le travail dans un groupe et <strong>assembler</strong> les fonctions de chacun.</li>
+<li><strong>Présenter</strong> un programme à l'oral et <strong>justifier</strong> ses choix.</li>
+</ol>
+</div>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Groupes</strong></td>
+<td>de 2 à 4 élèves</td>
+</tr>
+<tr>
+<td><strong>Durée indicative</strong></td>
+<td>10 h en classe, sur trois semaines environ, avec 3 points d'étape</td>
+</tr>
+<tr>
+<td><strong>Prérequis</strong></td>
+<td>tableaux de tableaux (cours <a href="../C5/C5C3.html">C5C3</a>) ; fonctions et tests (cours <a href="../C2/C2C2.html">C2C2</a>) ; expressions booléennes (cours <a href="../C4/C4C1.html">C4C1</a>)</td>
+</tr>
+<tr>
+<td><strong>À rendre</strong></td>
+<td>le programme <code>puissance4.py</code>, avec ses tests, et le journal de bord du groupe</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-les-regles-du-jeu">1. 📜 Les règles du jeu<a class="headerlink" href="#1-les-regles-du-jeu" title="Permanent link">⚓︎</a></h2>
+<p><a href="https://fr.wikipedia.org/wiki/Puissance_4">Puissance 4</a> est un jeu de stratégie à deux joueurs, commercialisé pour la première fois en 1974 par la société Milton Bradley. Le but est d'aligner quatre jetons de sa couleur sur une grille verticale de 6 lignes et 7 colonnes.</p>
+<ol>
+<li>Chaque joueur dispose de 21 jetons d'une couleur : rouge pour l'un, jaune pour l'autre. Les rouges commencent.</li>
+<li>Chacun à son tour, les joueurs choisissent une colonne et y glissent un jeton. Le jeton tombe jusqu'à la case libre la plus basse de cette colonne.</li>
+<li>On ne peut pas jouer dans une colonne pleine.</li>
+<li>Le premier joueur qui aligne au moins quatre jetons de sa couleur, à la suite, <strong>gagne</strong>. L'alignement peut être horizontal, vertical ou diagonal.</li>
+<li>Si la grille est pleine et que personne n'a gagné, la partie est <strong>nulle</strong>.</li>
+</ol>
+<h2 id="2-la-grille-en-python">2. 📚 La grille en Python<a class="headerlink" href="#2-la-grille-en-python" title="Permanent link">⚓︎</a></h2>
+<p>Le jeu se déroule dans la console. On représente la grille par un tableau de 6 lignes, dont chaque ligne est un tableau de 7 entiers. Le codage choisi est le suivant : <code>0</code> pour une case vide, <code>1</code> pour un jeton rouge, <code>2</code> pour un jeton jaune.</p>
+<p>Voici une partie en cours, après 14 coups. Les indices de ligne et de colonne sont ceux du tableau Python : la ligne d'indice 0 est <strong>en haut</strong>, la ligne d'indice 5 est <strong>en bas</strong>.</p>
+<p><img alt="Grille de Puissance 4 de 6 lignes et 7 colonnes. Les indices de colonne, de 0 à 6, sont écrits au-dessus, et les indices de ligne, de 0 à 5, à gauche, de haut en bas. Les lignes 0 et 1 sont vides. Ligne 2 : un jeton jaune en colonne 2. Ligne 3 : rouge en colonne 2, jaune en colonne 3, rouge en colonne 4. Ligne 4 : jaune en colonne 1, rouge en colonnes 2 et 3, jaune en colonne 4. Ligne 5 : rouge en colonne 0, jaune en colonnes 1, 2 et 3, rouge en colonnes 4 et 5. Les autres cases sont vides. Une légende rappelle le codage : 0 pour une case vide, 1 pour un jeton rouge, 2 pour un jeton jaune." src="img/puissance4_grille.svg" /></p>
+<p>Cette grille s'écrit en Python :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">exemple</span> <span class="o">=</span> <span class="p">[[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+           <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+           <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+           <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+           <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
+           <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]]</span>
+</code></pre></div></td></tr></table></div>
+<p>La case de la ligne <code>i</code> et de la colonne <code>j</code> s'écrit <code>exemple[i][j]</code>. Par exemple, <code>exemple[3][2]</code> vaut 1 : c'est un jeton rouge.</p>
+<div class="admonition question">
+<p class="admonition-title">À faire : lire la grille</p>
+<ol>
+<li>Que valent <code>exemple[2][2]</code>, <code>exemple[5][6]</code> et <code>exemple[4][1]</code> ?</li>
+<li>Le joueur rouge joue dans la colonne 1. Dans quelle case tombe le jeton ? Écrire l'instruction qui modifie le tableau.</li>
+<li>Le joueur jaune a trois jetons alignés en diagonale. Donner leurs indices. Que remarque-t-on sur ces indices ?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li><code>2</code> (jaune), <code>0</code> (case vide), <code>2</code> (jaune).</li>
+<li>Les cases des lignes 5 et 4 sont prises : le jeton tombe à la ligne 3. On écrit <code>exemple[3][1] = 1</code>.</li>
+<li>Les cases <code>[2][2]</code>, <code>[3][3]</code> et <code>[4][4]</code>. D'une case à la suivante, l'indice de ligne et l'indice de colonne augmentent tous les deux de 1.</li>
+</ol>
+</details>
+<div class="admonition warning">
+<p class="admonition-title">Attention : « plus bas » veut dire « indice plus grand »</p>
+<p>Les lignes sont numérotées de haut en bas. Quand un jeton tombe, l'indice de sa ligne <strong>augmente</strong>. La case la plus basse de la colonne <code>j</code> est <code>grille[5][j]</code>.</p>
+</div>
+<h2 id="3-le-decoupage-en-fonctions">3. 🧩 Le découpage en fonctions<a class="headerlink" href="#3-le-decoupage-en-fonctions" title="Permanent link">⚓︎</a></h2>
+<p>C'est un projet important : on le découpe en fonctions, réparties en trois étapes. Dans toutes les fonctions, <code>tab</code> désigne la grille et <code>joueur</code> vaut 1 (rouge) ou 2 (jaune).</p>
+<table>
+<thead>
+<tr>
+<th>Fonction</th>
+<th>Rôle</th>
+<th>Étape</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>grille_init()</code></td>
+<td>renvoie une grille vide</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>affiche_grille(tab)</code></td>
+<td>affiche la grille dans la console</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>colonne_libre(tab, colonne)</code></td>
+<td>indique si on peut jouer dans la colonne</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>place_jeton(tab, colonne, joueur)</code></td>
+<td>fait tomber un jeton dans la colonne</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>tour_joueur(tab, joueur)</code></td>
+<td>demande une colonne au joueur et y place son jeton</td>
+<td>2</td>
+</tr>
+<tr>
+<td><code>jouer(tab)</code></td>
+<td>fait jouer les deux joueurs, chacun son tour</td>
+<td>2, puis 3</td>
+</tr>
+<tr>
+<td><code>horizontale(tab, joueur)</code></td>
+<td>cherche quatre jetons alignés sur une ligne</td>
+<td>3</td>
+</tr>
+<tr>
+<td><code>verticale(tab, joueur)</code></td>
+<td>cherche quatre jetons alignés sur une colonne</td>
+<td>3</td>
+</tr>
+<tr>
+<td><code>diagonale(tab, joueur)</code></td>
+<td>cherche quatre jetons alignés sur une diagonale</td>
+<td>3</td>
+</tr>
+<tr>
+<td><code>gagne(tab, joueur)</code></td>
+<td>indique si le joueur a gagné</td>
+<td>3</td>
+</tr>
+<tr>
+<td><code>egalite(tab)</code></td>
+<td>indique si la partie est nulle</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-sorganiser-dans-le-groupe">4. 👥 S'organiser dans le groupe<a class="headerlink" href="#4-sorganiser-dans-le-groupe" title="Permanent link">⚓︎</a></h2>
+<p>Les fonctions d'une même étape peuvent être écrites en même temps par des élèves différents, car leur spécification est fixée à l'avance. Chaque fonction a un <strong>auteur</strong>, qui l'écrit et la teste, et un <strong>relecteur</strong>, qui vérifie le code et ajoute un test.</p>
+<p>Le groupe tient un <strong>journal de bord</strong>, de quelques lignes par séance : ce qui a été fait et par qui, les difficultés rencontrées, le travail prévu pour la séance suivante.</p>
+<div class="admonition tip">
+<p class="admonition-title">Méthode : assembler sans tout casser</p>
+<ol>
+<li>Chacun recopie dans son fichier la spécification et les assertions de sa fonction, puis écrit le code.</li>
+<li>On ajoute la fonction au fichier commun <code>puissance4.py</code> seulement si toutes ses assertions réussissent.</li>
+<li>Après chaque ajout, on exécute le fichier commun en entier.</li>
+</ol>
+</div>
+<h2 id="5-etape-1-la-grille-3-h">5. 🔢 Étape 1 : la grille (3 h)<a class="headerlink" href="#5-etape-1-la-grille-3-h" title="Permanent link">⚓︎</a></h2>
+<h3 id="51-la-fonction-grille_init">5.1 La fonction <code>grille_init</code><a class="headerlink" href="#51-la-fonction-grille_init" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">grille_init</span><span class="p">():</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie une grille vide : un tableau de 6 lignes et 7 colonnes,</span>
+<span class="sd">    rempli de zéros.&quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">g</span><span class="p">)</span> <span class="o">==</span> <span class="mi">6</span>
+<span class="k">for</span> <span class="n">ligne</span> <span class="ow">in</span> <span class="n">g</span><span class="p">:</span>
+    <span class="k">assert</span> <span class="n">ligne</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
+<span class="n">g</span><span class="p">[</span><span class="mi">5</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="k">assert</span> <span class="n">g</span><span class="p">[</span><span class="mi">4</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;les lignes ne sont pas indépendantes&quot;</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce : la dernière assertion échoue</summary>
+<p>Si on modifie une ligne et que toutes les autres changent, c'est que la grille contient six fois la <strong>même</strong> ligne. Revoir la construction d'une matrice de taille donnée (cours C5C3, section 3.1).</p>
+</details>
+<h3 id="52-la-fonction-affiche_grille">5.2 La fonction <code>affiche_grille</code><a class="headerlink" href="#52-la-fonction-affiche_grille" title="Permanent link">⚓︎</a></h3>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
 <span class="normal">2</span>
 <span class="normal">3</span>
 <span class="normal">4</span>
 <span class="normal">5</span>
 <span class="normal">6</span>
-<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">grille</span> <span class="o">=</span> <span class="p">[[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span> 
-          <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
-          <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
-          <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
-          <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>
-          <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
-          <span class="p">]</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">affiche_grille</span><span class="p">(</span><span class="n">tab</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Affiche la grille dans la console, avec les numéros de colonne.</span>
+<span class="sd">    Ne modifie pas la grille et ne renvoie rien.</span>
+
+<span class="sd">    tab : grille de 6 lignes et 7 colonnes</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
 </code></pre></div></td></tr></table></div>
-<p>C'est un projet complexe que l'on peut décomposer en différentes parties correspondant à des fonctions Python réalisant chacune une action. 
-Une spécification, peu détaillée, de ces fonctions est fournie ci-dessous. </p>
+<p>L'affichage est libre, mais il doit être <strong>lisible</strong> : on distingue au premier coup d'œil les cases vides, les jetons rouges et les jetons jaunes, et on lit les numéros de colonne. Voici un exemple possible pour la grille de la section 2 :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code> 0 1 2 3 4 5 6
+ . . . . . . .
+ . . . . . . .
+ . . J . . . .
+ . . R J R . .
+ . J R R J . .
+ R J J J R R .
+</code></pre></div></td></tr></table></div>
+<p>Une assertion ne peut pas dire si l'affichage est clair : on le vérifie à l'œil. En revanche, elle peut vérifier que la grille n'a pas été modifiée.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="n">g</span><span class="p">[</span><span class="mi">5</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">affiche_grille</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">g</span><span class="p">[</span><span class="mi">5</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
+<span class="k">assert</span> <span class="n">g</span><span class="p">[</span><span class="mi">4</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>On affiche la grille ligne par ligne. Pour chaque ligne du tableau, on construit une chaîne, vide au départ, à laquelle on ajoute un symbole par case. On l'affiche quand la ligne est terminée.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : choisir le symbole</summary>
+<p>Les valeurs 0, 1 et 2 peuvent servir d'indices. Avec <code>symboles = ".RJ"</code>, l'expression <code>symboles[1]</code> vaut <code>"R"</code>.</p>
+</details>
+<h3 id="53-la-fonction-colonne_libre">5.3 La fonction <code>colonne_libre</code><a class="headerlink" href="#53-la-fonction-colonne_libre" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">colonne_libre</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">colonne</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si on peut encore mettre un jeton dans la colonne,</span>
+<span class="sd">    et False si elle est pleine.</span>
+
+<span class="sd">    tab : grille de 6 lignes et 7 colonnes</span>
+<span class="sd">    colonne : entier compris entre 0 et 6</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">colonne_libre</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="k">assert</span> <span class="n">colonne_libre</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>      <span class="c1"># il reste une place, en haut</span>
+<span class="n">g</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="k">assert</span> <span class="n">colonne_libre</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">colonne_libre</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>      <span class="c1"># les autres colonnes sont vides</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce : une seule case à regarder</summary>
+<p>Les jetons s'empilent depuis le bas. La colonne est donc pleine quand sa case la plus <strong>haute</strong> est occupée.</p>
+</details>
+<h3 id="54-la-fonction-place_jeton">5.4 La fonction <code>place_jeton</code><a class="headerlink" href="#54-la-fonction-place_jeton" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">place_jeton</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">colonne</span><span class="p">,</span> <span class="n">joueur</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Fait tomber un jeton du joueur dans la colonne : la case libre</span>
+<span class="sd">    la plus basse prend la valeur joueur.</span>
+<span class="sd">    Modifie la grille et ne renvoie rien.</span>
+
+<span class="sd">    tab : grille de 6 lignes et 7 colonnes</span>
+<span class="sd">    colonne : entier compris entre 0 et 6 ; cette colonne n&#39;est pas pleine</span>
+<span class="sd">    joueur : 1 ou 2</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="k">assert</span> <span class="n">colonne_libre</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">colonne</span><span class="p">),</span> <span class="s2">&quot;colonne pleine&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="n">place_jeton</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">g</span><span class="p">[</span><span class="mi">5</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span>
+<span class="n">place_jeton</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">g</span><span class="p">[</span><span class="mi">4</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">==</span> <span class="mi">2</span>     <span class="c1"># le deuxième jeton se pose sur le premier</span>
+<span class="k">assert</span> <span class="n">g</span><span class="p">[</span><span class="mi">5</span><span class="p">][</span><span class="mi">3</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span>     <span class="c1"># le premier n&#39;a pas bougé</span>
+<span class="n">place_jeton</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">g</span><span class="p">[</span><span class="mi">5</span><span class="p">][</span><span class="mi">6</span><span class="p">]</span> <span class="o">==</span> <span class="mi">1</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>On part de la case du bas, à la ligne 5. <strong>Tant que</strong> la case est occupée, on remonte d'une ligne. Quand on s'arrête, la case est libre.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : le code à compléter</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">i</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="k">while</span> <span class="n">tab</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">colonne</span><span class="p">]</span> <span class="o">!=</span> <span class="o">...</span><span class="p">:</span>
+    <span class="n">i</span> <span class="o">=</span> <span class="o">...</span>
+<span class="n">tab</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">colonne</span><span class="p">]</span> <span class="o">=</span> <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<p>La précondition garantit que la boucle s'arrête avant de sortir de la grille : il existe au moins une case libre dans la colonne.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Point d'étape 1 : la grille</p>
+<p>Le groupe présente au professeur :</p>
 <ul>
-<li><code>grille_init()</code>: fontion qui renvoie un tableau de 6 lignes et 7 colonnes remplies de zéros ;</li>
-<li><code>affiche_grille(tab)</code>: fonction qui affiche la grille du jeu dans la console de la façon la plus esthétique possible;</li>
-<li><code>colonne_libre(tab, colonne)</code>: fonction qui renvoie un booléen indiquant s'il est possible de mettre un jeton dans la colonne (indique si la colonne n'est pas pleine);</li>
-<li><code>place_jeton(tab, colonne, joueur)</code>: fonction qui place un jeton du joueur (1 ou 2) dans la colonne. Elle renvoie rien, la grille modifiée en place;</li>
-<li><code>horizontale(tab, joueur)</code>: fonction qui renvoie <code>True</code> si le joueur a au moins 4 jetons alignés dans une ligne;</li>
-<li><code>verticale(tab, joueur)</code>: fonction qui renvoie <code>True</code> si le joueur a au moins 4 jetons alignés dans une colonne;</li>
-<li><code>diagonale(tab, joueur)</code> : fonction qui renvoie <code>True</code> si le joueur a au moins 4 jetons alignés dans une diagonale;</li>
-<li><code>gagne(tab, joueur)</code>: fonction qui renvoie <code>True</code> si le joueur a gagné;</li>
-<li><code>tour_joueur(tab, joueur)</code>: fonction qui permet au joueur de placer un jeton dans la colonne choisie. Elle indique si la colonne est pleine et permet alors au joueur de choisir une autre colonne;</li>
-<li><code>egalite(tab)</code> : fonction qui renvoie <code>True</code>s'il y a égalité et <code>False</code> sinon;</li>
-<li><code>jouer(tab)</code> : fonction qui permet aux deux joueurs de jouer chacun leur tour. Elle vérifie que les joueurs n'ont pas gagné à la fin de leur tour. Si l'un des deux à gagné ou s'il y a égalité, elle donne le résultat;</li>
+<li>les quatre fonctions, qui passent toutes les assertions ;</li>
+<li>la grille de la section 2, affichée dans la console ;</li>
+<li>le journal de bord et la répartition des fonctions des étapes suivantes.</li>
 </ul>
+</div>
+<h2 id="6-etape-2-jouer-a-deux-3-h">6. 🎮 Étape 2 : jouer à deux (3 h)<a class="headerlink" href="#6-etape-2-jouer-a-deux-3-h" title="Permanent link">⚓︎</a></h2>
+<p>À la fin de cette étape, deux joueurs peuvent remplir la grille chacun leur tour. Le programme ne sait pas encore reconnaître un gagnant.</p>
+<h3 id="61-la-fonction-tour_joueur">6.1 La fonction <code>tour_joueur</code><a class="headerlink" href="#61-la-fonction-tour_joueur" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">tour_joueur</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">joueur</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Demande au joueur une colonne, jusqu&#39;à obtenir une colonne</span>
+<span class="sd">    qui existe et qui n&#39;est pas pleine, puis y place son jeton.</span>
+<span class="sd">    Modifie la grille et ne renvoie rien.</span>
+
+<span class="sd">    tab : grille qui a au moins une colonne libre</span>
+<span class="sd">    joueur : 1 ou 2</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<p>Le résultat dépend de ce que tape le joueur. On vérifie donc ce qui doit être vrai <strong>dans tous les cas</strong> : un jeton de plus, et un seul. La fonction suivante, fournie, compte les jetons d'un joueur.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">nb_jetons</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">joueur</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie le nombre de jetons du joueur dans la grille.</span>
+
+<span class="sd">    tab : grille de 6 lignes et 7 colonnes</span>
+<span class="sd">    joueur : 1 ou 2</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">ligne</span> <span class="ow">in</span> <span class="n">tab</span><span class="p">:</span>
+        <span class="k">for</span> <span class="n">case</span> <span class="ow">in</span> <span class="n">ligne</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">case</span> <span class="o">==</span> <span class="n">joueur</span><span class="p">:</span>
+                <span class="n">total</span> <span class="o">=</span> <span class="n">total</span> <span class="o">+</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">total</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">6</span><span class="p">):</span>
+    <span class="n">place_jeton</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span>        <span class="c1"># la colonne 0 est pleine</span>
+<span class="n">tour_joueur</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">nb_jetons</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span>
+<span class="k">assert</span> <span class="n">nb_jetons</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="mi">6</span>
+</code></pre></div></td></tr></table></div>
+<p>Au clavier, on essaie dans l'ordre : une réponse vide, <code>bonjour</code>, <code>9</code>, <code>0</code> (colonne pleine), puis <code>3</code>. Seule la dernière réponse doit être acceptée.</p>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>On ne sait pas combien de fois il faudra poser la question : c'est une boucle <code>while</code>. On contrôle la réponse <strong>avant</strong> de la convertir en entier, car <code>int("bonjour")</code> arrête le programme.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : la condition</summary>
+<p>Une réponse correcte est une chaîne d'un seul caractère, compris dans <code>"0123456"</code>. L'ordre des conditions compte : si la première suffit à refuser la réponse, Python n'évalue pas les suivantes (TP C4TP1, partie D.3).</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 3 : le code à compléter</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">reponse</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Colonne (de 0 à 6) : &quot;</span><span class="p">)</span>
+<span class="k">while</span> <span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">reponse</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">1</span> <span class="ow">or</span> <span class="n">reponse</span> <span class="ow">not</span> <span class="ow">in</span> <span class="o">...</span>
+       <span class="ow">or</span> <span class="ow">not</span> <span class="n">colonne_libre</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">reponse</span><span class="p">))):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Colonne inexistante ou pleine.&quot;</span><span class="p">)</span>
+    <span class="n">reponse</span> <span class="o">=</span> <span class="o">...</span>
+<span class="n">place_jeton</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="n">joueur</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+</details>
+<h3 id="62-la-fonction-jouer-premiere-version">6.2 La fonction <code>jouer</code>, première version<a class="headerlink" href="#62-la-fonction-jouer-premiere-version" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">jouer</span><span class="p">(</span><span class="n">tab</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Fait jouer les deux joueurs chacun leur tour, en commençant</span>
+<span class="sd">    par le joueur 1, jusqu&#39;à ce que la grille soit pleine.</span>
+<span class="sd">    Modifie la grille et ne renvoie rien.</span>
+
+<span class="sd">    tab : grille à laquelle il manque un nombre pair de jetons</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<p>Avant chaque tour, la fonction affiche la grille et indique à qui c'est de jouer. Remplir 42 cases à la main serait très long : on teste avec une grille presque pleine, dont il ne reste que deux places.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="p">[[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
+     <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+     <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
+     <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+     <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
+     <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">]]</span>
+<span class="n">jouer</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>                        <span class="c1"># taper 0, puis 1</span>
+<span class="k">assert</span> <span class="n">g</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
+</code></pre></div></td></tr></table></div>
+<p>Une fois les essais réussis, on supprime du programme ceux de <code>tour_joueur</code> et de <code>jouer</code>, qui posent des questions, et on garde toutes les autres assertions.</p>
+<details class="tip">
+<summary>Coup de pouce 1 : quand s'arrêter ?</summary>
+<p>La grille est pleine quand elle contient 42 jetons. On peut utiliser <code>nb_jetons</code>, ou bien regarder la ligne du haut.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : changer de joueur</summary>
+<p>Il faut passer de 1 à 2, et de 2 à 1. Une conditionnelle convient. On peut aussi remarquer que <code>3 - joueur</code> donne toujours l'autre joueur.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Point d'étape 2 : une partie à deux, sans gagnant</p>
+<p>Le groupe présente au professeur :</p>
+<ul>
+<li>quelques coups d'une partie jouée par deux élèves du groupe ;</li>
+<li>ce qui se passe quand un joueur tape une réponse incorrecte ou choisit une colonne pleine ;</li>
+<li>la boucle de <code>jouer</code> : pourquoi s'arrête-t-elle toujours ?</li>
+</ul>
+<p>On décide aussi, avec le professeur, si le groupe continue avec le projet complet ou avec une version adaptée.</p>
+</div>
+<h2 id="7-etape-3-reconnaitre-la-victoire-4-h">7. 🏆 Étape 3 : reconnaître la victoire (4 h)<a class="headerlink" href="#7-etape-3-reconnaitre-la-victoire-4-h" title="Permanent link">⚓︎</a></h2>
+<p>Il reste à savoir si un joueur a gagné. On cherche séparément les alignements horizontaux, verticaux et diagonaux, puis on réunit les résultats.</p>
+<p>L'idée est la même dans les trois cas : pour chaque case de <strong>départ</strong> possible, on regarde cette case et les trois suivantes. Toute la difficulté est de bien choisir les cases de départ, pour ne pas sortir de la grille.</p>
+<h3 id="71-la-fonction-horizontale">7.1 La fonction <code>horizontale</code><a class="headerlink" href="#71-la-fonction-horizontale" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">horizontale</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">joueur</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si le joueur a au moins quatre jetons à la suite</span>
+<span class="sd">    sur une même ligne, et False sinon.</span>
+
+<span class="sd">    tab : grille de 6 lignes et 7 colonnes</span>
+<span class="sd">    joueur : 1 ou 2</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">horizontale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">7</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="mi">5</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>                 <span class="c1"># quatre jetons, contre le bord droit</span>
+<span class="k">assert</span> <span class="n">horizontale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">horizontale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+
+<span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="n">g</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>    <span class="c1"># six jetons, mais pas quatre à la suite</span>
+<span class="k">assert</span> <span class="n">horizontale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : les cases de départ</summary>
+<p>L'alignement occupe les colonnes <code>j</code>, <code>j + 1</code>, <code>j + 2</code> et <code>j + 3</code>. La dernière doit exister : <code>j + 3</code> vaut au plus 6. Quelles sont les valeurs possibles de <code>j</code> ?</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : le code à compléter</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">6</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="o">...</span><span class="p">):</span>
+        <span class="k">if</span> <span class="p">(</span><span class="n">tab</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="o">==</span> <span class="n">joueur</span> <span class="ow">and</span> <span class="n">tab</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">j</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">==</span> <span class="n">joueur</span>
+                <span class="ow">and</span> <span class="o">...</span> <span class="ow">and</span> <span class="o">...</span><span class="p">):</span>
+            <span class="k">return</span> <span class="kc">True</span>
+<span class="k">return</span> <span class="kc">False</span>
+</code></pre></div></td></tr></table></div>
+<p>Attention à l'indentation de <code>return False</code> : on ne peut répondre non qu'après avoir examiné <strong>toutes</strong> les cases de départ.</p>
+</details>
+<h3 id="72-la-fonction-verticale">7.2 La fonction <code>verticale</code><a class="headerlink" href="#72-la-fonction-verticale" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">verticale</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">joueur</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si le joueur a au moins quatre jetons à la suite</span>
+<span class="sd">    dans une même colonne, et False sinon.</span>
+
+<span class="sd">    tab : grille de 6 lignes et 7 colonnes</span>
+<span class="sd">    joueur : 1 ou 2</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">verticale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">6</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="mi">6</span><span class="p">]</span> <span class="o">=</span> <span class="mi">2</span>                 <span class="c1"># quatre jetons empilés, en bas à droite</span>
+<span class="k">assert</span> <span class="n">verticale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">verticale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+
+<span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">6</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>                 <span class="c1"># trois jetons seulement</span>
+<span class="k">assert</span> <span class="n">verticale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce : adapter la fonction précédente</summary>
+<p>Cette fois, la colonne <code>j</code> ne change pas, et les lignes sont <code>i</code>, <code>i + 1</code>, <code>i + 2</code> et <code>i + 3</code>. Il y a 6 lignes : quelle est la plus grande valeur possible de <code>i</code> ?</p>
+</details>
+<h3 id="73-la-fonction-diagonale">7.3 La fonction <code>diagonale</code><a class="headerlink" href="#73-la-fonction-diagonale" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">diagonale</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">joueur</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si le joueur a au moins quatre jetons à la suite</span>
+<span class="sd">    sur une diagonale, montante ou descendante, et False sinon.</span>
+
+<span class="sd">    tab : grille de 6 lignes et 7 colonnes</span>
+<span class="sd">    joueur : 1 ou 2</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<p>Il y a deux sortes de diagonales, et les tests vérifient les deux, jusque dans les coins de la grille.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">diagonale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="mi">2</span> <span class="o">+</span> <span class="n">k</span><span class="p">][</span><span class="mi">3</span> <span class="o">+</span> <span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>         <span class="c1"># descendante, jusqu&#39;au coin en bas à droite</span>
+<span class="k">assert</span> <span class="n">diagonale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">diagonale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+
+<span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="mi">5</span> <span class="o">-</span> <span class="n">k</span><span class="p">][</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="mi">2</span>             <span class="c1"># montante, depuis le coin en bas à gauche</span>
+<span class="k">assert</span> <span class="n">diagonale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">diagonale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+
+<span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>                 <span class="c1"># trois jetons seulement</span>
+<span class="k">assert</span> <span class="n">diagonale</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : dessiner avant de coder</summary>
+<p>Sur une feuille quadrillée de 6 lignes et 7 colonnes, tracer une diagonale descendante de quatre cases, puis une montante. Noter les indices de chaque case. Comment changent <code>i</code> et <code>j</code> d'une case à la suivante ?</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : les quatre cases</summary>
+<p>À partir de la case de départ <code>tab[i][j]</code>, on lit de gauche à droite. Dans les deux cas, <code>j</code> augmente de 1 à chaque case.</p>
+<ul>
+<li>Diagonale <strong>descendante</strong> : <code>i</code> augmente aussi de 1. Les cases sont <code>tab[i + k][j + k]</code>, pour <code>k</code> allant de 0 à 3.</li>
+<li>Diagonale <strong>montante</strong> : <code>i</code> diminue de 1. Les cases sont <code>tab[i - k][j + k]</code>, pour <code>k</code> allant de 0 à 3.</li>
+</ul>
+</details>
+<details class="tip">
+<summary>Coup de pouce 3 : les cases de départ</summary>
+<p>La quatrième case doit rester dans la grille.</p>
+<table>
+<thead>
+<tr>
+<th>Diagonale</th>
+<th>Quatrième case</th>
+<th>Lignes de départ <code>i</code></th>
+<th>Colonnes de départ <code>j</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>descendante</td>
+<td><code>tab[i + 3][j + 3]</code></td>
+<td>0, 1, 2</td>
+<td>0, 1, 2, 3</td>
+</tr>
+<tr>
+<td>montante</td>
+<td><code>tab[i - 3][j + 3]</code></td>
+<td>3, 4, 5</td>
+<td>0, 1, 2, 3</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="tip">
+<summary>Coup de pouce 4 : le code à compléter</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">):</span>                  <span class="c1"># diagonales descendantes</span>
+    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
+        <span class="k">if</span> <span class="p">(</span><span class="n">tab</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="o">==</span> <span class="n">joueur</span> <span class="ow">and</span> <span class="n">tab</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">][</span><span class="n">j</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">==</span> <span class="n">joueur</span>
+                <span class="ow">and</span> <span class="o">...</span> <span class="ow">and</span> <span class="o">...</span><span class="p">):</span>
+            <span class="k">return</span> <span class="kc">True</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">6</span><span class="p">):</span>               <span class="c1"># diagonales montantes</span>
+    <span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="o">...</span><span class="p">):</span>
+        <span class="k">if</span> <span class="o">...</span><span class="p">:</span>
+            <span class="k">return</span> <span class="kc">True</span>
+<span class="k">return</span> <span class="kc">False</span>
+</code></pre></div></td></tr></table></div>
+</details>
+<h3 id="74-la-fonction-gagne">7.4 La fonction <code>gagne</code><a class="headerlink" href="#74-la-fonction-gagne" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">gagne</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">joueur</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si le joueur a aligné au moins quatre jetons,</span>
+<span class="sd">    dans n&#39;importe quelle direction, et False sinon.</span>
+
+<span class="sd">    tab : grille de 6 lignes et 7 colonnes</span>
+<span class="sd">    joueur : 1 ou 2</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">gagne</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">for</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="mi">5</span><span class="p">][</span><span class="n">j</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>                 <span class="c1"># alignement horizontal</span>
+<span class="k">assert</span> <span class="n">gagne</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">gagne</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+
+<span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="mi">2</span><span class="p">]</span> <span class="o">=</span> <span class="mi">2</span>                 <span class="c1"># alignement vertical</span>
+<span class="k">assert</span> <span class="n">gagne</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+
+<span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">4</span><span class="p">):</span>
+    <span class="n">g</span><span class="p">[</span><span class="n">k</span><span class="p">][</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>                 <span class="c1"># alignement diagonal</span>
+<span class="k">assert</span> <span class="n">gagne</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce : une seule ligne</summary>
+<p>Le joueur a gagné si l'une <strong>ou</strong> l'autre des trois fonctions précédentes renvoie <code>True</code>. On peut renvoyer directement cette expression booléenne.</p>
+</details>
+<h3 id="75-la-fonction-egalite">7.5 La fonction <code>egalite</code><a class="headerlink" href="#75-la-fonction-egalite" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">egalite</span><span class="p">(</span><span class="n">tab</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si la partie est nulle, c&#39;est-à-dire si la grille</span>
+<span class="sd">    est pleine et qu&#39;aucun joueur n&#39;a gagné, et False sinon.</span>
+
+<span class="sd">    tab : grille de 6 lignes et 7 colonnes</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">egalite</span><span class="p">(</span><span class="n">grille_init</span><span class="p">())</span> <span class="o">==</span> <span class="kc">False</span>
+
+<span class="n">nulle</span> <span class="o">=</span> <span class="p">[[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
+         <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+         <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
+         <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+         <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
+         <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">]]</span>
+<span class="k">assert</span> <span class="n">egalite</span><span class="p">(</span><span class="n">nulle</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+
+<span class="n">nulle</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mi">0</span>                 <span class="c1"># il reste une place</span>
+<span class="k">assert</span> <span class="n">egalite</span><span class="p">(</span><span class="n">nulle</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+
+<span class="n">g</span> <span class="o">=</span> <span class="p">[[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>     <span class="c1"># grille pleine, mais le joueur 1 a gagné</span>
+     <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+     <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
+     <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>
+     <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">],</span>
+     <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">]]</span>
+<span class="k">assert</span> <span class="n">egalite</span><span class="p">(</span><span class="n">g</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce : deux conditions</summary>
+<p>La grille est pleine si aucune colonne n'est libre, ou si elle contient 42 jetons. Il faut <strong>aussi</strong> que ni le joueur 1 ni le joueur 2 n'ait gagné. Le dernier test vérifie ce cas.</p>
+</details>
+<h3 id="76-la-fonction-jouer-version-finale">7.6 La fonction <code>jouer</code>, version finale<a class="headerlink" href="#76-la-fonction-jouer-version-finale" title="Permanent link">⚓︎</a></h3>
+<p>On complète la fonction <code>jouer</code> : après chaque tour, elle vérifie si le joueur a gagné, ou si la partie est nulle. Dans les deux cas, elle affiche la grille et le résultat, et la partie s'arrête. Il faut aussi mettre à jour sa spécification.</p>
+<p>On vérifie qu'à la fin d'une partie, l'une des trois situations prévues par les règles est atteinte :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">g</span> <span class="o">=</span> <span class="n">grille_init</span><span class="p">()</span>
+<span class="n">jouer</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">gagne</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="ow">or</span> <span class="n">gagne</span><span class="p">(</span><span class="n">g</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="ow">or</span> <span class="n">egalite</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+<p>On joue au moins ces deux parties :</p>
+<table>
+<thead>
+<tr>
+<th>Colonnes jouées, dans l'ordre</th>
+<th>Résultat attendu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0, 1, 0, 1, 0, 1, 0</td>
+<td>le joueur 1 gagne au septième coup (vertical)</td>
+</tr>
+<tr>
+<td>0, 1, 1, 2, 3, 2, 2, 3, 3, 6, 3</td>
+<td>le joueur 1 gagne au onzième coup (diagonale)</td>
+</tr>
+</tbody>
+</table>
+<details class="tip">
+<summary>Coup de pouce : la condition de la boucle</summary>
+<p>Une variable booléenne <code>fini</code>, qui vaut <code>False</code> au départ, simplifie la boucle : <code>while not fini:</code>. Elle passe à <code>True</code> quand le joueur qui vient de jouer a gagné, ou quand la partie est nulle. Sinon, on change de joueur.</p>
+</details>
+<h3 id="77-pour-aller-plus-loin">7.7 ⭐ Pour aller plus loin<a class="headerlink" href="#77-pour-aller-plus-loin" title="Permanent link">⚓︎</a></h3>
+<p>Ces prolongements sont réservés aux groupes qui ont terminé. Chacun demande de nouvelles fonctions, avec leur spécification et leurs tests.</p>
+<ul>
+<li>Demander le prénom des joueurs, et proposer une revanche à la fin de la partie.</li>
+<li>Jouer contre l'ordinateur, qui choisit une colonne libre au hasard.</li>
+<li>Améliorer l'ordinateur : s'il peut gagner tout de suite, il joue ce coup ; s'il peut empêcher l'adversaire de gagner, il bloque la colonne.</li>
+</ul>
+<div class="admonition question">
+<p class="admonition-title">Point d'étape 3 : la version finale</p>
+<p>Le groupe présente son projet en 10 minutes :</p>
+<ul>
+<li>une partie jouée jusqu'à la victoire ;</li>
+<li>la fonction <code>diagonale</code>, expliquée au tableau ;</li>
+<li>une difficulté rencontrée, et la façon dont elle a été résolue ;</li>
+<li>une question individuelle à chaque élève sur le code.</li>
+</ul>
+</div>
+<h2 id="8-evaluation">8. 🎯 Évaluation<a class="headerlink" href="#8-evaluation" title="Permanent link">⚓︎</a></h2>
+<table>
+<thead>
+<tr>
+<th>Critère</th>
+<th>Ce qui est attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Étape 1 : la grille</td>
+<td>les quatre fonctions passent les tests, l'affichage est lisible</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Étape 2 : jouer à deux</td>
+<td>les tours alternent, les réponses incorrectes sont refusées</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Étape 3 : la victoire</td>
+<td>les alignements sont reconnus dans toutes les directions, la partie s'arrête</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Lisibilité et tests</td>
+<td>spécifications, noms clairs, un test ajouté par le relecteur pour chaque fonction</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Travail de groupe</td>
+<td>journal de bord tenu, points d'étape préparés, tâches réparties</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Oral individuel</td>
+<td>chaque élève explique une fonction choisie par le professeur</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Maîtrise de la langue</td>
+<td>messages affichés, commentaires, journal de bord, présentation orale</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>20</strong></td>
+</tr>
+</tbody>
+</table>
+<p>L'oral est noté pour chaque élève ; les autres critères sont communs au groupe. Un groupe qui s'arrête à l'étape 2 avec un travail soigné peut obtenir une note correcte. Les prolongements ne sont pas nécessaires pour obtenir 20.</p>
+<h2 id="9-synthese">9. 🧠 Synthèse<a class="headerlink" href="#9-synthese" title="Permanent link">⚓︎</a></h2>
+<div class="admonition abstract">
+<p class="admonition-title">À retenir</p>
+<ul>
+<li>Une grille se représente par un tableau de tableaux : <code>tab[i][j]</code> désigne la case de la ligne <code>i</code> et de la colonne <code>j</code>.</li>
+<li>Pour chercher un alignement, on choisit des cases de départ qui garantissent que l'on ne sort pas de la grille.</li>
+<li>Une spécification fixée à l'avance permet à plusieurs élèves d'écrire des fonctions en même temps, puis de les assembler.</li>
+<li>Le succès des tests ne prouve pas que le programme est correct : on choisit des cas limites, comme les bords et les coins.</li>
+</ul>
+</div>
 
 
 

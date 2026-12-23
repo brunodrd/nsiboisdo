@@ -106,6 +106,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#mini-projet-le-jeu-du-pendu" class="md-skip">
+          Aller au contenu
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -2505,6 +2510,21 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    🧪 Mini-projet : le jeu du pendu
+    
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="C7P1.html" class="md-nav__link md-nav__link--active">
         
@@ -2517,6 +2537,106 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table des matières">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table des matières
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-les-regles-du-jeu" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. 📜 Les règles du jeu
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-les-fonctions-fournies" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. 📦 Les fonctions fournies
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-le-decoupage-en-fonctions" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. 🧩 Le découpage en fonctions
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-travailler-en-binome" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. 👥 Travailler en binôme
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-etape-1-le-mot-et-les-lettres-2-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. 🔤 Étape 1 : le mot et les lettres (2 h)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-etape-2-une-partie-complete-2-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. 🎮 Étape 2 : une partie complète (2 h)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-etape-3-le-tirage-au-sort-et-la-mise-au-point-2-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. 🎲 Étape 3 : le tirage au sort et la mise au point (2 h)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. 🎯 Évaluation
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-synthese" class="md-nav__link">
+    <span class="md-ellipsis">
+      9. 🧠 Synthèse
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -5969,20 +6089,161 @@
 
 
 
-  <h1>🧪 Mini-projet : le jeu du pendu</h1>
-
-<p>Dans ce projet vous allez créer un programme permettant de jouer au jeu du pendu.</p>
-<p>Voici une vidéo qui va vous permettre de comprendre ce qui est attendu :</p>
-<p><a href="https://www.youtube.com/watch?v=99bOICGsEME">https://www.youtube.com/watch?v=99bOICGsEME</a></p>
-<p>Vous avez à votre disposition :</p>
-<ul>
-<li>
-<p>un fichier texte contenant une liste de mot (contient un peu plus de 800 mots), vous pouvez le télécharger <a href="asset/dico.txt">ici</a></p>
-</li>
-<li>
-<p>une fonction Python vous permettant de dessiner le pendu (voir ci-dessous)</p>
-</li>
+<h1 id="mini-projet-le-jeu-du-pendu">🧪 Mini-projet – Le jeu du pendu<a class="headerlink" href="#mini-projet-le-jeu-du-pendu" title="Permanent link">⚓︎</a></h1>
+<div class="admonition abstract">
+<p class="admonition-title">Programme</p>
+<table>
+<thead>
+<tr>
+<th>Contenus</th>
+<th>Capacités attendues</th>
+<th>Commentaires</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spécification</td>
+<td>Prototyper une fonction. Décrire les préconditions sur les arguments. Décrire des postconditions sur les résultats.</td>
+<td>Des assertions peuvent être utilisées pour garantir des préconditions ou des postconditions.</td>
+</tr>
+<tr>
+<td>Mise au point de programmes</td>
+<td>Utiliser des jeux de tests.</td>
+<td>L'importance de la qualité et du nombre des tests est mise en évidence. Le succès d'un jeu de tests ne garantit pas la correction d'un programme.</td>
+</tr>
+<tr>
+<td>Utilisation de bibliothèques</td>
+<td>Utiliser la documentation d'une bibliothèque.</td>
+<td>Aucune connaissance exhaustive d'une bibliothèque particulière n'est exigible.</td>
+</tr>
+</tbody>
+</table>
+<p>Extrait du programme de première (rubrique « Langages et programmation »). Ce mini-projet relève aussi de la démarche de projet, conduite « par des groupes de deux à quatre élèves » avec « des points d'étape ».</p>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">À la fin de ce mini-projet, je sais…</p>
+<ol>
+<li><strong>Découper</strong> un problème en fonctions qui font chacune une seule chose.</li>
+<li><strong>Écrire</strong> une fonction qui respecte une spécification, et la <strong>tester</strong> avec des assertions.</li>
+<li><strong>Parcourir</strong> une chaîne de caractères pour la transformer ou la contrôler.</li>
+<li><strong>Assembler</strong> des fonctions testées pour obtenir un programme complet.</li>
+<li><strong>Travailler</strong> en binôme et <strong>présenter</strong> son travail à l'oral.</li>
+</ol>
+</div>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Groupes</strong></td>
+<td>en binôme</td>
+</tr>
+<tr>
+<td><strong>Durée indicative</strong></td>
+<td>6 h en classe, avec 3 points d'étape</td>
+</tr>
+<tr>
+<td><strong>Prérequis</strong></td>
+<td>chaînes de caractères (cours <a href="../C2/C2C1.html">C2C1</a>, section 2.4) ; fonctions, tests et <code>random</code> (cours <a href="../C2/C2C2.html">C2C2</a>) ; tableaux (cours <a href="../C5/C5C1.html">C5C1</a>)</td>
+</tr>
+<tr>
+<td><strong>À rendre</strong></td>
+<td>le programme <code>pendu.py</code>, avec ses tests</td>
+</tr>
+<tr>
+<td><strong>Fichier</strong></td>
+<td><a class="md-button" download="dico.txt" href="asset/dico.txt">Télécharger dico.txt</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-les-regles-du-jeu">1. 📜 Les règles du jeu<a class="headerlink" href="#1-les-regles-du-jeu" title="Permanent link">⚓︎</a></h2>
+<p>L'ordinateur choisit un mot en secret. Le joueur doit le découvrir en proposant des lettres, une par une.</p>
+<ol>
+<li>Au départ, chaque lettre du mot est cachée par un tiret bas <code>_</code>. Le joueur connaît donc le nombre de lettres.</li>
+<li>À chaque tour, le joueur propose <strong>une</strong> lettre.<ul>
+<li>Si la lettre est dans le mot, elle apparaît à <strong>toutes</strong> les places où elle se trouve.</li>
+<li>Sinon, le joueur commet une <strong>erreur</strong>, et le dessin du pendu se complète d'un élément.</li>
 </ul>
+</li>
+<li>Une lettre déjà proposée est refusée, sans compter d'erreur : le joueur en propose une autre.</li>
+<li>Le joueur <strong>gagne</strong> dès que toutes les lettres du mot sont découvertes.</li>
+<li>Le joueur <strong>perd</strong> à la <strong>sixième</strong> erreur. L'ordinateur révèle alors le mot.</li>
+</ol>
+<p>Les mots du fichier sont écrits en majuscules et sans accent. Le programme accepte pourtant une lettre tapée en minuscule.</p>
+<div class="admonition example">
+<p class="admonition-title">Exemple : le début d'une partie</p>
+<p>Le mot secret est <code>VOLCAN</code>. Les lettres tapées par le joueur sont à droite des deux-points. Le dessin du pendu, affiché à chaque tour, n'est pas reproduit ici.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span><code>______
+Votre lettre : a
+____A_
+Votre lettre : E
+____A_
+Votre lettre : a
+Lettre déjà proposée.
+Votre lettre : n
+____AN
+</code></pre></div></td></tr></table></div>
+<p>La lettre <code>E</code> n'est pas dans le mot : c'est une erreur, et le mot affiché ne change pas.</p>
+</div>
+<div class="admonition question">
+<p class="admonition-title">À faire : comprendre les règles</p>
+<ol>
+<li>Avec le mot secret <code>BANANE</code>, qu'affiche le programme après la lettre <code>A</code>, puis après la lettre <code>N</code> ?</li>
+<li>Le joueur propose ensuite <code>O</code>, <code>U</code>, <code>A</code>, puis <code>E</code>. Combien d'erreurs a-t-il commises ? Que doit encore trouver le joueur ?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li>Après <code>A</code> : <code>_A_A__</code>. Après <code>N</code> : <code>_ANAN_</code>.</li>
+<li>Deux erreurs : <code>O</code> et <code>U</code>. La lettre <code>A</code> a déjà été proposée : elle est refusée, sans erreur. Il manque encore la lettre <code>B</code>.</li>
+</ol>
+</details>
+<h2 id="2-les-fonctions-fournies">2. 📦 Les fonctions fournies<a class="headerlink" href="#2-les-fonctions-fournies" title="Permanent link">⚓︎</a></h2>
+<p>Deux fonctions sont données. On les recopie au début de <code>pendu.py</code>, et on enregistre <code>dico.txt</code> dans le même dossier.</p>
+<h3 id="21-charger-les-mots">2.1 Charger les mots<a class="headerlink" href="#21-charger-les-mots" title="Permanent link">⚓︎</a></h3>
+<p>Le fichier <code>dico.txt</code> contient un mot par ligne. La fonction suivante les range dans un tableau de chaînes de caractères.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">charger_mots</span><span class="p">(</span><span class="n">nom_fichier</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie le tableau des mots contenus dans un fichier texte.</span>
+
+<span class="sd">    nom_fichier : chaîne, nom d&#39;un fichier qui contient un mot par ligne</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">nom_fichier</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">fichier</span><span class="p">:</span>
+        <span class="n">contenu</span> <span class="o">=</span> <span class="n">fichier</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+    <span class="k">return</span> <span class="n">contenu</span><span class="o">.</span><span class="n">split</span><span class="p">()</span>
+</code></pre></div></td></tr></table></div>
+<p>La méthode <code>read</code> donne tout le contenu du fichier, dans une seule chaîne. La méthode <code>split</code> découpe cette chaîne à chaque passage à la ligne et renvoie le tableau des morceaux.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="n">mots</span> <span class="o">=</span> <span class="n">charger_mots</span><span class="p">(</span><span class="s2">&quot;dico.txt&quot;</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">len</span><span class="p">(</span><span class="n">mots</span><span class="p">)</span>
+<span class="go">835</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">mots</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+<span class="go">&#39;ANGLE&#39;</span>
+</code></pre></div></td></tr></table></div>
+<h3 id="22-dessiner-le-pendu">2.2 Dessiner le pendu<a class="headerlink" href="#22-dessiner-le-pendu" title="Permanent link">⚓︎</a></h3>
+<p>La fonction <code>dessiner_pendu</code> contient un tableau de sept dessins. Chaque dessin est une chaîne écrite sur plusieurs lignes, entre triples guillemets <code>"""</code>.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
 <span class="normal"> 2</span>
 <span class="normal"> 3</span>
@@ -6050,78 +6311,610 @@
 <span class="normal">65</span>
 <span class="normal">66</span>
 <span class="normal">67</span>
-<span class="normal">68</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">dessinPendu</span><span class="p">(</span><span class="n">nb</span><span class="p">):</span>
-    <span class="n">tab</span><span class="o">=</span><span class="p">[</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">       +-------+</span>
-<span class="sd">       |</span>
-<span class="sd">       |</span>
-<span class="sd">       |</span>
-<span class="sd">       |</span>
-<span class="sd">       |</span>
-<span class="sd">    ==============</span>
-<span class="sd">    &quot;&quot;&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">       +-------+</span>
-<span class="sd">       |       |</span>
-<span class="sd">       |       O</span>
-<span class="sd">       |</span>
-<span class="sd">       |</span>
-<span class="sd">       |</span>
-<span class="sd">    ==============</span>
+<span class="normal">68</span>
+<span class="normal">69</span>
+<span class="normal">70</span>
+<span class="normal">71</span>
+<span class="normal">72</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">dessiner_pendu</span><span class="p">(</span><span class="n">nb_erreurs</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie le dessin du pendu, sous forme de chaîne.</span>
+
+<span class="sd">    nb_erreurs : entier compris entre 0 et 6</span>
 <span class="sd">    &quot;&quot;&quot;</span>
-        <span class="p">,</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">       +-------+</span>
-<span class="sd">       |       |</span>
-<span class="sd">       |       O</span>
-<span class="sd">       |       |</span>
-<span class="sd">       |</span>
-<span class="sd">       |</span>
-<span class="sd">    ==============</span>
-<span class="sd">    &quot;&quot;&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">       +-------+</span>
-<span class="sd">       |       |</span>
-<span class="sd">       |       O</span>
-<span class="sd">       |      -|</span>
-<span class="sd">       |</span>
-<span class="sd">       |</span>
-<span class="sd">    ==============</span>
-<span class="sd">    &quot;&quot;&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">       +-------+</span>
-<span class="sd">       |       |</span>
-<span class="sd">       |       O</span>
-<span class="sd">       |      -|-</span>
-<span class="sd">       |</span>
-<span class="sd">       |</span>
-<span class="sd">    ==============</span>
-<span class="sd">    &quot;&quot;&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">       +-------+</span>
-<span class="sd">       |       |</span>
-<span class="sd">       |       O</span>
-<span class="sd">       |      -|-</span>
-<span class="sd">       |      |</span>
-<span class="sd">       |</span>
-<span class="sd">    ==============</span>
-<span class="sd">    &quot;&quot;&quot;</span><span class="p">,</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">       +-------+</span>
-<span class="sd">       |       |</span>
-<span class="sd">       |       O</span>
-<span class="sd">       |      -|-</span>
-<span class="sd">       |      | |</span>
-<span class="sd">       |</span>
-<span class="sd">    ==============</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="k">assert</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">nb_erreurs</span> <span class="o">&lt;=</span> <span class="mi">6</span><span class="p">,</span> <span class="s2">&quot;nombre d&#39;erreurs hors limites&quot;</span>
+    <span class="n">dessins</span> <span class="o">=</span> <span class="p">[</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">   +-------+</span>
+<span class="sd">   |</span>
+<span class="sd">   |</span>
+<span class="sd">   |</span>
+<span class="sd">   |</span>
+<span class="sd">   |</span>
+<span class="sd">==============</span>
+<span class="sd">&quot;&quot;&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">   +-------+</span>
+<span class="sd">   |       |</span>
+<span class="sd">   |       O</span>
+<span class="sd">   |</span>
+<span class="sd">   |</span>
+<span class="sd">   |</span>
+<span class="sd">==============</span>
+<span class="sd">&quot;&quot;&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">   +-------+</span>
+<span class="sd">   |       |</span>
+<span class="sd">   |       O</span>
+<span class="sd">   |       |</span>
+<span class="sd">   |</span>
+<span class="sd">   |</span>
+<span class="sd">==============</span>
+<span class="sd">&quot;&quot;&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">   +-------+</span>
+<span class="sd">   |       |</span>
+<span class="sd">   |       O</span>
+<span class="sd">   |      -|</span>
+<span class="sd">   |</span>
+<span class="sd">   |</span>
+<span class="sd">==============</span>
+<span class="sd">&quot;&quot;&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">   +-------+</span>
+<span class="sd">   |       |</span>
+<span class="sd">   |       O</span>
+<span class="sd">   |      -|-</span>
+<span class="sd">   |</span>
+<span class="sd">   |</span>
+<span class="sd">==============</span>
+<span class="sd">&quot;&quot;&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">   +-------+</span>
+<span class="sd">   |       |</span>
+<span class="sd">   |       O</span>
+<span class="sd">   |      -|-</span>
+<span class="sd">   |      |</span>
+<span class="sd">   |</span>
+<span class="sd">==============</span>
+<span class="sd">&quot;&quot;&quot;</span><span class="p">,</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">   +-------+</span>
+<span class="sd">   |       |</span>
+<span class="sd">   |       O</span>
+<span class="sd">   |      -|-</span>
+<span class="sd">   |      | |</span>
+<span class="sd">   |</span>
+<span class="sd">==============</span>
+<span class="sd">&quot;&quot;&quot;</span><span class="p">,</span>
     <span class="p">]</span>
-    <span class="k">return</span> <span class="n">tab</span><span class="p">[</span><span class="n">nb</span><span class="p">]</span>
+    <span class="k">return</span> <span class="n">dessins</span><span class="p">[</span><span class="n">nb_erreurs</span><span class="p">]</span>
 </code></pre></div></td></tr></table></div>
-<p>Pour information les "triples guillemets" """ permettent de délimiter une chaîne de caractères située sur plusieurs lignes (chaîne de caractères multi-lignes).</p>
-<p>Je vous laisse le soin d'étudier cette fonction <em>dessinPendu</em> afin de comprendre par vous même son principe de fonctionnement.</p>
-<p>S'il vous manque des éléments, n'hésitez pas à faire des recherches sur le web, notamment dans la documentation Python.</p>
+<div class="admonition question">
+<p class="admonition-title">À faire : comprendre le code fourni</p>
+<ol>
+<li>Que fait l'instruction <code>print(dessiner_pendu(3))</code> ? Et l'instruction <code>dessiner_pendu(3)</code>, écrite seule dans un programme ?</li>
+<li>Pourquoi y a-t-il sept dessins, alors que le joueur perd à la sixième erreur ?</li>
+<li>Que se passe-t-il si on appelle <code>dessiner_pendu(7)</code> ?</li>
+</ol>
+</div>
+<details class="success">
+<summary>Réponse</summary>
+<ol>
+<li>La première affiche le dessin d'indice 3. La seconde n'affiche rien : la fonction <strong>renvoie</strong> une chaîne, et le programme n'en fait rien.</li>
+<li>Il faut aussi un dessin pour 0 erreur, au début de la partie. Les indices vont donc de 0 à 6.</li>
+<li>L'assertion échoue : le programme s'arrête avec une <code>AssertionError</code> et le message « nombre d'erreurs hors limites ».</li>
+</ol>
+</details>
+<h2 id="3-le-decoupage-en-fonctions">3. 🧩 Le découpage en fonctions<a class="headerlink" href="#3-le-decoupage-en-fonctions" title="Permanent link">⚓︎</a></h2>
+<p>Un programme de jeu écrit d'un seul bloc est très difficile à corriger. On le découpe en petites fonctions, que l'on teste une par une avant de les assembler.</p>
+<p>Toute la partie tient dans deux variables, qui sont des chaînes de caractères :</p>
+<ul>
+<li><code>mot</code>, le mot secret, par exemple <code>"VOLCAN"</code> ;</li>
+<li><code>lettres</code>, les lettres déjà proposées, mises bout à bout, par exemple <code>"AEN"</code>.</li>
+</ul>
+<p>Le reste s'en déduit : les lettres découvertes, le nombre d'erreurs, la victoire. Quand le joueur propose une nouvelle lettre, il suffit de l'ajouter à la chaîne avec <code>+</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Fonction</th>
+<th>Rôle</th>
+<th>Étape</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mot_masque(mot, lettres)</code></td>
+<td>renvoie le mot, avec un tiret bas à la place des lettres non trouvées</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>nb_erreurs(mot, lettres)</code></td>
+<td>renvoie le nombre de lettres proposées qui ne sont pas dans le mot</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>est_gagne(mot, lettres)</code></td>
+<td>indique si toutes les lettres du mot sont trouvées</td>
+<td>1</td>
+</tr>
+<tr>
+<td><code>lettre_valide(saisie)</code></td>
+<td>indique si la saisie est une seule lettre majuscule</td>
+<td>2</td>
+</tr>
+<tr>
+<td><code>demander_lettre(lettres)</code></td>
+<td>demande une lettre jusqu'à obtenir une lettre valide et nouvelle</td>
+<td>2</td>
+</tr>
+<tr>
+<td><code>jouer(mot)</code></td>
+<td>fait jouer une partie complète</td>
+<td>2</td>
+</tr>
+<tr>
+<td><code>choisir_mot(mots, longueur_min)</code></td>
+<td>tire un mot au hasard</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Syntaxe : savoir si un caractère est dans une chaîne</p>
+<p>L'expression <code>c in s</code> vaut <code>True</code> si le caractère <code>c</code> se trouve dans la chaîne <code>s</code>, et <code>False</code> sinon. Son contraire s'écrit <code>c not in s</code>.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="s2">&quot;A&quot;</span> <span class="ow">in</span> <span class="s2">&quot;VOLCAN&quot;</span>
+<span class="go">True</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="s2">&quot;E&quot;</span> <span class="ow">in</span> <span class="s2">&quot;VOLCAN&quot;</span>
+<span class="go">False</span>
+</code></pre></div></td></tr></table></div>
+</div>
+<h2 id="4-travailler-en-binome">4. 👥 Travailler en binôme<a class="headerlink" href="#4-travailler-en-binome" title="Permanent link">⚓︎</a></h2>
+<p>Dans un binôme, chacun a un rôle, et on <strong>échange les rôles à chaque fonction</strong>.</p>
+<ul>
+<li>Le <strong>pilote</strong> tient le clavier et écrit le code.</li>
+<li>Le <strong>copilote</strong> lit la spécification, vérifie ce qui est écrit, cherche les erreurs et propose des tests supplémentaires.</li>
+</ul>
+<p>Chacun doit pouvoir expliquer <strong>toutes</strong> les fonctions : le professeur interroge les deux élèves à chaque point d'étape.</p>
+<div class="admonition tip">
+<p class="admonition-title">Méthode : avancer sans se perdre</p>
+<ol>
+<li>Recopier la première ligne de la fonction, sa documentation et ses assertions.</li>
+<li>Écrire le corps de la fonction.</li>
+<li>Exécuter le programme. Si une assertion échoue, corriger <strong>avant</strong> de passer à la fonction suivante.</li>
+</ol>
+</div>
+<h2 id="5-etape-1-le-mot-et-les-lettres-2-h">5. 🔤 Étape 1 : le mot et les lettres (2 h)<a class="headerlink" href="#5-etape-1-le-mot-et-les-lettres-2-h" title="Permanent link">⚓︎</a></h2>
+<p>À cette étape, le programme ne demande rien au joueur : on écrit trois fonctions, et on les vérifie par des tests.</p>
+<h3 id="51-la-fonction-mot_masque">5.1 La fonction <code>mot_masque</code><a class="headerlink" href="#51-la-fonction-mot_masque" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">mot_masque</span><span class="p">(</span><span class="n">mot</span><span class="p">,</span> <span class="n">lettres</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie le mot, où chaque lettre absente de lettres</span>
+<span class="sd">    est remplacée par un tiret bas.</span>
+
+<span class="sd">    mot : chaîne de lettres majuscules</span>
+<span class="sd">    lettres : chaîne formée des lettres déjà proposées</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<p>Tests à ajouter sous la fonction :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">mot_masque</span><span class="p">(</span><span class="s2">&quot;VOLCAN&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;______&quot;</span>
+<span class="k">assert</span> <span class="n">mot_masque</span><span class="p">(</span><span class="s2">&quot;VOLCAN&quot;</span><span class="p">,</span> <span class="s2">&quot;AN&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;____AN&quot;</span>
+<span class="k">assert</span> <span class="n">mot_masque</span><span class="p">(</span><span class="s2">&quot;VOLCAN&quot;</span><span class="p">,</span> <span class="s2">&quot;NA&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;____AN&quot;</span>
+<span class="k">assert</span> <span class="n">mot_masque</span><span class="p">(</span><span class="s2">&quot;BANANE&quot;</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;_A_A__&quot;</span>
+<span class="k">assert</span> <span class="n">mot_masque</span><span class="p">(</span><span class="s2">&quot;VOLCAN&quot;</span><span class="p">,</span> <span class="s2">&quot;XYZ&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;______&quot;</span>
+<span class="k">assert</span> <span class="n">mot_masque</span><span class="p">(</span><span class="s2">&quot;SAC&quot;</span><span class="p">,</span> <span class="s2">&quot;CASE&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;SAC&quot;</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>On construit le résultat lettre par lettre. Une variable <code>resultat</code> vaut <code>""</code> au départ. On parcourt le mot, et on ajoute à <code>resultat</code> soit la lettre, soit un tiret bas.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : le code à compléter</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">resultat</span> <span class="o">=</span> <span class="s2">&quot;&quot;</span>
+<span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">mot</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">c</span> <span class="ow">in</span> <span class="o">...</span><span class="p">:</span>
+        <span class="n">resultat</span> <span class="o">=</span> <span class="n">resultat</span> <span class="o">+</span> <span class="o">...</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">resultat</span> <span class="o">=</span> <span class="n">resultat</span> <span class="o">+</span> <span class="o">...</span>
+<span class="k">return</span> <span class="n">resultat</span>
+</code></pre></div></td></tr></table></div>
+</details>
+<h3 id="52-la-fonction-nb_erreurs">5.2 La fonction <code>nb_erreurs</code><a class="headerlink" href="#52-la-fonction-nb_erreurs" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">nb_erreurs</span><span class="p">(</span><span class="n">mot</span><span class="p">,</span> <span class="n">lettres</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie le nombre de lettres proposées qui ne sont pas</span>
+<span class="sd">    dans le mot.</span>
+
+<span class="sd">    mot : chaîne de lettres majuscules</span>
+<span class="sd">    lettres : chaîne formée de lettres proposées, toutes différentes</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">nb_erreurs</span><span class="p">(</span><span class="s2">&quot;VOLCAN&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>
+<span class="k">assert</span> <span class="n">nb_erreurs</span><span class="p">(</span><span class="s2">&quot;VOLCAN&quot;</span><span class="p">,</span> <span class="s2">&quot;AN&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>
+<span class="k">assert</span> <span class="n">nb_erreurs</span><span class="p">(</span><span class="s2">&quot;VOLCAN&quot;</span><span class="p">,</span> <span class="s2">&quot;AEN&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span>
+<span class="k">assert</span> <span class="n">nb_erreurs</span><span class="p">(</span><span class="s2">&quot;VOLCAN&quot;</span><span class="p">,</span> <span class="s2">&quot;XYZ&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span>
+<span class="k">assert</span> <span class="n">nb_erreurs</span><span class="p">(</span><span class="s2">&quot;BANANE&quot;</span><span class="p">,</span> <span class="s2">&quot;A&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>On compte, donc on utilise une variable qui vaut 0 au départ. Quelle chaîne faut-il parcourir : <code>mot</code> ou <code>lettres</code> ?</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : la chaîne à parcourir</summary>
+<p>On examine chaque lettre <strong>proposée</strong> : on parcourt donc <code>lettres</code>. Si la lettre n'est pas dans <code>mot</code>, on ajoute 1 au compteur.</p>
+</details>
+<h3 id="53-la-fonction-est_gagne">5.3 La fonction <code>est_gagne</code><a class="headerlink" href="#53-la-fonction-est_gagne" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">est_gagne</span><span class="p">(</span><span class="n">mot</span><span class="p">,</span> <span class="n">lettres</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si toutes les lettres du mot ont été proposées,</span>
+<span class="sd">    et False sinon.</span>
+
+<span class="sd">    mot : chaîne de lettres majuscules</span>
+<span class="sd">    lettres : chaîne formée des lettres déjà proposées</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">est_gagne</span><span class="p">(</span><span class="s2">&quot;SAC&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">est_gagne</span><span class="p">(</span><span class="s2">&quot;SAC&quot;</span><span class="p">,</span> <span class="s2">&quot;SA&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">est_gagne</span><span class="p">(</span><span class="s2">&quot;SAC&quot;</span><span class="p">,</span> <span class="s2">&quot;CASE&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">est_gagne</span><span class="p">(</span><span class="s2">&quot;BANANE&quot;</span><span class="p">,</span> <span class="s2">&quot;BANE&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">est_gagne</span><span class="p">(</span><span class="s2">&quot;BANANE&quot;</span><span class="p">,</span> <span class="s2">&quot;BAN&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>Le joueur a gagné quand il n'y a plus de tiret bas dans le mot masqué. Quelle fonction déjà écrite peut-on appeler ?</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : une comparaison suffit</summary>
+<p>Si toutes les lettres sont trouvées, le mot masqué est égal au mot. La fonction tient en une ligne, qui renvoie directement le résultat d'une comparaison.</p>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Point d'étape 1</p>
+<p>Le binôme présente au professeur :</p>
+<ul>
+<li>les trois fonctions, qui passent toutes les assertions ;</li>
+<li>un test supplémentaire par fonction, choisi par le binôme, avec sa justification ;</li>
+<li>l'explication, par chaque élève, d'une fonction désignée par le professeur.</li>
+</ul>
+</div>
+<h2 id="6-etape-2-une-partie-complete-2-h">6. 🎮 Étape 2 : une partie complète (2 h)<a class="headerlink" href="#6-etape-2-une-partie-complete-2-h" title="Permanent link">⚓︎</a></h2>
+<p>On écrit maintenant le dialogue avec le joueur. Pour l'instant, le mot secret est fixé dans le programme : on sait ainsi à l'avance ce qui doit s'afficher.</p>
+<h3 id="61-la-fonction-lettre_valide">6.1 La fonction <code>lettre_valide</code><a class="headerlink" href="#61-la-fonction-lettre_valide" title="Permanent link">⚓︎</a></h3>
+<p>Le joueur peut taper n'importe quoi : un chiffre, plusieurs lettres, ou rien du tout. Cette fonction contrôle sa réponse.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">lettre_valide</span><span class="p">(</span><span class="n">saisie</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie True si saisie est formée d&#39;une seule lettre majuscule</span>
+<span class="sd">    non accentuée, et False sinon.</span>
+
+<span class="sd">    saisie : chaîne quelconque, éventuellement vide</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="s2">&quot;A&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="s2">&quot;Z&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="s2">&quot;AB&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="s2">&quot;&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="s2">&quot;7&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="s2">&quot;a&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+<span class="k">assert</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="s2">&quot;É&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>Il y a deux conditions à vérifier : la longueur de la chaîne, et le fait que le caractère est une lettre de l'alphabet.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : les expressions utiles</summary>
+<p>La longueur s'obtient avec <code>len(saisie)</code>. Pour la seconde condition, on peut écrire <code>saisie in "ABCDEFGHIJKLMNOPQRSTUVWXYZ"</code>. Les deux conditions sont nécessaires : <code>"AB"</code> est aussi dans l'alphabet, et la chaîne vide <code>""</code> est dans toutes les chaînes.</p>
+</details>
+<h3 id="62-la-fonction-demander_lettre">6.2 La fonction <code>demander_lettre</code><a class="headerlink" href="#62-la-fonction-demander_lettre" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">demander_lettre</span><span class="p">(</span><span class="n">lettres</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Demande une lettre au joueur jusqu&#39;à obtenir une lettre valide</span>
+<span class="sd">    qui n&#39;a pas encore été proposée. Renvoie cette lettre en majuscule.</span>
+
+<span class="sd">    lettres : chaîne formée des lettres déjà proposées</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<p>La méthode <code>upper</code> met une chaîne en majuscules : <code>"a".upper()</code> vaut <code>"A"</code>.</p>
+<p>Cette fonction dialogue avec le joueur : son résultat dépend de ce qu'il tape. On vérifie donc sa <strong>postcondition</strong>, c'est-à-dire ce qui doit être vrai du résultat, quelles que soient les réponses.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">lettre</span> <span class="o">=</span> <span class="n">demander_lettre</span><span class="p">(</span><span class="s2">&quot;AEN&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="n">lettre</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>
+<span class="k">assert</span> <span class="n">lettre</span> <span class="ow">not</span> <span class="ow">in</span> <span class="s2">&quot;AEN&quot;</span>
+</code></pre></div></td></tr></table></div>
+<p>Au clavier, on essaie dans l'ordre : une réponse vide, <code>7</code>, <code>bon</code>, <code>a</code>, puis <code>b</code>. Seule la dernière doit être acceptée. Une fois l'essai réussi, on supprime ces trois lignes du programme.</p>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>On ne sait pas combien de fois il faudra poser la question : c'est une boucle <code>while</code>. On recommence <strong>tant que</strong> la réponse n'est pas valide <strong>ou</strong> qu'elle a déjà été proposée.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : le code à compléter</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">saisie</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">&quot;Votre lettre : &quot;</span><span class="p">)</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span>
+<span class="k">while</span> <span class="ow">not</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="n">saisie</span><span class="p">)</span> <span class="ow">or</span> <span class="o">...</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">lettre_valide</span><span class="p">(</span><span class="n">saisie</span><span class="p">):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Lettre déjà proposée.&quot;</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Taper une seule lettre, sans accent.&quot;</span><span class="p">)</span>
+    <span class="n">saisie</span> <span class="o">=</span> <span class="o">...</span>
+<span class="k">return</span> <span class="n">saisie</span>
+</code></pre></div></td></tr></table></div>
+</details>
+<h3 id="63-la-fonction-jouer">6.3 La fonction <code>jouer</code><a class="headerlink" href="#63-la-fonction-jouer" title="Permanent link">⚓︎</a></h3>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">jouer</span><span class="p">(</span><span class="n">mot</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Fait jouer une partie complète pour découvrir le mot.</span>
+<span class="sd">    Renvoie True si le joueur gagne, et False s&#39;il perd.</span>
+
+<span class="sd">    mot : chaîne de lettres majuscules, non vide</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<p>À chaque tour, la fonction affiche le dessin et le mot masqué, demande une lettre, puis l'ajoute aux lettres proposées. À la fin, elle affiche un message, et le mot si le joueur a perdu.</p>
+<p>On essaie les deux parties suivantes, en tapant exactement les lettres indiquées :</p>
+<table>
+<thead>
+<tr>
+<th>Lettres tapées</th>
+<th>Fin de la partie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>s</code>, <code>e</code>, <code>a</code>, <code>c</code></td>
+<td>gagnée, avec 1 erreur</td>
+</tr>
+<tr>
+<td><code>e</code>, <code>i</code>, <code>o</code>, <code>u</code>, <code>s</code>, <code>x</code>, <code>z</code></td>
+<td>perdue à la sixième erreur</td>
+</tr>
+</tbody>
+</table>
+<p>Les assertions correspondantes lancent chacune une partie :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">jouer</span><span class="p">(</span><span class="s2">&quot;SAC&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">True</span>     <span class="c1"># première série de lettres</span>
+<span class="k">assert</span> <span class="n">jouer</span><span class="p">(</span><span class="s2">&quot;SAC&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="kc">False</span>    <span class="c1"># seconde série de lettres</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>La partie continue <strong>tant que</strong> le mot n'est pas trouvé <strong>et</strong> qu'il y a moins de six erreurs. Tout se calcule à partir de <code>mot</code> et de <code>lettres</code>, avec les fonctions de l'étape 1.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : les étapes d'un tour, dans le désordre</summary>
+<p>Remettre ces instructions dans l'ordre :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">lettres</span> <span class="o">=</span> <span class="n">lettres</span> <span class="o">+</span> <span class="n">lettre</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">mot_masque</span><span class="p">(</span><span class="n">mot</span><span class="p">,</span> <span class="n">lettres</span><span class="p">))</span>
+<span class="n">lettre</span> <span class="o">=</span> <span class="n">demander_lettre</span><span class="p">(</span><span class="n">lettres</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">dessiner_pendu</span><span class="p">(</span><span class="n">nb_erreurs</span><span class="p">(</span><span class="n">mot</span><span class="p">,</span> <span class="n">lettres</span><span class="p">)))</span>
+</code></pre></div></td></tr></table></div>
+</details>
+<details class="tip">
+<summary>Coup de pouce 3 : la structure à compléter</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">lettres</span> <span class="o">=</span> <span class="s2">&quot;&quot;</span>
+<span class="k">while</span> <span class="ow">not</span> <span class="n">est_gagne</span><span class="p">(</span><span class="n">mot</span><span class="p">,</span> <span class="n">lettres</span><span class="p">)</span> <span class="ow">and</span> <span class="o">...</span> <span class="o">&lt;</span> <span class="mi">6</span><span class="p">:</span>
+    <span class="c1"># les quatre instructions d&#39;un tour</span>
+<span class="k">if</span> <span class="n">est_gagne</span><span class="p">(</span><span class="n">mot</span><span class="p">,</span> <span class="n">lettres</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Gagné ! Le mot était&quot;</span><span class="p">,</span> <span class="n">mot</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">dessiner_pendu</span><span class="p">(</span><span class="mi">6</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Perdu. Le mot était&quot;</span><span class="p">,</span> <span class="n">mot</span><span class="p">)</span>
+<span class="k">return</span> <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+</details>
+<div class="admonition question">
+<p class="admonition-title">Point d'étape 2</p>
+<p>Le binôme présente au professeur :</p>
+<ul>
+<li>une partie gagnée et une partie perdue, avec le mot <code>SAC</code> ;</li>
+<li>ce qui se passe quand le joueur tape un chiffre, plusieurs lettres, ou une lettre déjà proposée ;</li>
+<li>la condition de la boucle de <code>jouer</code>, expliquée par chaque élève : pourquoi cette boucle s'arrête-t-elle toujours ?</li>
+</ul>
+</div>
+<h2 id="7-etape-3-le-tirage-au-sort-et-la-mise-au-point-2-h">7. 🎲 Étape 3 : le tirage au sort et la mise au point (2 h)<a class="headerlink" href="#7-etape-3-le-tirage-au-sort-et-la-mise-au-point-2-h" title="Permanent link">⚓︎</a></h2>
+<h3 id="71-la-fonction-choisir_mot">7.1 La fonction <code>choisir_mot</code><a class="headerlink" href="#71-la-fonction-choisir_mot" title="Permanent link">⚓︎</a></h3>
+<p>Le fichier contient des mots très courts, comme <code>UN</code> ou <code>SAC</code>. On impose donc une longueur minimale.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">choisir_mot</span><span class="p">(</span><span class="n">mots</span><span class="p">,</span> <span class="n">longueur_min</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Renvoie un mot tiré au hasard dans le tableau, parmi ceux</span>
+<span class="sd">    qui ont au moins longueur_min lettres.</span>
+
+<span class="sd">    mots : tableau de chaînes, dont l&#39;une au moins est assez longue</span>
+<span class="sd">    longueur_min : entier positif</span>
+<span class="sd">    &quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<p>Le résultat change à chaque appel : on teste ce qui doit <strong>toujours</strong> être vrai, et on répète le test un grand nombre de fois.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">mots</span> <span class="o">=</span> <span class="n">charger_mots</span><span class="p">(</span><span class="s2">&quot;dico.txt&quot;</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">choisir_mot</span><span class="p">([</span><span class="s2">&quot;UN&quot;</span><span class="p">,</span> <span class="s2">&quot;VOLCAN&quot;</span><span class="p">,</span> <span class="s2">&quot;SAC&quot;</span><span class="p">],</span> <span class="mi">5</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;VOLCAN&quot;</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">200</span><span class="p">):</span>
+    <span class="k">assert</span> <span class="nb">len</span><span class="p">(</span><span class="n">choisir_mot</span><span class="p">(</span><span class="n">mots</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span> <span class="o">&gt;=</span> <span class="mi">5</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>On tire un indice au hasard avec <code>random.randint</code>, dont les deux bornes sont comprises (cours C2C2, section 6.2). Quel est le dernier indice du tableau ? Que faire si le mot tiré est trop court ?</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : le code à compléter</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">mot</span> <span class="o">=</span> <span class="n">mots</span><span class="p">[</span><span class="n">random</span><span class="o">.</span><span class="n">randint</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="o">...</span><span class="p">)]</span>
+<span class="k">while</span> <span class="nb">len</span><span class="p">(</span><span class="n">mot</span><span class="p">)</span> <span class="o">&lt;</span> <span class="o">...</span><span class="p">:</span>
+    <span class="n">mot</span> <span class="o">=</span> <span class="o">...</span>
+<span class="k">return</span> <span class="n">mot</span>
+</code></pre></div></td></tr></table></div>
+</details>
+<h3 id="72-le-programme-principal">7.2 Le programme principal<a class="headerlink" href="#72-le-programme-principal" title="Permanent link">⚓︎</a></h3>
+<p>Il ne reste qu'à assembler. On place <code>import random</code> à la première ligne du fichier, et ces deux instructions à la fin :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">mots</span> <span class="o">=</span> <span class="n">charger_mots</span><span class="p">(</span><span class="s2">&quot;dico.txt&quot;</span><span class="p">)</span>
+<span class="n">jouer</span><span class="p">(</span><span class="n">choisir_mot</span><span class="p">(</span><span class="n">mots</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+</code></pre></div></td></tr></table></div>
+<p>On retire les essais de <code>demander_lettre</code> et de <code>jouer</code>, qui posent des questions, et on garde toutes les autres assertions.</p>
+<h3 id="73-pour-aller-plus-loin">7.3 ⭐ Pour aller plus loin<a class="headerlink" href="#73-pour-aller-plus-loin" title="Permanent link">⚓︎</a></h3>
+<p>Ces prolongements sont réservés aux binômes qui ont terminé. Chacun demande une nouvelle fonction, avec sa spécification et ses tests.</p>
+<ul>
+<li>Proposer une nouvelle partie à la fin, et compter les victoires.</li>
+<li>Afficher les lettres déjà proposées, dans l'ordre alphabétique.</li>
+<li>Choisir un niveau de difficulté, qui change la longueur minimale du mot.</li>
+<li>Remplacer le dessin par un autre décor en sept étapes, par exemple un bonhomme de neige qui fond ou une fusée qui se prépare à décoller.</li>
+</ul>
+<div class="admonition question">
+<p class="admonition-title">Point d'étape 3 : présentation</p>
+<p>Le binôme fait une démonstration de 5 minutes devant le professeur :</p>
+<ul>
+<li>une partie jouée avec un mot tiré au sort ;</li>
+<li>une difficulté rencontrée, et la façon dont elle a été résolue ;</li>
+<li>une question individuelle à chaque élève sur le code.</li>
+</ul>
+</div>
+<h2 id="8-evaluation">8. 🎯 Évaluation<a class="headerlink" href="#8-evaluation" title="Permanent link">⚓︎</a></h2>
+<table>
+<thead>
+<tr>
+<th>Critère</th>
+<th>Ce qui est attendu</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fonctions</td>
+<td>les sept fonctions respectent leur spécification et passent les tests</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Programme complet</td>
+<td>le jeu suit toutes les règles et résiste aux saisies incorrectes</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Lisibilité et tests</td>
+<td>documentation, noms clairs, un test personnel par fonction de l'étape 1</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Travail en binôme</td>
+<td>points d'étape préparés, rôles échangés</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Oral individuel</td>
+<td>chaque élève explique une fonction choisie par le professeur</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Maîtrise de la langue</td>
+<td>messages affichés, commentaires, présentation orale</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>20</strong></td>
+</tr>
+</tbody>
+</table>
+<p>L'oral est noté pour chaque élève ; les autres critères sont communs au binôme. Les prolongements ne sont pas nécessaires pour obtenir 20.</p>
+<h2 id="9-synthese">9. 🧠 Synthèse<a class="headerlink" href="#9-synthese" title="Permanent link">⚓︎</a></h2>
+<div class="admonition abstract">
+<p class="admonition-title">À retenir</p>
+<ul>
+<li>On découpe un programme en fonctions qui font chacune une seule chose, et on teste chaque fonction avant de les assembler.</li>
+<li>Bien choisir les variables simplifie tout : ici, <code>mot</code> et <code>lettres</code> suffisent à décrire la partie.</li>
+<li>Quand le résultat dépend du hasard ou de l'utilisateur, on teste ce qui doit toujours être vrai.</li>
+<li>On contrôle toujours ce que tape l'utilisateur avant de s'en servir.</li>
+</ul>
+</div>
 
 
 
