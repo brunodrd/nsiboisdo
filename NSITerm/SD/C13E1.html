@@ -4855,18 +4855,27 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#exercice-9-une-lettre-de-difference" class="md-nav__link">
+  <a href="#exercice-9-le-plan-perdu" class="md-nav__link">
     <span class="md-ellipsis">
-      ⭐ Exercice 9 – Une lettre de différence
+      Exercice 9 – Le plan perdu
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#exercice-10-le-pique-nique-de-grand-anse" class="md-nav__link">
+  <a href="#exercice-10-une-lettre-de-difference" class="md-nav__link">
     <span class="md-ellipsis">
-      ⭐ Exercice 10 – Le pique-nique de Grand Anse
+      ⭐ Exercice 10 – Une lettre de différence
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-11-le-pique-nique-de-grand-anse" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⭐ Exercice 11 – Le pique-nique de Grand Anse
     </span>
   </a>
   
@@ -6260,7 +6269,8 @@
 
 
 <h1 id="exercices-graphes">✏️ Exercices Graphes<a class="headerlink" href="#exercices-graphes" title="Permanent link">⚓︎</a></h1>
-<p>Ces exercices accompagnent le <a href="C13C1.html">cours Graphes</a>. Les exercices 1 à 4 se font sur papier, comme à l'épreuve écrite ; les suivants se font en Python. Chaque exercice indique les objectifs du cours qu'il travaille. Les exercices marqués ⭐ sont des prolongements.</p>
+<p>Fichier à télécharger : <a href="fichiers/plan_perdu_cartes.pdf">plan_perdu_cartes.pdf</a>, les six cartes de l'exercice 9 à imprimer et à découper.</p>
+<p>Ces exercices accompagnent le <a href="C13C1.html">cours Graphes</a>. Les exercices 1 à 4 se font sur papier, comme à l'épreuve écrite ; les suivants se font en Python, sauf la première partie de l'exercice 9. Chaque exercice indique les objectifs du cours qu'il travaille. Les exercices marqués ⭐ sont des prolongements.</p>
 <h2 id="exercice-1-lire-un-graphe">Exercice 1 – Lire un graphe<a class="headerlink" href="#exercice-1-lire-un-graphe" title="Permanent link">⚓︎</a></h2>
 <p><em>Objectifs 2 et 4.</em></p>
 <p><img alt="Graphe non orienté à cinq sommets A, B, C, D et E. Arêtes : E–A, A–B, A–C, B–C, B–D et C–D." src="img/exo_cinq_sommets.svg" /></p>
@@ -6582,7 +6592,107 @@
 <li>Quatre équipes de football se rencontrent toutes une fois. Quel graphe modélise ce tournoi ? Combien de matchs faut-il organiser ? Et avec 8 équipes ?</li>
 <li>Un réseau social compte 1 000 personnes, qui ont chacune au plus 200 amis. Combien de cases aurait la matrice d'adjacence ? Combien de noms contiennent, au plus, les listes d'adjacence ? Quelle représentation choisir pour afficher les amis d'une personne ? Répondre par une phrase justifiée.</li>
 </ol>
-<h2 id="exercice-9-une-lettre-de-difference">⭐ Exercice 9 – Une lettre de différence<a class="headerlink" href="#exercice-9-une-lettre-de-difference" title="Permanent link">⚓︎</a></h2>
+<h2 id="exercice-9-le-plan-perdu">Exercice 9 – Le plan perdu<a class="headerlink" href="#exercice-9-le-plan-perdu" title="Permanent link">⚓︎</a></h2>
+<p><em>Objectifs 2 et 5.</em></p>
+<p>Le plan d'un réseau de six arrêts est perdu : on sait seulement que c'est un graphe non orienté à six sommets. Il en reste six cartes. Sur chacune, un arrêt différent est fermé pour travaux, et on l'a effacé avec toutes ses liaisons. Les noms des arrêts ont disparu, et les arrêts ne sont pas à la même place d'une carte à l'autre. Le schéma suivant montre ces six cartes.</p>
+<p><img alt="Six cartes de cinq sommets sans nom. Carte 1 : un triangle, prolongé à partir d'un de ses sommets par un chemin de deux arêtes. Carte 2 : trois triangles accolés, qui ont un sommet commun. Carte 3 : un chemin qui passe par les cinq sommets. Carte 4 : deux triangles qui ont un côté commun ; un cinquième sommet est relié à l'un des deux sommets situés hors de ce côté. Carte 5 : un triangle ; deux de ses sommets sont reliés chacun à un sommet supplémentaire. Carte 6 : deux triangles qui ont un côté commun, et un sommet isolé." src="img/exo_plan_perdu.svg" /></p>
+<p><strong>Partie A – Retrouver le plan, sur papier</strong></p>
+<ol>
+<li>Compter les arêtes de chaque carte.</li>
+<li>
+<p>On choisit une arête du plan perdu. Sur combien de cartes figure-t-elle ? Pourquoi ?</p>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>Une arête disparaît d'une carte quand on efface l'une de ses deux extrémités.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : un exemple</summary>
+<p>Appelons U et V les extrémités de cette arête. Elle manque sur la carte où U est effacé et sur la carte où V est effacé. Combien reste-t-il de cartes ?</p>
+</details>
+</li>
+<li>
+<p>En additionnant les arêtes des six cartes, on compte donc plusieurs fois chaque arête du plan. En déduire le nombre d'arêtes du plan.</p>
+</li>
+<li>Quel était le degré de l'arrêt effacé sur la carte 2 ? et sur chacune des autres cartes ?</li>
+<li>
+<p>Dessiner le plan perdu.</p>
+<details class="tip">
+<summary>Coup de pouce 1 : par où commencer</summary>
+<p>Partir de la carte où il manque le moins d'arêtes : il y a peu de choses à ajouter.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : où ajouter l'arête</summary>
+<p>Sur la carte 2, il manque un sommet et une seule arête. Écrire à côté de chaque sommet son degré sur cette carte, puis comparer avec les degrés trouvés à la question 4 : lequel doit augmenter de 1 ?</p>
+</details>
+</li>
+<li>
+<p>Ce plan est celui du graphe des bus du cours. Placer les lettres B, E, L, M, P et R sur le dessin.</p>
+</li>
+</ol>
+<p><strong>Partie B – Fabriquer les cartes, en Python</strong></p>
+<p>On reprend le dictionnaire <code>G_bus</code> et la fonction <code>nombre_aretes</code> de l'exercice 5.</p>
+<ol>
+<li>Que faut-il changer dans <code>G_bus</code> pour effacer l'arrêt M ? Écrire à la main le dictionnaire obtenu.</li>
+<li>
+<p>Compléter la fonction <code>retirer_sommet</code>. Elle ne modifie pas <code>G</code> : elle construit un nouveau dictionnaire.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">retirer_sommet</span><span class="p">(</span><span class="n">G</span><span class="p">,</span> <span class="n">s</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;G : graphe non orienté (dictionnaire de listes d&#39;adjacence).</span>
+<span class="sd">    s : un sommet de G.</span>
+<span class="sd">    Renvoie un nouveau graphe, obtenu en effaçant de G le sommet s</span>
+<span class="sd">    et toutes ses arêtes.&quot;&quot;&quot;</span>
+    <span class="n">H</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">G</span><span class="p">:</span>
+        <span class="k">if</span> <span class="o">...</span><span class="p">:</span>
+            <span class="n">H</span><span class="p">[</span><span class="n">x</span><span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
+            <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">G</span><span class="p">[</span><span class="n">x</span><span class="p">]:</span>
+                <span class="k">if</span> <span class="o">...</span><span class="p">:</span>
+                    <span class="o">...</span>
+    <span class="k">return</span> <span class="n">H</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">retirer_sommet</span><span class="p">(</span><span class="n">G_bus</span><span class="p">,</span> <span class="s2">&quot;M&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="p">{</span><span class="s2">&quot;B&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;L&quot;</span><span class="p">,</span> <span class="s2">&quot;P&quot;</span><span class="p">,</span> <span class="s2">&quot;R&quot;</span><span class="p">],</span> <span class="s2">&quot;E&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;L&quot;</span><span class="p">,</span> <span class="s2">&quot;P&quot;</span><span class="p">],</span>
+                                      <span class="s2">&quot;L&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;E&quot;</span><span class="p">,</span> <span class="s2">&quot;P&quot;</span><span class="p">,</span> <span class="s2">&quot;R&quot;</span><span class="p">],</span>
+                                      <span class="s2">&quot;P&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;E&quot;</span><span class="p">,</span> <span class="s2">&quot;L&quot;</span><span class="p">],</span> <span class="s2">&quot;R&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;B&quot;</span><span class="p">,</span> <span class="s2">&quot;L&quot;</span><span class="p">]}</span>
+<span class="k">assert</span> <span class="n">G_bus</span><span class="p">[</span><span class="s2">&quot;E&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="p">[</span><span class="s2">&quot;L&quot;</span><span class="p">,</span> <span class="s2">&quot;M&quot;</span><span class="p">,</span> <span class="s2">&quot;P&quot;</span><span class="p">]</span>
+</code></pre></div></td></tr></table></div>
+<details class="tip">
+<summary>Coup de pouce 1 : l'idée</summary>
+<p>Le sommet <code>s</code> figure à deux endroits du dictionnaire : parmi les clés, et dans les listes de ses voisins. Il y a donc un test pour chacun.</p>
+</details>
+<details class="tip">
+<summary>Coup de pouce 2 : les morceaux dans le désordre</summary>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">v</span> <span class="o">!=</span> <span class="n">s</span>
+<span class="n">H</span><span class="p">[</span><span class="n">x</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">v</span><span class="p">)</span>
+<span class="n">x</span> <span class="o">!=</span> <span class="n">s</span>
+</code></pre></div></td></tr></table></div>
+</details>
+</li>
+<li>
+<p>À quoi sert la seconde assertion ?</p>
+</li>
+<li>Avec une boucle, afficher pour chaque sommet de <code>G_bus</code> le nombre d'arêtes de la carte où il est effacé. Retrouve-t-on les réponses de la question 1 de la partie A ?</li>
+</ol>
+<details class="info">
+<summary>Pour aller plus loin : une question encore ouverte</summary>
+<p>Peut-on <strong>toujours</strong> retrouver un graphe d'au moins trois sommets à partir de ses cartes ? On pense que oui, mais personne n'a réussi à le démontrer depuis les années 1940. C'est la <strong>conjecture de reconstruction</strong>, due à Paul Kelly et Stanisław Ulam.</p>
+</details>
+<h2 id="exercice-10-une-lettre-de-difference">⭐ Exercice 10 – Une lettre de différence<a class="headerlink" href="#exercice-10-une-lettre-de-difference" title="Permanent link">⚓︎</a></h2>
 <p><em>Objectifs 1 et 5.</em></p>
 <p>Deux mots de quatre lettres sont voisins si l'on passe de l'un à l'autre en changeant une seule lettre, sans toucher à l'ordre des autres. Par exemple, « case » et « cage » sont voisins ; « case » et « page » ne le sont pas.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">mots</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;case&quot;</span><span class="p">,</span> <span class="s2">&quot;cage&quot;</span><span class="p">,</span> <span class="s2">&quot;page&quot;</span><span class="p">,</span> <span class="s2">&quot;pale&quot;</span><span class="p">,</span> <span class="s2">&quot;sale&quot;</span><span class="p">,</span> <span class="s2">&quot;salé&quot;</span><span class="p">,</span> <span class="s2">&quot;rose&quot;</span><span class="p">]</span>
@@ -6603,7 +6713,7 @@
 <p>Donner un chemin de « case » à « salé ». Quel module du chapitre X permettrait de le trouver par programme ?</p>
 </li>
 </ol>
-<h2 id="exercice-10-le-pique-nique-de-grand-anse">⭐ Exercice 10 – Le pique-nique de Grand Anse<a class="headerlink" href="#exercice-10-le-pique-nique-de-grand-anse" title="Permanent link">⚓︎</a></h2>
+<h2 id="exercice-11-le-pique-nique-de-grand-anse">⭐ Exercice 11 – Le pique-nique de Grand Anse<a class="headerlink" href="#exercice-11-le-pique-nique-de-grand-anse" title="Permanent link">⚓︎</a></h2>
 <p><em>Objectifs 1, 3 et 5.</em></p>
 <p>Maëva est invitée à un pique-nique de famille à Grand Anse. Elle y rencontre huit personnes, qui se présentent sans lui faciliter la tâche :</p>
 <ul>
