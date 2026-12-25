@@ -4587,27 +4587,36 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#exercice-8-quel-cout" class="md-nav__link">
+  <a href="#exercice-8-quand-larbre-vide-est-un-objet" class="md-nav__link">
     <span class="md-ellipsis">
-      Exercice 8 – Quel coût ?
+      Exercice 8 – Quand l'arbre vide est un objet
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#exercice-9-entre-deux-valeurs" class="md-nav__link">
+  <a href="#exercice-9-quel-cout" class="md-nav__link">
     <span class="md-ellipsis">
-      ⭐ Exercice 9 – Entre deux valeurs
+      Exercice 9 – Quel coût ?
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#exercice-10-tester-lequilibre" class="md-nav__link">
+  <a href="#exercice-10-entre-deux-valeurs" class="md-nav__link">
     <span class="md-ellipsis">
-      ⭐ Exercice 10 – Tester l'équilibre
+      ⭐ Exercice 10 – Entre deux valeurs
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-11-tester-lequilibre" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⭐ Exercice 11 – Tester l'équilibre
     </span>
   </a>
   
@@ -6531,7 +6540,103 @@
 <p>En quoi ce parcours ressemble-t-il au parcours infixe ? En quoi est-il différent ?</p>
 </li>
 </ol>
-<h2 id="exercice-8-quel-cout">Exercice 8 – Quel coût ?<a class="headerlink" href="#exercice-8-quel-cout" title="Permanent link">⚓︎</a></h2>
+<h2 id="exercice-8-quand-larbre-vide-est-un-objet">Exercice 8 – Quand l'arbre vide est un objet<a class="headerlink" href="#exercice-8-quand-larbre-vide-est-un-objet" title="Permanent link">⚓︎</a></h2>
+<p><em>Objectifs 3, 4 et 6. Dans l'esprit des sujets d'examen.</em></p>
+<p>Dans le cours, l'arbre vide est <code>None</code>. Dans certains sujets, c'est un <strong>objet</strong> de la classe, comme les autres arbres : on peut donc lui appliquer des méthodes. Ici, un arbre vide est un objet dont l'attribut <code>cle</code> vaut <code>None</code>.</p>
+<p>Cette classe range les numéros de dossard des coureurs d'un trail.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span>
+<span class="normal">19</span>
+<span class="normal">20</span>
+<span class="normal">21</span>
+<span class="normal">22</span>
+<span class="normal">23</span>
+<span class="normal">24</span>
+<span class="normal">25</span>
+<span class="normal">26</span>
+<span class="normal">27</span>
+<span class="normal">28</span>
+<span class="normal">29</span>
+<span class="normal">30</span>
+<span class="normal">31</span>
+<span class="normal">32</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Arbre</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Arbre binaire de recherche. L&#39;arbre vide est un objet dont la clé vaut None.&quot;&quot;&quot;</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">cle</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">gauche</span> <span class="o">=</span> <span class="kc">None</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">droit</span> <span class="o">=</span> <span class="kc">None</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">est_vide</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">cle</span> <span class="ow">is</span> <span class="kc">None</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">inserer</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">cle</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;cle : clé à insérer. Sans effet si elle est déjà présente.&quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">est_vide</span><span class="p">():</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">cle</span> <span class="o">=</span> <span class="n">cle</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">gauche</span> <span class="o">=</span> <span class="n">Arbre</span><span class="p">()</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">droit</span> <span class="o">=</span> <span class="n">Arbre</span><span class="p">()</span>
+        <span class="k">elif</span> <span class="n">cle</span> <span class="o">&lt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">cle</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">gauche</span><span class="o">.</span><span class="n">inserer</span><span class="p">(</span><span class="n">cle</span><span class="p">)</span>
+        <span class="k">elif</span> <span class="n">cle</span> <span class="o">&gt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">cle</span><span class="p">:</span>
+            <span class="o">...</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">rechercher</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">cle</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;cle : clé cherchée. Renvoie True si elle est présente, False sinon.&quot;&quot;&quot;</span>
+        <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">est_vide</span><span class="p">():</span>
+            <span class="k">return</span> <span class="o">...</span>
+        <span class="k">if</span> <span class="n">cle</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">cle</span><span class="p">:</span>
+            <span class="k">return</span> <span class="o">...</span>
+        <span class="k">elif</span> <span class="n">cle</span> <span class="o">&lt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">cle</span><span class="p">:</span>
+            <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">gauche</span><span class="o">.</span> <span class="o">...</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="k">return</span> <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<ol>
+<li>On exécute <code>dossards = Arbre()</code>, puis <code>dossards.inserer(12)</code>. Donner la valeur de <code>dossards.cle</code>, puis celle de <code>dossards.gauche.est_vide()</code>.</li>
+<li>Compléter la méthode <code>inserer</code>.</li>
+<li>
+<p>Compléter la méthode <code>rechercher</code>.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">dossards</span> <span class="o">=</span> <span class="n">Arbre</span><span class="p">()</span>
+<span class="k">assert</span> <span class="n">dossards</span><span class="o">.</span><span class="n">est_vide</span><span class="p">()</span>
+<span class="k">for</span> <span class="n">numero</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">12</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">18</span><span class="p">]:</span>
+    <span class="n">dossards</span><span class="o">.</span><span class="n">inserer</span><span class="p">(</span><span class="n">numero</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">dossards</span><span class="o">.</span><span class="n">gauche</span><span class="o">.</span><span class="n">cle</span> <span class="o">==</span> <span class="mi">7</span>
+<span class="k">assert</span> <span class="n">dossards</span><span class="o">.</span><span class="n">droit</span><span class="o">.</span><span class="n">cle</span> <span class="o">==</span> <span class="mi">18</span>
+<span class="k">assert</span> <span class="n">dossards</span><span class="o">.</span><span class="n">rechercher</span><span class="p">(</span><span class="mi">18</span><span class="p">)</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">dossards</span><span class="o">.</span><span class="n">rechercher</span><span class="p">(</span><span class="mi">15</span><span class="p">)</span>
+<span class="k">assert</span> <span class="ow">not</span> <span class="n">Arbre</span><span class="p">()</span><span class="o">.</span><span class="n">rechercher</span><span class="p">(</span><span class="mi">15</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+</li>
+<li>
+<p>Dans la méthode <code>inserer</code> de l'exercice 7, on vérifie qu'un sous-arbre n'est pas <code>None</code> avant d'y descendre. Pourquoi est-ce inutile ici ? Répondre par une phrase justifiée.</p>
+</li>
+</ol>
+<h2 id="exercice-9-quel-cout">Exercice 9 – Quel coût ?<a class="headerlink" href="#exercice-9-quel-cout" title="Permanent link">⚓︎</a></h2>
 <p><em>Objectif 5.</em></p>
 <p>Un site enregistre 60 000 comptes. Chaque compte est repéré par un identifiant, et tous les identifiants sont différents.</p>
 <ol>
@@ -6540,7 +6645,7 @@
 <li>Les identifiants sont des numéros attribués dans l'ordre : 1, 2, 3… On les insère au fur et à mesure des inscriptions. Quel est le problème ? Répondre par une phrase justifiée.</li>
 <li>Un élève affirme : « Un ABR permet de diviser par deux l'espace de recherche à chaque étape. » Que faut-il ajouter pour que cette phrase soit exacte ?</li>
 </ol>
-<h2 id="exercice-9-entre-deux-valeurs">⭐ Exercice 9 – Entre deux valeurs<a class="headerlink" href="#exercice-9-entre-deux-valeurs" title="Permanent link">⚓︎</a></h2>
+<h2 id="exercice-10-entre-deux-valeurs">⭐ Exercice 10 – Entre deux valeurs<a class="headerlink" href="#exercice-10-entre-deux-valeurs" title="Permanent link">⚓︎</a></h2>
 <p><em>Objectifs 1 et 2.</em></p>
 <p>On veut la liste des clés comprises entre <code>mini</code> et <code>maxi</code>, bornes incluses, dans l'ordre croissant, sans parcourir les sous-arbres inutiles.</p>
 <ol>
@@ -6555,7 +6660,7 @@
 </code></pre></div></td></tr></table></div>
 </li>
 </ol>
-<h2 id="exercice-10-tester-lequilibre">⭐ Exercice 10 – Tester l'équilibre<a class="headerlink" href="#exercice-10-tester-lequilibre" title="Permanent link">⚓︎</a></h2>
+<h2 id="exercice-11-tester-lequilibre">⭐ Exercice 11 – Tester l'équilibre<a class="headerlink" href="#exercice-11-tester-lequilibre" title="Permanent link">⚓︎</a></h2>
 <p><em>Objectif 5. Dans l'esprit des sujets d'examen.</em></p>
 <p>On rappelle qu'un arbre est équilibré si, pour <strong>chaque</strong> nœud, les hauteurs de ses deux sous-arbres diffèrent d'au plus 1. L'arbre vide est équilibré. La fonction <code>hauteur</code> est celle du cours C11C1 ; <code>abs(x)</code> donne la valeur absolue de <code>x</code>.</p>
 <ol>

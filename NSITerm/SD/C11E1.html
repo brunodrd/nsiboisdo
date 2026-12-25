@@ -4576,6 +4576,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#exercice-12-lordre-des-rivieres" class="md-nav__link">
+    <span class="md-ellipsis">
+      ⭐ Exercice 12 – L'ordre des rivières
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -6701,6 +6710,65 @@
 <span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">en_texte</span><span class="p">(</span><span class="n">peigne</span><span class="p">(</span><span class="mi">0</span><span class="p">))</span> <span class="o">==</span> <span class="s2">&quot;.&quot;</span>
 <span class="k">assert</span> <span class="n">en_texte</span><span class="p">(</span><span class="n">peigne</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span> <span class="o">==</span> <span class="s2">&quot;(3(2(1..).).)&quot;</span>
 </code></pre></div></td></tr></table></div>
+</li>
+</ol>
+<h2 id="exercice-12-lordre-des-rivieres">⭐ Exercice 12 – L'ordre des rivières<a class="headerlink" href="#exercice-12-lordre-des-rivieres" title="Permanent link">⚓︎</a></h2>
+<p><em>Objectifs 1, 3, 4 et 5.</em></p>
+<p>Voici la carte d'un bassin versant imaginaire. Une <strong>confluence</strong> est un point où deux cours d'eau se rejoignent. Chaque lettre désigne un <strong>tronçon</strong> : la partie d'un cours d'eau comprise entre deux confluences, ou entre une source et une confluence, ou entre une confluence et l'océan.</p>
+<p><img alt="Carte d'un bassin versant. Le tronçon A arrive à l'océan. Il est formé par la réunion de B, à gauche, et de C, à droite. B est formé par D, à gauche, et E, à droite. D est formé par F et G. C est formé par H, à gauche, et I, à droite. H est formé par J et K. Les tronçons E, F, G, I, J et K partent d'une source." src="img/bassin_versant.svg" /></p>
+<p>On représente ce bassin par un arbre binaire. Les nœuds sont les tronçons, et la relation entre un père et ses fils est « est formé par la réunion de ». Le fils gauche est le tronçon situé à gauche sur la carte.</p>
+<ol>
+<li>Quel tronçon est la racine ? Que représentent les feuilles ? Dessiner l'arbre.</li>
+<li>
+<p>Pour comparer les cours d'eau, les géographes attribuent un <strong>ordre</strong> à chaque tronçon :</p>
+<ul>
+<li>un tronçon qui part d'une source est d'ordre 1 ;</li>
+<li>si deux tronçons de même ordre <span class="arithmatex">\(n\)</span> se rejoignent, le tronçon qu'ils forment est d'ordre <span class="arithmatex">\(n + 1\)</span> ;</li>
+<li>si deux tronçons d'ordres différents se rejoignent, le tronçon qu'ils forment garde le plus grand des deux ordres.</li>
+</ul>
+<p>Écrire l'ordre de chaque tronçon à côté de son nœud. L'ordre du bassin est celui de la racine : combien vaut-il ?</p>
+</li>
+<li>
+<p>Écrire l'instruction qui construit cet arbre et le range dans une variable <code>bassin</code>, avec la classe <code>Noeud</code> du cours.</p>
+</li>
+<li>
+<p>Écrire la fonction récursive <code>ordre</code>. On convient que l'arbre vide est d'ordre 0.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">ordre</span><span class="p">(</span><span class="n">a</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;a : arbre binaire (Noeud, ou None s&#39;il est vide).</span>
+<span class="sd">    Renvoie l&#39;ordre de la racine de a (0 si a est vide).&quot;&quot;&quot;</span>
+    <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">ordre</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>
+<span class="k">assert</span> <span class="n">ordre</span><span class="p">(</span><span class="n">Noeud</span><span class="p">(</span><span class="s2">&quot;F&quot;</span><span class="p">))</span> <span class="o">==</span> <span class="mi">1</span>
+<span class="k">assert</span> <span class="n">ordre</span><span class="p">(</span><span class="n">bassin</span><span class="o">.</span><span class="n">gauche</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span>
+<span class="k">assert</span> <span class="n">ordre</span><span class="p">(</span><span class="n">bassin</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span>
+</code></pre></div></td></tr></table></div>
+</li>
+<li>
+<p>Une longue rivière reçoit, l'un après l'autre, <span class="arithmatex">\(n\)</span> ruisseaux qui partent chacun d'une source. La fonction suivante construit l'arbre correspondant.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">riviere</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;n : entier positif ou nul, nombre de ruisseaux reçus.</span>
+<span class="sd">    Renvoie l&#39;arbre des tronçons de la rivière.&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="n">n</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">Noeud</span><span class="p">(</span><span class="s2">&quot;rivière&quot;</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">Noeud</span><span class="p">(</span><span class="s2">&quot;rivière&quot;</span><span class="p">,</span> <span class="n">riviere</span><span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">),</span> <span class="n">Noeud</span><span class="p">(</span><span class="s2">&quot;ruisseau&quot;</span><span class="p">))</span>
+</code></pre></div></td></tr></table></div>
+<p>a) Dessiner l'arbre <code>riviere(3)</code>. Donner sa hauteur et son ordre.</p>
+<p>b) Donner la hauteur et l'ordre de <code>riviere(50)</code>. Que mesure la hauteur, que l'ordre ne mesure pas ?</p>
+</li>
+<li>
+<p>Combien de sources faut-il, au minimum, pour qu'un bassin soit d'ordre 2 ? d'ordre 3 ? d'ordre 4 ? Un bassin a 100 sources : quel est son plus grand ordre possible ? Justifier avec une puissance de 2.</p>
 </li>
 </ol>
 
