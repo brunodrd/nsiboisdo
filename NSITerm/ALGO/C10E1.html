@@ -4256,6 +4256,24 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#exercice-10-trouver-un-sommet" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exercice 10 – ⭐ Trouver un sommet
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#exercice-11-avons-nous-les-memes-gouts" class="md-nav__link">
+    <span class="md-ellipsis">
+      Exercice 11 – ⭐ Avons-nous les mêmes goûts ?
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -6525,6 +6543,62 @@
 <li>Exécuter <code>tri_fusion_fautif([5, 2])</code>. Quelle erreur obtient-on ?</li>
 <li>Que valent <code>t[:m]</code> et <code>t[m:]</code> quand <code>t</code> vaut <code>[2]</code> ? Expliquer l'erreur, puis la corriger.</li>
 </ol>
+<p>Un autre élève a remplacé <code>append</code> par une addition de tableaux. Il n'y a pas d'erreur dans le résultat.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">fusion_lente</span><span class="p">(</span><span class="n">t1</span><span class="p">,</span> <span class="n">t2</span><span class="p">):</span>
+    <span class="n">resultat</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">i1</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">i2</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">while</span> <span class="n">i1</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">t1</span><span class="p">)</span> <span class="ow">and</span> <span class="n">i2</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">t2</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">t1</span><span class="p">[</span><span class="n">i1</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">t2</span><span class="p">[</span><span class="n">i2</span><span class="p">]:</span>
+            <span class="n">resultat</span> <span class="o">=</span> <span class="n">resultat</span> <span class="o">+</span> <span class="p">[</span><span class="n">t1</span><span class="p">[</span><span class="n">i1</span><span class="p">]]</span>
+            <span class="n">i1</span> <span class="o">=</span> <span class="n">i1</span> <span class="o">+</span> <span class="mi">1</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">resultat</span> <span class="o">=</span> <span class="n">resultat</span> <span class="o">+</span> <span class="p">[</span><span class="n">t2</span><span class="p">[</span><span class="n">i2</span><span class="p">]]</span>
+            <span class="n">i2</span> <span class="o">=</span> <span class="n">i2</span> <span class="o">+</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">resultat</span> <span class="o">+</span> <span class="n">t1</span><span class="p">[</span><span class="n">i1</span><span class="p">:]</span> <span class="o">+</span> <span class="n">t2</span><span class="p">[</span><span class="n">i2</span><span class="p">:]</span>
+</code></pre></div></td></tr></table></div>
+<p>Voici les durées mesurées pour le tri d'un tableau de nombres tirés au hasard, avec chacune des deux fusions :</p>
+<table>
+<thead>
+<tr>
+<th>Taille <span class="arithmatex">\(n\)</span></th>
+<th>Tri avec <code>fusion</code></th>
+<th>Tri avec <code>fusion_lente</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8 000</td>
+<td>0,010 s</td>
+<td>0,13 s</td>
+</tr>
+<tr>
+<td>16 000</td>
+<td>0,021 s</td>
+<td>0,54 s</td>
+</tr>
+<tr>
+<td>32 000</td>
+<td>0,051 s</td>
+<td>2,2 s</td>
+</tr>
+</tbody>
+</table>
+<ol>
+<li>Quand la taille double, par combien la durée est-elle multipliée environ, dans chaque colonne ? À quel type de coût la seconde colonne fait-elle penser ?</li>
+<li>Que fait Python quand il exécute <code>resultat = resultat + [x]</code> ? En déduire pourquoi cette fusion est lente. Une assertion peut-elle montrer ce défaut ?</li>
+</ol>
 <h2 id="exercice-7-une-election-a-la-majorite-absolue">Exercice 7 – Une élection à la majorité absolue<a class="headerlink" href="#exercice-7-une-election-a-la-majorite-absolue" title="Permanent link">⚓︎</a></h2>
 <p><em>Objectifs 1, 4 et 5.</em></p>
 <p><em>Dans l'esprit du sujet 24-NSIJ2JA1, exercice 1.</em></p>
@@ -6860,6 +6934,139 @@
 <p>Pourquoi la fonction <code>trier_zone</code> ne fait-elle rien quand <code>g == d</code> ? Que se passe-t-il quand <code>t</code> est vide ?</p>
 </li>
 <li>Combien de tableaux ce programme crée-t-il, en plus de <code>t</code> ? Son coût en mémoire est-il constant ? Comparer avec le <a href="C10TP2.html">TP Tourner une image</a>, où l'on ne garde qu'un seul pixel en mémoire, quelle que soit la taille de l'image.</li>
+</ol>
+<h2 id="exercice-10-trouver-un-sommet">Exercice 10 – ⭐ Trouver un sommet<a class="headerlink" href="#exercice-10-trouver-un-sommet" title="Permanent link">⚓︎</a></h2>
+<p><em>Objectifs 2 et 5.</em></p>
+<p><em>Idée partagée par des collègues sur le forum des enseignants de NSI et sur le site <a href="https://codex.forge.apps.education.fr/">CodEx</a>.</em></p>
+<p>La dichotomie abandonne une moitié du tableau à chaque appel. Elle en a le droit parce que le tableau est trié. Voici un problème où l'on peut faire la même chose dans un tableau <strong>non trié</strong>.</p>
+<p>Pendant une randonnée dans les Hauts de La Réunion, on relève l'altitude tous les kilomètres (valeurs inventées, en mètres). Deux relevés qui se suivent ne sont jamais égaux.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">altitudes</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1200</span><span class="p">,</span> <span class="mi">1500</span><span class="p">,</span> <span class="mi">1900</span><span class="p">,</span> <span class="mi">1650</span><span class="p">,</span> <span class="mi">1300</span><span class="p">,</span> <span class="mi">1380</span><span class="p">,</span> <span class="mi">1600</span><span class="p">,</span> <span class="mi">1750</span><span class="p">,</span> <span class="mi">1680</span><span class="p">,</span> <span class="mi">1550</span><span class="p">]</span>
+</code></pre></div></td></tr></table></div>
+<p>On cherche un <strong>sommet</strong> : une case plus grande que ses voisines (une case du bord n'a qu'une voisine). Ici, il y en a deux : 1900 et 1750. On accepte n'importe lequel, pas forcément le plus haut.</p>
+<p><strong>L'idée.</strong> On compare la case du milieu et sa voisine de droite, pour savoir de quel côté la pente <strong>monte</strong>. On garde ce côté, et on recommence. Le schéma suivant montre cette recherche : les cases comparées sont encadrées en rouge. Le fond vert, sous le profil, est la moitié gardée après la première comparaison.</p>
+<p><img alt="Profil d'altitude de dix relevés, avec deux sommets, 1900 à l'indice 2 et 1750 à l'indice 7. Zone 0 à 9 : 1300 est plus petit que 1380, ça monte vers la droite, on garde les indices 5 à 9. Zone 5 à 9 : 1750 est plus grand que 1680, ça monte vers la gauche, on garde les indices 5 à 7. Zone 5 à 7 : 1600 est plus petit que 1750, on garde l'indice 7. Il ne reste qu'une case : 1750 est un sommet." src="img/sommet_appels.svg" /></p>
+<ol>
+<li>Dérouler cette recherche sur le tableau <code>[900, 1100, 1000, 950, 1200, 1400, 1300]</code>. Quel sommet trouve-t-on ?</li>
+<li>Au premier appel du schéma, on lit 1300, puis 1380 : ça monte vers la droite. Si l'on continue à marcher vers la droite, soit ça monte jusqu'au bout, soit ça finit par redescendre. Expliquer pourquoi il y a un sommet à droite dans les deux cas.</li>
+<li>
+<p>Compléter la fonction.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">chercher_sommet</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">g</span><span class="p">,</span> <span class="n">d</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;t : tableau de nombres, où deux cases voisines sont toujours différentes.</span>
+<span class="sd">    g, d : premier et dernier indices de la zone de recherche, avec g &lt;= d.</span>
+<span class="sd">    Renvoie l&#39;indice d&#39;un sommet de t situé dans la zone.&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="n">g</span> <span class="o">==</span> <span class="n">d</span><span class="p">:</span>
+        <span class="k">return</span> <span class="o">...</span>
+    <span class="n">m</span> <span class="o">=</span> <span class="p">(</span><span class="n">g</span> <span class="o">+</span> <span class="n">d</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span>
+    <span class="k">if</span> <span class="n">t</span><span class="p">[</span><span class="n">m</span><span class="p">]</span> <span class="o">&lt;</span> <span class="n">t</span><span class="p">[</span><span class="n">m</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]:</span>                     <span class="c1"># ça monte vers la droite</span>
+        <span class="k">return</span> <span class="n">chercher_sommet</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="o">...</span><span class="p">)</span>
+    <span class="k">else</span><span class="p">:</span>                                   <span class="c1"># ça monte vers la gauche</span>
+        <span class="k">return</span> <span class="n">chercher_sommet</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="o">...</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">chercher_sommet</span><span class="p">(</span><span class="n">altitudes</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">9</span><span class="p">)</span> <span class="o">==</span> <span class="mi">7</span>
+<span class="k">assert</span> <span class="n">chercher_sommet</span><span class="p">([</span><span class="mi">5</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>
+<span class="k">assert</span> <span class="n">chercher_sommet</span><span class="p">([</span><span class="mi">8</span><span class="p">],</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>
+</code></pre></div></td></tr></table></div>
+</li>
+<li>
+<p>Quand ça monte vers la gauche, pourquoi garde-t-on la case <code>m</code> dans la nouvelle zone ? La fonction termine-t-elle quand même ?</p>
+</li>
+<li>Combien de comparaisons fait-on, au plus, pour un million de relevés ?</li>
+<li>La même méthode permet-elle de trouver le sommet <strong>le plus haut</strong> ? Justifier avec le tableau <code>altitudes</code>.</li>
+</ol>
+<h2 id="exercice-11-avons-nous-les-memes-gouts">Exercice 11 – ⭐ Avons-nous les mêmes goûts ?<a class="headerlink" href="#exercice-11-avons-nous-les-memes-gouts" title="Permanent link">⚓︎</a></h2>
+<p><em>Objectifs 1, 4 et 5.</em></p>
+<p><em>Idée partagée par des collègues sur le forum des enseignants de NSI et sur le site <a href="https://codex.forge.apps.education.fr/">CodEx</a>.</em></p>
+<p>Inès et Tom ont classé les mêmes films, du préféré au moins aimé. On numérote les films dans l'ordre choisi par Inès : 1 pour son préféré, 2 pour le suivant, et ainsi de suite. On écrit ensuite ces numéros dans l'ordre choisi par Tom :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">tom</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>
+</code></pre></div></td></tr></table></div>
+<p>Tom préfère donc le film 2, puis le film 4. Si les deux classements étaient identiques, on lirait <code>[1, 2, 3, 4]</code>. On mesure leur désaccord en comptant les <strong>inversions</strong> : les paires de films que Tom et Inès ne rangent pas dans le même ordre, c'est-à-dire les paires où un nombre est placé avant un nombre plus petit que lui.</p>
+<ol>
+<li>Trouver les trois inversions de <code>tom</code>. Combien <code>[1, 2, 3, 4]</code> en a-t-il ? et <code>[4, 3, 2, 1]</code> ?</li>
+<li>On coupe un tableau en deux moitiés. Une inversion peut être dans l'un de trois cas : lesquels ?</li>
+<li>Pendant une fusion, on fusionne <code>[2, 4]</code> et <code>[1, 3]</code>. On commence par prendre 1, dans le second tableau. Avec quels éléments du premier tableau forme-t-il une inversion ? Même question quand on prend 3.</li>
+<li>
+<p>En déduire la fonction <code>fusion_compter</code> : c'est la fonction <code>fusion</code> du cours, avec un compteur.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">fusion_compter</span><span class="p">(</span><span class="n">t1</span><span class="p">,</span> <span class="n">t2</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;t1, t2 : tableaux triés dans l&#39;ordre croissant.</span>
+<span class="sd">    Renvoie un couple : le tableau trié contenant tous leurs éléments,</span>
+<span class="sd">    et le nombre d&#39;inversions entre un élément de t1 et un élément de t2.&quot;&quot;&quot;</span>
+    <span class="n">resultat</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">nombre</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">i1</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="n">i2</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">while</span> <span class="n">i1</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">t1</span><span class="p">)</span> <span class="ow">and</span> <span class="n">i2</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">t2</span><span class="p">):</span>
+        <span class="k">if</span> <span class="n">t1</span><span class="p">[</span><span class="n">i1</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">t2</span><span class="p">[</span><span class="n">i2</span><span class="p">]:</span>
+            <span class="n">resultat</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">t1</span><span class="p">[</span><span class="n">i1</span><span class="p">])</span>
+            <span class="n">i1</span> <span class="o">=</span> <span class="n">i1</span> <span class="o">+</span> <span class="mi">1</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">resultat</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">t2</span><span class="p">[</span><span class="n">i2</span><span class="p">])</span>
+            <span class="n">i2</span> <span class="o">=</span> <span class="n">i2</span> <span class="o">+</span> <span class="mi">1</span>
+            <span class="n">nombre</span> <span class="o">=</span> <span class="n">nombre</span> <span class="o">+</span> <span class="o">...</span>
+    <span class="k">return</span> <span class="n">resultat</span> <span class="o">+</span> <span class="n">t1</span><span class="p">[</span><span class="n">i1</span><span class="p">:]</span> <span class="o">+</span> <span class="n">t2</span><span class="p">[</span><span class="n">i2</span><span class="p">:],</span> <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">fusion_compter</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">],</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span> <span class="o">==</span> <span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">],</span> <span class="mi">3</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+</li>
+<li>
+<p>Compléter la fonction <code>trier_compter</code>.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">trier_compter</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;t : tableau de nombres.</span>
+<span class="sd">    Renvoie un couple : le tableau trié et le nombre d&#39;inversions de t.&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="mi">1</span><span class="p">:</span>
+        <span class="k">return</span> <span class="n">t</span><span class="p">,</span> <span class="o">...</span>
+    <span class="n">m</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="o">//</span> <span class="mi">2</span>
+    <span class="n">gauche</span><span class="p">,</span> <span class="n">nombre_gauche</span> <span class="o">=</span> <span class="o">...</span>
+    <span class="n">droite</span><span class="p">,</span> <span class="n">nombre_droite</span> <span class="o">=</span> <span class="o">...</span>
+    <span class="n">resultat</span><span class="p">,</span> <span class="n">nombre_entre</span> <span class="o">=</span> <span class="o">...</span>
+    <span class="k">return</span> <span class="n">resultat</span><span class="p">,</span> <span class="o">...</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">trier_compter</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span> <span class="o">==</span> <span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">],</span> <span class="mi">3</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">trier_compter</span><span class="p">([</span><span class="mi">4</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span> <span class="o">==</span> <span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">],</span> <span class="mi">6</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">trier_compter</span><span class="p">([])</span> <span class="o">==</span> <span class="p">([],</span> <span class="mi">0</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+</li>
+<li>
+<p>On pourrait aussi examiner toutes les paires avec deux boucles. Combien y a-t-il de paires dans un classement de 5 000 titres ? Combien d'éléments les fusions placent-elles, environ ? Conclure.</p>
+</li>
 </ol>
 
 
