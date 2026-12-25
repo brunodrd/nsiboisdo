@@ -16,7 +16,7 @@
         <link rel="prev" href="../SD/C11TP1.html">
       
       
-        <link rel="next" href="C12E2.html">
+        <link rel="next" href="C12E1.html">
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
@@ -107,7 +107,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#paradigmes-de-programmation" class="md-skip">
+        <a href="#cours-paradigmes-de-programmation" class="md-skip">
           Aller au contenu
         </a>
       
@@ -4619,45 +4619,81 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#introduction" class="md-nav__link">
+  <a href="#0-activite-damorce" class="md-nav__link">
     <span class="md-ellipsis">
-      Introduction
+      0. 🔎 Activité d'amorce
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#programmation-imperative" class="md-nav__link">
+  <a href="#1-quest-ce-quun-paradigme" class="md-nav__link">
     <span class="md-ellipsis">
-      Programmation impérative
+      1. 📚 Qu'est-ce qu'un paradigme ?
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#vers-linfini-et-les-fonctions-la-programmation-fonctionnelle" class="md-nav__link">
+  <a href="#2-le-style-imperatif-modifier-un-etat" class="md-nav__link">
     <span class="md-ellipsis">
-      Vers l'infini et ... les fonctions: la programmation fonctionnelle
+      2. ⚙️ Le style impératif : modifier un état
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#programmation-orientee-objet" class="md-nav__link">
+  <a href="#3-le-style-fonctionnel-calculer-sans-modifier" class="md-nav__link">
     <span class="md-ellipsis">
-      Programmation orientée objet
+      3. 🧮 Le style fonctionnel : calculer sans modifier
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#choisir-un-paradigme" class="md-nav__link">
+  <a href="#4-le-style-objet-confier-les-donnees-a-des-objets" class="md-nav__link">
     <span class="md-ellipsis">
-      Choisir un paradigme
+      4. 📦 Le style objet : confier les données à des objets
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-reconnaitre-un-paradigme" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. 🏷️ Reconnaître un paradigme
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-choisir-un-paradigme" class="md-nav__link">
+    <span class="md-ellipsis">
+      6. ⚖️ Choisir un paradigme
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-synthese" class="md-nav__link">
+    <span class="md-ellipsis">
+      7. 🧠 Synthèse
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-pour-sentrainer" class="md-nav__link">
+    <span class="md-ellipsis">
+      8. 📝 Pour s'entraîner
     </span>
   </a>
   
@@ -4679,12 +4715,12 @@
   
   
     <li class="md-nav__item">
-      <a href="C12E2.html" class="md-nav__link">
+      <a href="C12E1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    ✏️ Exercices - Série 1
+    ✏️ Exercices 1: Reconnaître et choisir
     
   </span>
   
@@ -4702,12 +4738,35 @@
   
   
     <li class="md-nav__item">
-      <a href="C12E1.html" class="md-nav__link">
+      <a href="C12E2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    ✏️ Exercices - Série 2
+    ✏️ Exercices 2: Programmer
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="C12TP1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    💻 TP: Chronométrer un trail
     
   </span>
   
@@ -6186,103 +6245,59 @@
             <div class="md-content" data-md-component="content">
               <article class="md-content__inner md-typeset">
                 
+  
 
-                  
-
-
-
-<h1 id="paradigmes-de-programmation">PARADIGMES DE PROGRAMMATION<a class="headerlink" href="#paradigmes-de-programmation" title="Permanent link">⚓︎</a></h1>
-<h2 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">⚓︎</a></h2>
-<p>Un paradigme de programmation est une façon de s'organiser pour concevoir un programme informatique. On peut le voir comme un style de programmation. C'est un critère déterminant pour le choix d'un langage.  </p>
-<p>Il existe de très nombreux paradigmes de programmation (voir <a href="https://fr.wikipedia.org/wiki/Paradigme_\(programmation\)">wikipedia</a> ou <a href="https://www.info.ucl.ac.be/~pvr/paradigmsDIAGRAM.pdf">ce document</a> concernant le sujet). </p>
-<p>Dans le cadre du programme de terminale, on aborde sommairement les caractéristiques des paradigmes fonctionnels et orienté objet en plus du paradigme impératif (<em>plus connu et plus utilisé par les élèves</em>).</p>
-<p>Enfin, on le constatera avec python, les grands langages généralistes actuels sont multi-paradigmes. </p>
-<h2 id="programmation-imperative">Programmation impérative<a class="headerlink" href="#programmation-imperative" title="Permanent link">⚓︎</a></h2>
-<h3 id="les-caracteristiques">Les caractéristiques<a class="headerlink" href="#les-caracteristiques" title="Permanent link">⚓︎</a></h3>
-<p>Dans le style impératif, un programme correspond à une séquence <strong>d'instructions</strong>, qui représentent les actions à réaliser. <br />
-La notion de <strong>variable</strong> est importante. Elle correspond à une zone mémoire que l'on pourra lire et modifier . Cette modification de la mémoire est aussi appelée <strong>effet de bord</strong>.<br />
-On utilise abondamment des <strong>structures de boucle</strong> (<em>for</em>, <em>while</em>, etc.).<br />
-Les fonctions peuvent exister mais n'ont pas le même sens qu'en mathématique. Elles peuvent être vues comme des <strong>blocs</strong> destinés à mieux structurer et factoriser le code. Les fonctions qui ne renvoient pas de valeurs sont souvent nommées <strong>procédures</strong>.  </p>
-<p>Parmi les grands langages impératifs, on peut citer:  </p>
-<ul>
-<li><a href="https://fr.wikipedia.org/wiki/Fortran">Fortran</a> créé par <a href="https://fr.wikipedia.org/wiki/John_Backus">John Backus</a> en 1954;</li>
-<li><a href="https://fr.wikipedia.org/wiki/C_\(langage\)">le langage C</a> créé par <a href="https://fr.wikipedia.org/wiki/Dennis_Ritchie">Dennis Ritchie</a> en 1972.</li>
-</ul>
-<p>Python permet la programmation impérative. C'est ce que l'on fait depuis la première, voire la classe de seconde ...</p>
-<h3 id="exemple-de-probleme-resolu-dans-le-style-imperatif-avec-python">Exemple de problème résolu dans le style impératif avec Python<a class="headerlink" href="#exemple-de-probleme-resolu-dans-le-style-imperatif-avec-python" title="Permanent link">⚓︎</a></h3>
-<p>Concevoir un programme qui calcule la somme des éléments d'un tableau (<strong>sans utiliser la fonction</strong> <code>sum</code> <strong>de Python évidemment !!</strong>).</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span>
-<span class="normal">3</span>
-<span class="normal">4</span>
-<span class="normal">5</span>
-<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">somme_i</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
-    <span class="c1"># A compléter</span>
-    <span class="k">pass</span>
-
-<span class="c1"># Decommenter</span>
-<span class="c1">#sommei(t)</span>
-</code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">t</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">15</span><span class="p">]</span>
-<span class="k">assert</span> <span class="n">somme_i</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="o">==</span> <span class="mi">52</span>
-</code></pre></div></td></tr></table></div>
-<h2 id="vers-linfini-et-les-fonctions-la-programmation-fonctionnelle">Vers l'infini et ... les fonctions: la programmation fonctionnelle<a class="headerlink" href="#vers-linfini-et-les-fonctions-la-programmation-fonctionnelle" title="Permanent link">⚓︎</a></h2>
-<h3 id="les-caracteristiques_1">Les caractéristiques<a class="headerlink" href="#les-caracteristiques_1" title="Permanent link">⚓︎</a></h3>
-<p>Dans le style fonctionnel, un programme est une suite de <strong>déclarations</strong> (<em>de fonctions</em>) suivi d'une <strong>expression</strong>. D'ailleurs on parle souvent de paradigme déclaratif.  </p>
-<p>Une expression est une combinaison d'éléments du langage qui renvoie une valeur. Le programme consiste à <strong>évaluer cette expression</strong>.  </p>
-<p>On peut noter deux premières caractéristiques importantes:  </p>
-<ul>
-<li>l'absence d'<strong>effets de bords</strong>;</li>
-<li>pour les mêmes entrées, le programme fournira la même sortie (<em>on trouve souvent le terme de transparence référentielle</em>).</li>
-</ul>
-<div class="admonition note">
-<p class="admonition-title">À quoi cela sert-il ?</p>
-<p>Si une fonction donne toujours la même sortie pour les mêmes entrées, on peut garder ses résultats au lieu de les recalculer. C'est l'idée du module <a href="../ALGO/C10C4.html">Programmation dynamique</a> du chapitre X.</p>
+  
+  
+  <h1 id="cours-paradigmes-de-programmation">📖 Cours Paradigmes de programmation<a class="headerlink" href="#cours-paradigmes-de-programmation" title="Permanent link">⚓︎</a></h1>
+<p class="bouton-pdf"><a href="../../NSITerm/LP2/C12C1.pdf" class="md-button" download>
+  <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2m-9.5 8.5c0 .8-.7 1.5-1.5 1.5H7v2H5.5V9H8c.8 0 1.5.7 1.5 1.5zm5 2c0 .8-.7 1.5-1.5 1.5h-2.5V9H13c.8 0 1.5.7 1.5 1.5zm4-3H17v1h1.5V13H17v2h-1.5V9h3zm-6.5 0h1v3h-1zm-5 0h1v1H7z"/></svg></span> Télécharger le cours en PDF
+</a></p>
+  
+<div class="admonition abstract">
+<p class="admonition-title">Programme</p>
+<table>
+<thead>
+<tr>
+<th>Contenus</th>
+<th>Capacités attendues</th>
+<th>Commentaires</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paradigmes de programmation.</td>
+<td>Distinguer sur des exemples les paradigmes impératif, fonctionnel et objet. Choisir le paradigme de programmation selon le champ d'application d'un programme.</td>
+<td>Avec un même langage de programmation, on peut utiliser des paradigmes différents. Dans un même programme, on peut utiliser des paradigmes différents.</td>
+</tr>
+</tbody>
+</table>
 </div>
-<p>Les fonctions (<em>au sens mathématique du terme ici</em>) jouent un rôle très important. Elles peuvent être des <strong>expressions</strong>, <strong>passées en paramètres</strong> à d'autres fonctions et même être <strong>renvoyées</strong> par d'autre fonctions !  </p>
-<p>Parmi les grands langages fonctionnels, on peut citer:  </p>
+<div class="admonition abstract">
+<p class="admonition-title">À la fin de ce cours, je sais…</p>
+<ol>
+<li><strong>Repérer</strong> un effet de bord, et <strong>écrire</strong> une fonction qui n'en a pas.</li>
+<li><strong>Donner</strong> une fonction en argument à une autre fonction.</li>
+<li><strong>Écrire</strong> un même traitement dans plusieurs styles.</li>
+<li><strong>Reconnaître</strong> le paradigme impératif, fonctionnel ou objet dans un programme, et le justifier.</li>
+<li><strong>Choisir</strong> un paradigme selon le programme à écrire, et le justifier.</li>
+</ol>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Il faut avoir vu</p>
 <ul>
-<li><a href="https://fr.wikipedia.org/wiki/Lisp">Lisp</a> créé par <a href="https://fr.wikipedia.org/wiki/John_McCarthy">John Mc Carthy</a> en 1958;</li>
-<li><a href="https://fr.wikipedia.org/wiki/OCaml">Ocaml</a> créé par <a href="https://fr.wikipedia.org/wiki/Xavier_Leroy">Xavier Leroy</a> en 1996;</li>
-<li><a href="https://fr.wikipedia.org/wiki/Haskell">Haskell</a> créé par une communauté de développeur en 1990. Son nom  a été donné en référence au mathématicien <a href="https://fr.wikipedia.org/wiki/Haskell_Curry">Haskell Curry</a>.  </li>
+<li>la récursivité (chapitre I) et la notion d'effet de bord (chapitre II) ;</li>
+<li>les classes, les attributs et les méthodes : <a href="../SD/C3C1.html">cours C3C1</a> (chapitre V) ;</li>
+<li>le tri d'une table avec <code>sorted(table, key=…)</code> : <a href="../../NSI1/C5/C5C6.html">cours C5C6 de Première</a>, section 2.1.</li>
 </ul>
-<p>Python implémente des caractéristiques d'un langage fonctionnnel. Voir <a href="https://docs.python.org/fr/3/howto/functional.html">documentation officielle</a>.</p>
-<h3 id="exemple">Exemple<a class="headerlink" href="#exemple" title="Permanent link">⚓︎</a></h3>
-<p>On reprend le même problème que celui donné au paragraphe précédent, mais cette fois on demande d'écrire une solution en style fonctionnel.  </p>
-<p>Une première solution consiste à utiliser la récursivité: la somme des éléments du tableau est la somme de son premier terme et du reste du tableau. </p>
-<p>On pose par convention que la somme des éléments d'un tableau vide vaut 0.</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span>
-<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">somme_func1</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
-    <span class="c1"># A compléter</span>
-    <span class="k">pass</span>
+</div>
+<h2 id="0-activite-damorce">0. 🔎 Activité d'amorce<a class="headerlink" href="#0-activite-damorce" title="Permanent link">⚓︎</a></h2>
+<p>Une randonnée sur le littoral se fait en quatre étapes, de 8, 12, 5 et 9 km. On range ces distances dans une liste, dans l'ordre du parcours :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">etapes</span> <span class="o">=</span> <span class="p">[</span><span class="mi">8</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">9</span><span class="p">]</span>
 </code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">assert</span> <span class="n">somme_func1</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">15</span><span class="p">])</span> <span class="o">==</span> <span class="mi">52</span>
-</code></pre></div></td></tr></table></div>
-<p>On peut aussi vouloir éviter le slicing:</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span>
-<span class="normal">3</span>
-<span class="normal">4</span>
-<span class="normal">5</span>
-<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">somme_func2</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
-    <span class="k">def</span><span class="w"> </span><span class="nf">somme_rec</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">taille</span><span class="p">):</span>
-        <span class="k">return</span> <span class="mi">0</span> <span class="k">if</span> <span class="n">taille</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="n">tab</span><span class="p">[</span><span class="n">taille</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">somme_rec</span><span class="p">(</span><span class="n">tab</span><span class="p">,</span> <span class="n">taille</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
-    <span class="k">return</span> <span class="n">somme_rec</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">t</span><span class="p">))</span>
-
-<span class="n">somme_func2</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">15</span><span class="p">])</span>
-</code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>52
-</code></pre></div></td></tr></table></div>
-<p><em>Remarque</em>: </p>
-<ul>
-<li>dans le style fonctionnel  on adopte fréquemment une écriture plus concise, du type: <code>return expr if ... else ...</code> (voir ci-dessous).</li>
-</ul>
-<h3 id="les-briques-de-la-programmation-fonctionnelle">Les briques de la programmation fonctionnelle<a class="headerlink" href="#les-briques-de-la-programmation-fonctionnelle" title="Permanent link">⚓︎</a></h3>
-<h4 id="les-fonctions-anonymes">Les fonctions anonymes<a class="headerlink" href="#les-fonctions-anonymes" title="Permanent link">⚓︎</a></h4>
-<p>Dans un langage fonctionnel, une fonction est une expression comme une autre, qui peut donc être passée en paramètre ou renvoyée comme résultat. </p>
-<p>En Python, une fonction peut être écrite par la notation <code>lambda</code> (<em>puis être nommée, ... ou pas</em>).</p>
+<p>On veut calculer la distance totale. Trois élèves écrivent chacun un programme. Les trois sont justes, mais ils ne s'y prennent pas de la même façon. Le but de l'activité est de repérer <strong>ce qui les distingue</strong>.</p>
+<h3 id="programme-a-ajouter-les-etapes-une-par-une">Programme A : ajouter les étapes une par une<a class="headerlink" href="#programme-a-ajouter-les-etapes-une-par-une" title="Permanent link">⚓︎</a></h3>
+<p>Le premier élève compte comme avec une calculatrice. Il part de 0, puis ajoute chaque étape au total. Sa fonction reçoit une liste de distances : c'est son paramètre, <code>distances</code>.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
 <span class="normal">2</span>
 <span class="normal">3</span>
@@ -6291,40 +6306,43 @@ Les fonctions peuvent exister mais n'ont pas le même sens qu'en mathématique. 
 <span class="normal">6</span>
 <span class="normal">7</span>
 <span class="normal">8</span>
-<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">informaticiens</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="p">{</span><span class="s1">&#39;nom&#39;</span><span class="p">:</span> <span class="s1">&#39;Steve Jobs&#39;</span><span class="p">,</span> <span class="s1">&#39;naissance&#39;</span><span class="p">:</span> <span class="mi">1955</span><span class="p">,</span> <span class="s1">&#39;deces&#39;</span><span class="p">:</span> <span class="mi">2011</span><span class="p">},</span>
-    <span class="p">{</span><span class="s1">&#39;nom&#39;</span><span class="p">:</span> <span class="s1">&#39;Alan Turing&#39;</span><span class="p">,</span> <span class="s1">&#39;naissance&#39;</span><span class="p">:</span> <span class="mi">1912</span><span class="p">,</span> <span class="s1">&#39;deces&#39;</span><span class="p">:</span> <span class="mi">1954</span><span class="p">},</span>
-    <span class="p">{</span><span class="s1">&#39;nom&#39;</span><span class="p">:</span> <span class="s1">&#39;John Von Neumann&#39;</span><span class="p">,</span> <span class="s1">&#39;naissance&#39;</span><span class="p">:</span> <span class="mi">1903</span><span class="p">,</span> <span class="s1">&#39;deces&#39;</span><span class="p">:</span> <span class="mi">1957</span><span class="p">},</span>
-    <span class="p">{</span><span class="s1">&#39;nom&#39;</span><span class="p">:</span> <span class="s1">&#39;John McCarty&#39;</span><span class="p">,</span> <span class="s1">&#39;naissance&#39;</span><span class="p">:</span> <span class="mi">1927</span><span class="p">,</span> <span class="s1">&#39;deces&#39;</span><span class="p">:</span> <span class="mi">2011</span><span class="p">},</span>
-    <span class="p">{</span><span class="s1">&#39;nom&#39;</span><span class="p">:</span> <span class="s1">&#39;John Backus&#39;</span><span class="p">,</span> <span class="s1">&#39;naissance&#39;</span><span class="p">:</span> <span class="mi">1924</span><span class="p">,</span> <span class="s1">&#39;deces&#39;</span><span class="p">:</span> <span class="mi">2007</span><span class="p">},</span>
-<span class="p">]</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">total_a</span><span class="p">(</span><span class="n">distances</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;distances : liste de nombres, en km. Renvoie leur somme.&quot;&quot;&quot;</span>
+    <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">distances</span><span class="p">:</span>
+        <span class="n">total</span> <span class="o">=</span> <span class="n">total</span> <span class="o">+</span> <span class="n">d</span>
+    <span class="k">return</span> <span class="n">total</span>
 
-<span class="nb">sorted</span><span class="p">(</span><span class="n">informaticiens</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="p">[</span><span class="s1">&#39;naissance&#39;</span><span class="p">])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">total_a</span><span class="p">(</span><span class="n">etapes</span><span class="p">))</span>
 </code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span>
-<span class="normal">3</span>
-<span class="normal">4</span>
-<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code>[{&#39;nom&#39;: &#39;John Von Neumann&#39;, &#39;naissance&#39;: 1903, &#39;deces&#39;: 1957},
- {&#39;nom&#39;: &#39;Alan Turing&#39;, &#39;naissance&#39;: 1912, &#39;deces&#39;: 1954},
- {&#39;nom&#39;: &#39;John Backus&#39;, &#39;naissance&#39;: 1924, &#39;deces&#39;: 2007},
- {&#39;nom&#39;: &#39;John McCarty&#39;, &#39;naissance&#39;: 1927, &#39;deces&#39;: 2011},
- {&#39;nom&#39;: &#39;Steve Jobs&#39;, &#39;naissance&#39;: 1955, &#39;deces&#39;: 2011}]
-</code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="nb">sorted</span><span class="p">(</span><span class="n">informaticiens</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="p">[</span><span class="s1">&#39;nom&#39;</span><span class="p">])</span>
-</code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span>
-<span class="normal">3</span>
-<span class="normal">4</span>
-<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code>[{&#39;nom&#39;: &#39;Alan Turing&#39;, &#39;naissance&#39;: 1912, &#39;deces&#39;: 1954},
- {&#39;nom&#39;: &#39;John Backus&#39;, &#39;naissance&#39;: 1924, &#39;deces&#39;: 2007},
- {&#39;nom&#39;: &#39;John McCarty&#39;, &#39;naissance&#39;: 1927, &#39;deces&#39;: 2011},
- {&#39;nom&#39;: &#39;John Von Neumann&#39;, &#39;naissance&#39;: 1903, &#39;deces&#39;: 1957},
- {&#39;nom&#39;: &#39;Steve Jobs&#39;, &#39;naissance&#39;: 1955, &#39;deces&#39;: 2011}]
-</code></pre></div></td></tr></table></div>
-<h4 id="les-fonctions-dordre-superieur">Les fonctions d'ordre supérieur<a class="headerlink" href="#les-fonctions-dordre-superieur" title="Permanent link">⚓︎</a></h4>
-<p>Il s'agit de fonctions qui prennent une ou plusieurs fonctions en paramètres et qui renvoient une fonction.</p>
+<p>À l'appel <code>total_a(etapes)</code>, le paramètre <code>distances</code> désigne la liste <code>etapes</code>. La variable <code>d</code> vaut 8, puis 12, puis 5, puis 9.</p>
+<h3 id="programme-b-la-premiere-etape-puis-le-reste">Programme B : la première étape, puis le reste<a class="headerlink" href="#programme-b-la-premiere-etape-puis-le-reste" title="Permanent link">⚓︎</a></h3>
+<p>La deuxième élève raisonne autrement : la distance totale, c'est la première étape <strong>plus</strong> le total des étapes restantes.</p>
+<div class="arithmatex">\[8 + 12 + 5 + 9 = 8 + (12 + 5 + 9)\]</div>
+<p>Le calcul entre parenthèses est le même problème, avec une étape de moins : sa fonction peut donc s'appeler elle-même. C'est la récursivité (chapitre I). Quand il ne reste aucune étape, le total est 0.</p>
+<p>Il lui faut deux écritures :</p>
+<table>
+<thead>
+<tr>
+<th>Écriture</th>
+<th>Ce qu'elle désigne</th>
+<th>Avec <code>[8, 12, 5, 9]</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>distances[0]</code></td>
+<td>le premier élément</td>
+<td><code>8</code></td>
+</tr>
+<tr>
+<td><code>distances[1:]</code></td>
+<td>une <strong>nouvelle</strong> liste : tous les éléments à partir de l'indice 1</td>
+<td><code>[12, 5, 9]</code></td>
+</tr>
+</tbody>
+</table>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
 <span class="normal">2</span>
 <span class="normal">3</span>
@@ -6332,102 +6350,550 @@ Les fonctions peuvent exister mais n'ont pas le même sens qu'en mathématique. 
 <span class="normal">5</span>
 <span class="normal">6</span>
 <span class="normal">7</span>
-<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">sin</span>
+<span class="normal">8</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">total_b</span><span class="p">(</span><span class="n">distances</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;distances : liste de nombres, en km. Renvoie leur somme.&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">distances</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+        <span class="k">return</span> <span class="mi">0</span>
+    <span class="k">return</span> <span class="n">distances</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="n">total_b</span><span class="p">(</span><span class="n">distances</span><span class="p">[</span><span class="mi">1</span><span class="p">:])</span>
 
 
-<span class="k">def</span><span class="w"> </span><span class="nf">derive</span><span class="p">(</span><span class="n">h</span><span class="p">,</span> <span class="n">f</span><span class="p">):</span>
-    <span class="k">return</span> <span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="p">(</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="o">+</span><span class="n">h</span><span class="p">)</span><span class="o">-</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">))</span><span class="o">/</span><span class="n">h</span>
-
-<span class="n">fprime</span> <span class="o">=</span> <span class="n">derive</span><span class="p">(</span><span class="mf">1e-6</span><span class="p">,</span> <span class="n">sin</span><span class="p">)</span>
-<span class="p">[</span><span class="n">fprime</span><span class="p">(</span><span class="mi">0</span><span class="p">),</span> <span class="n">fprime</span><span class="p">(</span><span class="mf">1.5708</span><span class="p">),</span> <span class="n">fprime</span><span class="p">(</span><span class="mf">3.14159</span><span class="p">)]</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">total_b</span><span class="p">(</span><span class="n">etapes</span><span class="p">))</span>
 </code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>[0.9999999999998334, -4.173106304961038e-06, -1.0000000001374174]
+<h3 id="programme-c-confier-le-calcul-a-la-randonnee">Programme C : confier le calcul à la randonnée<a class="headerlink" href="#programme-c-confier-le-calcul-a-la-randonnee" title="Permanent link">⚓︎</a></h3>
+<p>Le troisième élève représente la randonnée elle-même par un <strong>objet</strong> (chapitre V). Cet objet garde son nom et ses étapes. On peut lui demander deux choses : ajouter une étape, ou donner sa distance totale.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span>
+<span class="normal">16</span>
+<span class="normal">17</span>
+<span class="normal">18</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">class</span><span class="w"> </span><span class="nc">Randonnee</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;Une randonnée : son nom et les distances de ses étapes, en km.&quot;&quot;&quot;</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nom</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;nom : chaîne. Crée une randonnée sans étape.&quot;&quot;&quot;</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">nom</span> <span class="o">=</span> <span class="n">nom</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_etapes</span> <span class="o">=</span> <span class="p">[]</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">ajouter_etape</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">distance</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;distance : longueur de l&#39;étape, en km. Ajoute cette étape à la fin.&quot;&quot;&quot;</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_etapes</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">distance</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">distance_totale</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">&quot;&quot;&quot;Renvoie la distance totale de la randonnée, en km.&quot;&quot;&quot;</span>
+        <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">_etapes</span><span class="p">:</span>
+            <span class="n">total</span> <span class="o">=</span> <span class="n">total</span> <span class="o">+</span> <span class="n">d</span>
+        <span class="k">return</span> <span class="n">total</span>
 </code></pre></div></td></tr></table></div>
-<h4 id="les-outils-de-python">Les outils de python<a class="headerlink" href="#les-outils-de-python" title="Permanent link">⚓︎</a></h4>
-<p>Comme tous les langages fonctionnels, Python possède trois fonctions d'ordre supérieur très utilisées (<em>en programmation fonctionnelle</em>): <code>map</code>, <code>filter</code> et <code>reduce</code>. </p>
-<div class="admonition info">
-<p class="admonition-title">Hors programme</p>
-<p>Ces fonctions ne sont pas strictement au programme, néanmoins les exemples suivants pourront profiter à tout élève curieux.</p>
+<p>On crée ensuite l'objet <code>littoral</code>, on lui donne ses étapes, puis on lui demande sa distance totale :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">littoral</span> <span class="o">=</span> <span class="n">Randonnee</span><span class="p">(</span><span class="s2">&quot;Littoral&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">etapes</span><span class="p">:</span>
+    <span class="n">littoral</span><span class="o">.</span><span class="n">ajouter_etape</span><span class="p">(</span><span class="n">d</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">littoral</span><span class="o">.</span><span class="n">distance_totale</span><span class="p">())</span>
+</code></pre></div></td></tr></table></div>
+<div class="admonition question">
+<p class="admonition-title">À faire</p>
+<ol>
+<li>Exécuter les trois programmes. Qu'affichent-ils ?</li>
+<li>Dans le programme A, donner les valeurs successives de la variable <code>total</code>.</li>
+<li>Dans le programme B, y a-t-il une boucle ? une variable dont la valeur change ?</li>
+<li>Dans le programme B, quelle liste reçoit le deuxième appel de <code>total_b</code> ? et le dernier ?</li>
+<li>Dans le programme C, où sont rangées les distances ? Qui est chargé de calculer le total ?</li>
+</ol>
 </div>
-<p><strong>map</strong></p>
-<p><code>map</code> prend une fonction et un itérable et applique la fonction à chaque élément de l'itérable.</p>
+<details class="success">
+<summary>Ce qu'il faut en retenir</summary>
+<ol>
+<li>Les trois programmes affichent 34.</li>
+<li><code>total</code> vaut 0, puis 8, 20, 25 et 34.</li>
+<li>Ni l'une ni l'autre : la fonction s'appelle elle-même sur une liste plus courte.</li>
+<li>Le deuxième appel reçoit <code>[12, 5, 9]</code>, et le dernier la liste vide <code>[]</code>.</li>
+<li>Les distances sont rangées dans l'objet <code>littoral</code>, et c'est cet objet que l'on charge du calcul.</li>
+</ol>
+<p>👉 Les trois programmes résolvent le même problème dans le même langage. Ce qui change, c'est la façon de l'organiser.</p>
+</details>
+<h2 id="1-quest-ce-quun-paradigme">1. 📚 Qu'est-ce qu'un paradigme ?<a class="headerlink" href="#1-quest-ce-quun-paradigme" title="Permanent link">⚓︎</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Définition : paradigme de programmation</p>
+<p>Un <strong>paradigme de programmation</strong> est une façon d'organiser un programme : on dit aussi un <strong>style</strong> de programmation.</p>
+</div>
+<p>Le programme de Terminale en étudie trois. Les programmes A, B et C de l'activité en sont chacun un exemple.</p>
+<table>
+<thead>
+<tr>
+<th>Paradigme</th>
+<th>L'idée en une phrase</th>
+<th>Exemple</th>
+<th>Section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>impératif</strong></td>
+<td>on donne des ordres, qui modifient des variables</td>
+<td>programme A</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>fonctionnel</strong></td>
+<td>on enchaîne des fonctions, qui calculent des valeurs sans rien modifier</td>
+<td>programme B</td>
+<td>3</td>
+</tr>
+<tr>
+<td><strong>objet</strong></td>
+<td>on crée des objets, qui gardent leurs données et savent les traiter</td>
+<td>programme C</td>
+<td>4</td>
+</tr>
+</tbody>
+</table>
+<p>Un paradigme n'est pas un langage. Certains langages ont été conçus autour d'un style ; la plupart des langages actuels, comme Python ou JavaScript, en permettent plusieurs. On dit qu'ils sont <strong>multi-paradigmes</strong>. C'est pour cela que l'on a pu écrire les trois programmes en Python.</p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Langage</th>
+<th>Personnes</th>
+<th>Style d'origine</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1957</td>
+<td>Fortran</td>
+<td>John Backus et son équipe</td>
+<td>impératif</td>
+</tr>
+<tr>
+<td>1958</td>
+<td>Lisp</td>
+<td>John McCarthy</td>
+<td>fonctionnel</td>
+</tr>
+<tr>
+<td>1967</td>
+<td>Simula 67</td>
+<td>Ole-Johan Dahl et Kristen Nygaard</td>
+<td>objet</td>
+</tr>
+<tr>
+<td>1972</td>
+<td>C</td>
+<td>Dennis Ritchie</td>
+<td>impératif</td>
+</tr>
+<tr>
+<td>1990</td>
+<td>Haskell</td>
+<td>un comité de chercheurs</td>
+<td>fonctionnel</td>
+</tr>
+<tr>
+<td>1991</td>
+<td>Python</td>
+<td>Guido van Rossum</td>
+<td>multi-paradigme</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>Java</td>
+<td>James Gosling</td>
+<td>objet</td>
+</tr>
+<tr>
+<td>1996</td>
+<td>OCaml</td>
+<td>Xavier Leroy et ses collègues de l'Inria, en France</td>
+<td>fonctionnel, avec des objets</td>
+</tr>
+</tbody>
+</table>
+<details class="info">
+<summary>Pour aller plus loin : d'autres paradigmes</summary>
+<p>Il en existe d'autres. Dans le style <strong>événementiel</strong>, rencontré en Première avec les pages web, on décrit ce qu'il faut faire quand un événement se produit, par exemple un clic. Dans le style <strong>logique</strong>, on écrit des règles, et la machine cherche les solutions.</p>
+</details>
+<h2 id="2-le-style-imperatif-modifier-un-etat">2. ⚙️ Le style impératif : modifier un état<a class="headerlink" href="#2-le-style-imperatif-modifier-un-etat" title="Permanent link">⚓︎</a></h2>
+<h3 id="21-le-principe">2.1 Le principe<a class="headerlink" href="#21-le-principe" title="Permanent link">⚓︎</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Définition : style impératif</p>
+<p>Dans le style <strong>impératif</strong>, un programme est une suite d'<strong>instructions</strong> exécutées dans l'ordre. Les instructions modifient l'<strong>état</strong> du programme, c'est-à-dire les valeurs de ses variables à un moment donné.</p>
+</div>
+<p>Les constructions typiques sont l'affectation et les boucles <code>for</code> et <code>while</code>. C'est le style pratiqué depuis la Première.</p>
+<p>Le schéma suivant montre l'état de la variable <code>total</code> pendant l'exécution du programme A : elle vaut 0 avant la boucle, puis chaque tour lui ajoute une étape.</p>
+<p><img alt="La variable total vaut 0 avant la boucle, puis 8 après le tour 1, 20 après le tour 2, 25 après le tour 3 et 34 après le tour 4. Chaque flèche porte la distance ajoutée : 8, 12, 5 et 9." src="img/variable_total.svg" /></p>
+<p>Pour comprendre un programme impératif, il faut donc suivre ses variables <strong>dans le temps</strong>. C'est ce que l'on fait dans un tableau d'exécution.</p>
+<h3 id="22-avantages-et-limites">2.2 Avantages et limites<a class="headerlink" href="#22-avantages-et-limites" title="Permanent link">⚓︎</a></h3>
+<ul>
+<li><strong>Avantages.</strong> Le programme ressemble à la façon dont la machine travaille : il lit et modifie des cases de mémoire. Une liste peut être modifiée sur place, sans en créer une nouvelle.</li>
+<li><strong>Limite.</strong> Plus il y a de variables modifiées à plusieurs endroits, plus il est difficile de savoir ce qu'elles valent à une ligne donnée.</li>
+</ul>
+<p>Cette limite devient gênante quand une fonction modifie une donnée qui ne lui appartient pas. C'est le point de départ du style fonctionnel.</p>
+<h2 id="3-le-style-fonctionnel-calculer-sans-modifier">3. 🧮 Le style fonctionnel : calculer sans modifier<a class="headerlink" href="#3-le-style-fonctionnel-calculer-sans-modifier" title="Permanent link">⚓︎</a></h2>
+<p>Cette section avance en trois temps : on voit d'abord le problème des <strong>effets de bord</strong> (3.1), puis le style qui les évite (3.2), et enfin ce qu'il permet : donner une fonction à une autre fonction (3.3).</p>
+<h3 id="31-effet-de-bord-et-fonction-pure">3.1 Effet de bord et fonction pure<a class="headerlink" href="#31-effet-de-bord-et-fonction-pure" title="Permanent link">⚓︎</a></h3>
+<p>On cherche la plus longue étape de la randonnée. Une élève propose de trier la liste, puis de prendre le dernier élément.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
 <span class="normal">2</span>
-<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">ma_liste</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">10</span><span class="p">]</span>
-<span class="n">mes_carres</span> <span class="o">=</span> <span class="nb">map</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="o">**</span><span class="mi">2</span><span class="p">,</span> <span class="n">ma_liste</span><span class="p">)</span>
-<span class="nb">list</span><span class="p">(</span><span class="n">mes_carres</span><span class="p">)</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">plus_longue</span><span class="p">(</span><span class="n">distances</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;distances : liste non vide de nombres. Renvoie le plus grand.&quot;&quot;&quot;</span>
+    <span class="n">distances</span><span class="o">.</span><span class="n">sort</span><span class="p">()</span>
+    <span class="k">return</span> <span class="n">distances</span><span class="p">[</span><span class="nb">len</span><span class="p">(</span><span class="n">distances</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span>
 </code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>[1, 4, 25, 100]
-</code></pre></div></td></tr></table></div>
-<p><strong>filter</strong></p>
-<p><code>filter</code> prend une fonction <code>f</code> et un itérable en paramètre. Elle renvoie une séquence ne comprenant que les éléments de l'itérable où <code>f(element)</code> est vrai.</p>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">plus_anciens</span> <span class="o">=</span> <span class="nb">filter</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="p">[</span><span class="s1">&#39;deces&#39;</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">2000</span><span class="p">,</span> <span class="n">informaticiens</span><span class="p">)</span>
-<span class="nb">list</span><span class="p">(</span><span class="n">plus_anciens</span><span class="p">)</span>
-</code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span>
-<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code>[{&#39;nom&#39;: &#39;Steve Jobs&#39;, &#39;naissance&#39;: 1955, &#39;deces&#39;: 2011},
- {&#39;nom&#39;: &#39;John McCarty&#39;, &#39;naissance&#39;: 1927, &#39;deces&#39;: 2011},
- {&#39;nom&#39;: &#39;John Backus&#39;, &#39;naissance&#39;: 1924, &#39;deces&#39;: 2007}]
-</code></pre></div></td></tr></table></div>
-<p><strong>reduce</strong></p>
-<p><code>reduce</code> applique une technique mathématique appelée <em>réduction</em>. Typiquement <code>reduce(f, [1, 2, 3, 4])</code> va calculer <code>f(f(f(1, 2), 3), 4)</code></p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
 <span class="normal">2</span>
 <span class="normal">3</span>
 <span class="normal">4</span>
-<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">functools</span><span class="w"> </span><span class="kn">import</span> <span class="n">reduce</span>
-
-
-<span class="k">def</span><span class="w"> </span><span class="nf">somme_func3</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
-    <span class="k">return</span> <span class="n">reduce</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">:</span> <span class="n">x</span><span class="o">+</span><span class="n">y</span><span class="p">,</span> <span class="n">t</span><span class="p">)</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="n">etapes</span> <span class="o">=</span> <span class="p">[</span><span class="mi">8</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">9</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">plus_longue</span><span class="p">(</span><span class="n">etapes</span><span class="p">)</span>
+<span class="go">12</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">etapes</span>
+<span class="go">[5, 8, 9, 12]</span>
 </code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">somme_func3</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">15</span><span class="p">])</span>
-</code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>52
-</code></pre></div></td></tr></table></div>
-<p>On peut encore raccourcir l'écriture:</p>
+<p>La réponse est juste, mais la liste <code>etapes</code> a changé : on ne sait plus dans quel ordre se font les étapes. Le schéma suivant montre pourquoi. Pendant l'appel, <code>etapes</code> et <code>distances</code> sont deux noms pour la <strong>même</strong> liste, et la méthode <code>sort</code> modifie cette liste.</p>
+<p><img alt="À gauche, au début de l'appel, les noms etapes et distances désignent la même liste 8, 12, 5, 9. À droite, après distances.sort(), les deux noms désignent toujours la même liste, qui contient maintenant 5, 8, 9, 12." src="img/deux_noms_une_liste.svg" /></p>
+<div class="admonition note">
+<p class="admonition-title">Définition : effet de bord</p>
+<p>Une fonction a un <strong>effet de bord</strong> si, en plus de renvoyer une valeur, elle modifie quelque chose qui existe <strong>en dehors d'elle</strong> : une liste, un dictionnaire ou un objet reçu en paramètre, une variable globale, un fichier, l'écran.</p>
+</div>
+<p>Modifier une variable <strong>locale</strong> n'est pas un effet de bord : elle disparaît à la fin de l'appel. Dans le programme A, la fonction <code>total_a</code> modifie sa variable <code>total</code>, mais rien n'a changé pour celui qui l'appelle.</p>
+<p>Pour corriger <code>plus_longue</code>, on travaille sur une nouvelle liste. La fonction <code>sorted</code> en crée une, sans toucher à celle qu'on lui donne.</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">somme_func4</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">t</span><span class="p">:</span> <span class="n">reduce</span><span class="p">(</span><span class="k">lambda</span> <span class="n">x</span><span class="p">,</span><span class="n">y</span><span class="p">:</span> <span class="n">x</span><span class="o">+</span><span class="n">y</span><span class="p">,</span> <span class="n">t</span><span class="p">)</span>
-<span class="n">somme_func4</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">15</span><span class="p">])</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">plus_longue</span><span class="p">(</span><span class="n">distances</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;distances : liste non vide de nombres.</span>
+<span class="sd">    Renvoie le plus grand, sans modifier la liste.&quot;&quot;&quot;</span>
+    <span class="n">triee</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">distances</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">triee</span><span class="p">[</span><span class="nb">len</span><span class="p">(</span><span class="n">triee</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span>
 </code></pre></div></td></tr></table></div>
-<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span></pre></div></td><td class="code"><div><pre><span></span><code>52
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="n">etapes</span> <span class="o">=</span> <span class="p">[</span><span class="mi">8</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">9</span><span class="p">]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">plus_longue</span><span class="p">(</span><span class="n">etapes</span><span class="p">)</span>
+<span class="go">12</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">etapes</span>
+<span class="go">[8, 12, 5, 9]</span>
 </code></pre></div></td></tr></table></div>
-<h2 id="programmation-orientee-objet">Programmation orientée objet<a class="headerlink" href="#programmation-orientee-objet" title="Permanent link">⚓︎</a></h2>
-<h3 id="les-caracteristiques_2">Les caractéristiques<a class="headerlink" href="#les-caracteristiques_2" title="Permanent link">⚓︎</a></h3>
-<p>Ce paradigme est basé sur la notion <strong>d'objet</strong> qui peut être vu comme une zone mémoire qui possède ses propres <strong>attributs</strong> et méthodes.  L'objet expose uniquement les méthodes prévues dans son interface, tout en cachant les détails d'implémentations. C'est le mécanisme <strong>d'encapsulation</strong>.<br />
-L'objet est construit à partir de <strong>classes</strong> (<em>dans beaucoup de langages</em>).<br />
-D'autres aspects importants caractérisant la POO peuvent être cités mais sont clairement exclus du programme de terminal.</p>
-<p>Parmi les grands langages orientés objet, on peut citer:  </p>
+<div class="admonition note">
+<p class="admonition-title">Définition : fonction pure</p>
+<p>Une fonction est <strong>pure</strong> si elle vérifie deux conditions :</p>
 <ul>
-<li><a href="https://fr.wikipedia.org/wiki/C%2B%2B">C++</a> qui peut être vu comme une extension du langage C, créé en 1983 par <a href="https://fr.wikipedia.org/wiki/Bjarne_Stroustrup">Bjarne Stroustrup</a>;</li>
-<li><a href="https://fr.wikipedia.org/wiki/Java_\(technique\)">Java</a> créé en 1990 par <a href="https://fr.wikipedia.org/wiki/James_Gosling">James Gosling</a>;</li>
-<li><a href="https://fr.wikipedia.org/wiki/Python_\(langage\)">Python</a> créé 1991 par <a href="https://fr.wikipedia.org/wiki/Guido_van_Rossum">Guido van Rossum</a>.</li>
+<li>elle n'a <strong>aucun effet de bord</strong> ;</li>
+<li>avec les mêmes arguments, elle renvoie <strong>toujours la même valeur</strong>.</li>
 </ul>
-<h3 id="exemple_1">Exemple<a class="headerlink" href="#exemple_1" title="Permanent link">⚓︎</a></h3>
-<p>On résoud le même problème qu'aux deux paragraphes précédents.</p>
+<p>C'est une fonction au sens des mathématiques.</p>
+</div>
+<p>Les deux conditions sont nécessaires. Une fonction qui renvoie l'heure ne modifie rien, mais deux appels identiques ne donnent pas la même valeur : elle n'est pas pure.</p>
+<div class="admonition tip">
+<p class="admonition-title">À quoi sert une fonction pure ?</p>
+<ul>
+<li><strong>On la teste facilement</strong> : le résultat ne dépend que des arguments, pas de ce qui s'est passé avant.</li>
+<li><strong>On peut garder ses résultats</strong> au lieu de les recalculer : c'est l'idée de la mémoïsation, au <a href="../ALGO/C10C4.html">chapitre X</a>.</li>
+<li><strong>On évite un bug fréquent</strong> : l'effet de bord non désiré (chapitre II).</li>
+</ul>
+</div>
+<h3 id="32-programmer-avec-des-fonctions-pures">3.2 Programmer avec des fonctions pures<a class="headerlink" href="#32-programmer-avec-des-fonctions-pures" title="Permanent link">⚓︎</a></h3>
+<div class="admonition note">
+<p class="admonition-title">Définition : style fonctionnel</p>
+<p>Dans le style <strong>fonctionnel</strong>, un programme est un enchaînement de <strong>fonctions pures</strong>. On ne modifie ni variable ni liste : on calcule de <strong>nouvelles valeurs</strong> à partir des anciennes.</p>
+</div>
+<p>On peut donner un nom à un résultat, comme <code>triee = sorted(distances)</code> dans la section 3.1, à condition de ne jamais affecter ensuite une autre valeur à ce nom. <strong>Nommer</strong> une valeur n'est pas <strong>modifier</strong> une variable.</p>
+<p>Sans variable qui change, il n'y a pas de boucle comme celle du programme A. On la remplace par un appel récursif, ou par la construction d'une nouvelle liste.</p>
+<p>Pour comprendre le programme B, on ne suit pas des variables dans le temps. On remplace chaque appel par sa valeur, comme dans un calcul :</p>
 <div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
-<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">tab</span> <span class="o">=</span> <span class="n">Tableau</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">,</span> <span class="mi">18</span><span class="p">,</span> <span class="mi">15</span><span class="p">])</span>
-<span class="n">tab</span><span class="o">.</span><span class="n">somme</span><span class="p">()</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code>total_b([8, 12, 5, 9])
+= 8 + total_b([12, 5, 9])
+= 8 + (12 + total_b([5, 9]))
+= 8 + (12 + (5 + total_b([9])))
+= 8 + (12 + (5 + (9 + total_b([]))))
+= 8 + (12 + (5 + (9 + 0)))
+= 34
 </code></pre></div></td></tr></table></div>
-<h2 id="choisir-un-paradigme">Choisir un paradigme<a class="headerlink" href="#choisir-un-paradigme" title="Permanent link">⚓︎</a></h2>
-<p>Le choix d'un paradigme, puis d'un langage, dépend fortement de la nature du problème à résoudre et de l'expérience du programmeur.  </p>
-<p>Pour les problèmes où l'algorithme laisse clairement apparaître une liste d'actions, la programmation impérative est un bon choix.  </p>
-<p>Si le problème à résoudre fait apparaître des interactions entre entités et surtout si c'est un gros projet, la programmation orienté objet est probablement à privilégier.</p>
+<p>L'autre outil est la <strong>compréhension</strong> de liste, vue en Première. Elle construit une nouvelle liste sans modifier l'ancienne. Voici les étapes de plus de 8 km :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">d</span> <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">etapes</span> <span class="k">if</span> <span class="n">d</span> <span class="o">&gt;</span> <span class="mi">8</span><span class="p">]</span>
+<span class="go">[12, 9]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">etapes</span>
+<span class="go">[8, 12, 5, 9]</span>
+</code></pre></div></td></tr></table></div>
+<div class="admonition warning">
+<p class="admonition-title">Attention : les limites de ce style en Python</p>
+<ul>
+<li>Python arrête une fonction au bout d'environ 1 000 appels récursifs emboîtés : <code>total_b</code> échoue avec <code>RecursionError</code> sur une liste de 1 000 étapes.</li>
+<li>Chaque <code>distances[1:]</code> recopie presque toute la liste. Pour une liste de <span class="arithmatex">\(n\)</span> éléments, le coût total est en <span class="arithmatex">\(\mathcal{O}(n^2)\)</span>, contre <span class="arithmatex">\(\mathcal{O}(n)\)</span> pour le programme A.</li>
+</ul>
+<p>Les langages conçus pour le style fonctionnel n'ont pas ces défauts.</p>
+</div>
+<p>Le second défaut vient des listes de Python, pas de la récursivité. La liste chaînée du <a href="../SD/C6C1.html">cours C6C1</a> (sections 1.3 et 2) évite la recopie : <code>queue(L)</code> renvoie le reste de la liste sans rien copier. Avec elle, le calcul du total est en <span class="arithmatex">\(\mathcal{O}(n)\)</span> :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">total_chaine</span><span class="p">(</span><span class="n">L</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;L : liste chaînée de nombres (cours C6C1). Renvoie leur somme.&quot;&quot;&quot;</span>
+    <span class="k">if</span> <span class="n">est_vide</span><span class="p">(</span><span class="n">L</span><span class="p">):</span>
+        <span class="k">return</span> <span class="mi">0</span>
+    <span class="k">return</span> <span class="n">tete</span><span class="p">(</span><span class="n">L</span><span class="p">)</span> <span class="o">+</span> <span class="n">total_chaine</span><span class="p">(</span><span class="n">queue</span><span class="p">(</span><span class="n">L</span><span class="p">))</span>
+</code></pre></div></td></tr></table></div>
+<p>Les fonctions <code>cons</code>, <code>tete</code> et <code>queue</code> ne modifient jamais une liste : au chapitre VI, on programmait déjà dans le style fonctionnel.</p>
+<h3 id="33-une-fonction-est-une-valeur">3.3 Une fonction est une valeur<a class="headerlink" href="#33-une-fonction-est-une-valeur" title="Permanent link">⚓︎</a></h3>
+<p>En Première, on a trié une table en écrivant <code>sorted(fruits, key=prix)</code>, où <code>prix</code> est une fonction. On a donc <strong>donné une fonction en argument</strong> à une autre fonction. C'est une idée centrale du style fonctionnel : une fonction est une valeur, comme un nombre ou une liste.</p>
+<p>On peut écrire soi-même une fonction qui en reçoit une autre. On veut par exemple transformer chaque distance en durée de marche. À 4 km/h, une étape de 8 km dure <span class="arithmatex">\(8 / 4 = 2\)</span> heures. Plus généralement, on veut appliquer une fonction <code>f</code> à chaque élément d'une liste <code>t</code>, et ranger les résultats dans une nouvelle liste.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span>
+<span class="normal">8</span>
+<span class="normal">9</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">duree</span><span class="p">(</span><span class="n">distance</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;distance : en km. Renvoie la durée de marche à 4 km/h, en heures.&quot;&quot;&quot;</span>
+    <span class="k">return</span> <span class="n">distance</span> <span class="o">/</span> <span class="mi">4</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">appliquer</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">t</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;f : fonction à un paramètre. t : liste.</span>
+<span class="sd">    Renvoie la nouvelle liste des valeurs f(x), pour chaque x de t.&quot;&quot;&quot;</span>
+    <span class="k">return</span> <span class="p">[</span><span class="n">f</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">t</span><span class="p">]</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="n">appliquer</span><span class="p">(</span><span class="n">duree</span><span class="p">,</span> <span class="n">etapes</span><span class="p">)</span>
+<span class="go">[2.0, 3.0, 1.25, 2.25]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">total_b</span><span class="p">(</span><span class="n">appliquer</span><span class="p">(</span><span class="n">duree</span><span class="p">,</span> <span class="n">etapes</span><span class="p">))</span>
+<span class="go">8.5</span>
+</code></pre></div></td></tr></table></div>
+<p>La dernière ligne enchaîne deux fonctions pour obtenir la durée totale. Le schéma suivant montre ce trajet : les données traversent les fonctions, et chaque étape produit une nouvelle valeur.</p>
+<p><img alt="La liste des distances 8, 12, 5, 9 en kilomètres entre dans « appliquer duree », qui donne la liste des durées 2.0, 3.0, 1.25, 2.25 en heures. Cette liste entre dans « additionner », qui donne le total 8.5 heures." src="img/chaine_de_fonctions.svg" /></p>
+<div class="admonition warning">
+<p class="admonition-title">Attention : <code>duree</code> ou <code>duree(8)</code> ?</p>
+<p><code>duree</code>, sans parenthèses, désigne la fonction elle-même. <code>duree(8)</code> est le <strong>résultat</strong> d'un appel : le nombre 2.0. On écrit donc <code>appliquer(duree, etapes)</code>.</p>
+</div>
+<div class="admonition danger">
+<p class="admonition-title">À ne pas confondre : écrire une fonction, écrire dans le style fonctionnel</p>
+<p>Le mot-clé <code>def</code> ne suffit pas. Le programme A définit une fonction, et cette fonction est même pure ; pourtant il est écrit dans le style <strong>impératif</strong>, car il calcule en modifiant une variable dans une boucle.</p>
+<p>Pour nommer le style, on regarde <strong>comment</strong> le calcul est écrit, pas seulement ce qu'il renvoie.</p>
+</div>
+<details class="info">
+<summary>Hors programme : <code>lambda</code>, <code>map</code>, <code>filter</code> et <code>reduce</code></summary>
+<p>Ces outils ne sont pas cités dans le programme, mais on les rencontre dans beaucoup de codes Python.</p>
+<p><code>lambda</code> écrit une fonction courte sans lui donner de nom. Ici, on trie des informaticiens par année de naissance :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">informaticiens</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">{</span><span class="s2">&quot;nom&quot;</span><span class="p">:</span> <span class="s2">&quot;Alan Turing&quot;</span><span class="p">,</span> <span class="s2">&quot;naissance&quot;</span><span class="p">:</span> <span class="mi">1912</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;nom&quot;</span><span class="p">:</span> <span class="s2">&quot;John von Neumann&quot;</span><span class="p">,</span> <span class="s2">&quot;naissance&quot;</span><span class="p">:</span> <span class="mi">1903</span><span class="p">},</span>
+    <span class="p">{</span><span class="s2">&quot;nom&quot;</span><span class="p">:</span> <span class="s2">&quot;Grace Hopper&quot;</span><span class="p">,</span> <span class="s2">&quot;naissance&quot;</span><span class="p">:</span> <span class="mi">1906</span><span class="p">},</span>
+<span class="p">]</span>
+<span class="n">par_age</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">informaticiens</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">x</span><span class="p">:</span> <span class="n">x</span><span class="p">[</span><span class="s2">&quot;naissance&quot;</span><span class="p">])</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">x</span><span class="p">[</span><span class="s2">&quot;nom&quot;</span><span class="p">]</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">par_age</span><span class="p">]</span>
+<span class="go">[&#39;John von Neumann&#39;, &#39;Grace Hopper&#39;, &#39;Alan Turing&#39;]</span>
+</code></pre></div></td></tr></table></div>
+<p><code>map</code> applique une fonction à chaque élément, comme <code>appliquer</code> ; <code>filter</code> garde les éléments pour lesquels une fonction renvoie <code>True</code>. Toutes deux donnent un résultat que l'on convertit avec <code>list</code>. <code>reduce</code>, du module <code>functools</code>, combine tous les éléments en une seule valeur, à partir d'une valeur de départ :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span>
+<span class="normal">5</span>
+<span class="normal">6</span>
+<span class="normal">7</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="nb">list</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="n">duree</span><span class="p">,</span> <span class="n">etapes</span><span class="p">))</span>
+<span class="go">[2.0, 3.0, 1.25, 2.25]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">list</span><span class="p">(</span><span class="nb">filter</span><span class="p">(</span><span class="k">lambda</span> <span class="n">d</span><span class="p">:</span> <span class="n">d</span> <span class="o">&gt;</span> <span class="mi">8</span><span class="p">,</span> <span class="n">etapes</span><span class="p">))</span>
+<span class="go">[12, 9]</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span><span class="w"> </span><span class="nn">functools</span><span class="w"> </span><span class="kn">import</span> <span class="n">reduce</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">reduce</span><span class="p">(</span><span class="k">lambda</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">:</span> <span class="n">a</span> <span class="o">+</span> <span class="n">b</span><span class="p">,</span> <span class="n">etapes</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<span class="go">34</span>
+</code></pre></div></td></tr></table></div>
+</details>
+<h2 id="4-le-style-objet-confier-les-donnees-a-des-objets">4. 📦 Le style objet : confier les données à des objets<a class="headerlink" href="#4-le-style-objet-confier-les-donnees-a-des-objets" title="Permanent link">⚓︎</a></h2>
+<h3 id="41-le-principe">4.1 Le principe<a class="headerlink" href="#41-le-principe" title="Permanent link">⚓︎</a></h3>
+<p>Le vocabulaire est celui du chapitre V. Un objet possède des <strong>attributs</strong>, qui forment son état, et des <strong>méthodes</strong>, qui permettent de l'utiliser.</p>
+<div class="admonition note">
+<p class="admonition-title">Définition : style objet</p>
+<p>Dans le style <strong>objet</strong>, un programme est un ensemble d'<strong>objets</strong> qui gardent chacun leurs données. Le programme avance en appelant les <strong>méthodes</strong> de ces objets.</p>
+</div>
+<p>On crée une seconde randonnée à partir de la classe du programme C :</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="n">foret</span> <span class="o">=</span> <span class="n">Randonnee</span><span class="p">(</span><span class="s2">&quot;Forêt&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">6</span><span class="p">]:</span>
+    <span class="n">foret</span><span class="o">.</span><span class="n">ajouter_etape</span><span class="p">(</span><span class="n">d</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span>
+<span class="normal">3</span>
+<span class="normal">4</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="n">littoral</span><span class="o">.</span><span class="n">distance_totale</span><span class="p">()</span>
+<span class="go">34</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">foret</span><span class="o">.</span><span class="n">distance_totale</span><span class="p">()</span>
+<span class="go">16</span>
+</code></pre></div></td></tr></table></div>
+<p>Le schéma suivant montre les deux objets. Ils ont les mêmes méthodes, mais chacun a <strong>son propre état</strong> : ajouter une étape à <code>foret</code> ne change rien à <code>littoral</code>.</p>
+<p><img alt="Deux objets Randonnee. L'objet littoral a pour attributs nom, qui vaut Littoral, et _etapes, qui vaut 8, 12, 5, 9. L'objet foret a pour attributs nom, qui vaut Forêt, et _etapes, qui vaut 10, 6. Tous deux ont les méthodes ajouter_etape et distance_totale." src="img/deux_objets_randonnee.svg" /></p>
+<h3 id="42-un-etat-modifie-mais-sous-controle">4.2 Un état modifié, mais sous contrôle<a class="headerlink" href="#42-un-etat-modifie-mais-sous-controle" title="Permanent link">⚓︎</a></h3>
+<p>La méthode <code>ajouter_etape</code> modifie l'objet : c'est un effet de bord, mais il est <strong>voulu</strong>, et son nom l'annonce. Le style objet n'interdit pas les modifications. Il les <strong>range</strong> : on ne change l'état d'un objet qu'en appelant ses méthodes. C'est ce que l'on appelle l'<strong>encapsulation</strong>.</p>
+<p>En Python, rien n'empêche d'écrire <code>littoral._etapes = []</code> depuis l'extérieur. Le souligné initial est une convention : il demande de ne pas le faire (cours C3C1).</p>
+<h2 id="5-reconnaitre-un-paradigme">5. 🏷️ Reconnaître un paradigme<a class="headerlink" href="#5-reconnaitre-un-paradigme" title="Permanent link">⚓︎</a></h2>
+<h3 id="51-les-indices">5.1 Les indices<a class="headerlink" href="#51-les-indices" title="Permanent link">⚓︎</a></h3>
+<div class="admonition tip">
+<p class="admonition-title">Méthode : nommer le paradigme d'un extrait de code</p>
+<p>On se pose ces questions dans l'ordre, et on s'arrête au premier « oui ».</p>
+<ol>
+<li>Le code définit-il une <strong>classe</strong>, ou avance-t-il surtout en créant des objets de cette classe et en appelant leurs méthodes ? → <strong>objet</strong></li>
+<li>Le calcul se fait-il en <strong>modifiant</strong> des variables, une liste ou un dictionnaire, souvent dans une boucle ? → <strong>impératif</strong></li>
+<li>Le calcul se fait-il <strong>sans rien modifier</strong>, par récursivité, par compréhension ou en donnant une fonction à une autre ? → <strong>fonctionnel</strong></li>
+</ol>
+<p>On justifie toujours en citant un élément du code : « Ce code est impératif, car la variable <code>total</code> est modifiée à chaque tour de boucle. »</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Attention : un appel de méthode ne suffit pas</p>
+<p>Un programme qui écrit <code>resultat.append(x)</code> dans une boucle utilise un objet de Python, une liste. Mais il s'organise autour d'une boucle et d'une variable modifiée : il est impératif.</p>
+</div>
+<h3 id="52-plusieurs-paradigmes-dans-un-meme-programme">5.2 Plusieurs paradigmes dans un même programme<a class="headerlink" href="#52-plusieurs-paradigmes-dans-un-meme-programme" title="Permanent link">⚓︎</a></h3>
+<p>Les styles se mélangent. Le programme suivant utilise la classe <code>Randonnee</code> et classe trois randonnées, de la plus courte à la plus longue.</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"> 1</span>
+<span class="normal"> 2</span>
+<span class="normal"> 3</span>
+<span class="normal"> 4</span>
+<span class="normal"> 5</span>
+<span class="normal"> 6</span>
+<span class="normal"> 7</span>
+<span class="normal"> 8</span>
+<span class="normal"> 9</span>
+<span class="normal">10</span>
+<span class="normal">11</span>
+<span class="normal">12</span>
+<span class="normal">13</span>
+<span class="normal">14</span>
+<span class="normal">15</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">distance</span><span class="p">(</span><span class="n">r</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot;r : objet Randonnee. Renvoie sa distance totale, en km.&quot;&quot;&quot;</span>
+    <span class="k">return</span> <span class="n">r</span><span class="o">.</span><span class="n">distance_totale</span><span class="p">()</span>
+
+
+<span class="n">donnees</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;Littoral&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mi">8</span><span class="p">,</span> <span class="mi">12</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">9</span><span class="p">],</span> <span class="s2">&quot;Forêt&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mi">10</span><span class="p">,</span> <span class="mi">6</span><span class="p">],</span> <span class="s2">&quot;Sommet&quot;</span><span class="p">:</span> <span class="p">[</span><span class="mi">7</span><span class="p">,</span> <span class="mi">11</span><span class="p">]}</span>
+
+<span class="n">randonnees</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">nom</span> <span class="ow">in</span> <span class="n">donnees</span><span class="p">:</span>
+    <span class="n">r</span> <span class="o">=</span> <span class="n">Randonnee</span><span class="p">(</span><span class="n">nom</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">donnees</span><span class="p">[</span><span class="n">nom</span><span class="p">]:</span>
+        <span class="n">r</span><span class="o">.</span><span class="n">ajouter_etape</span><span class="p">(</span><span class="n">d</span><span class="p">)</span>
+    <span class="n">randonnees</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">r</span><span class="p">)</span>
+
+<span class="n">classement</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">randonnees</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="n">distance</span><span class="p">)</span>
+</code></pre></div></td></tr></table></div>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal">1</span>
+<span class="normal">2</span></pre></div></td><td class="code"><div><pre><span></span><code><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">r</span><span class="o">.</span><span class="n">nom</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">classement</span><span class="p">]</span>
+<span class="go">[&#39;Forêt&#39;, &#39;Sommet&#39;, &#39;Littoral&#39;]</span>
+</code></pre></div></td></tr></table></div>
+<ul>
+<li>Lignes 10 et 12 : style <strong>objet</strong>. On crée des objets et on appelle leurs méthodes.</li>
+<li>Lignes 8, 9, 11 et 13 : style <strong>impératif</strong>. Des boucles remplissent peu à peu chaque objet, puis la liste <code>randonnees</code>.</li>
+<li>Ligne 15 : style <strong>fonctionnel</strong>. On donne la fonction <code>distance</code> à <code>sorted</code>, qui renvoie une nouvelle liste sans modifier <code>randonnees</code>.</li>
+</ul>
+<p>Même à l'intérieur de la classe, la méthode <code>distance_totale</code> contient une boucle : elle est écrite dans le style impératif. Quand on demande <strong>le</strong> paradigme d'un programme, on donne donc celui qui l'organise.</p>
+<h2 id="6-choisir-un-paradigme">6. ⚖️ Choisir un paradigme<a class="headerlink" href="#6-choisir-un-paradigme" title="Permanent link">⚓︎</a></h2>
+<p>Aucun paradigme n'est meilleur que les autres, et les trois permettent de résoudre les mêmes problèmes. Mais selon le <strong>champ d'application</strong> du programme, l'un d'eux est souvent plus simple à écrire, à tester ou à faire évoluer.</p>
+<table>
+<thead>
+<tr>
+<th>Ce que doit faire le programme</th>
+<th>Paradigme conseillé</th>
+<th>Pourquoi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exécuter une suite d'actions : script court, pilotage d'un capteur, tri d'un grand tableau sur place</td>
+<td><strong>impératif</strong></td>
+<td>on décrit les actions dans l'ordre, et on modifie la mémoire sans copier les données</td>
+</tr>
+<tr>
+<td>Transformer des données : filtrer, convertir, trier, calculer des statistiques</td>
+<td><strong>fonctionnel</strong></td>
+<td>les données de départ sont conservées, et chaque fonction se teste seule</td>
+</tr>
+<tr>
+<td>Faire vivre de nombreuses entités qui ont chacune un état : jeu, interface graphique, gestion d'un stock, structure de données</td>
+<td><strong>objet</strong></td>
+<td>chaque objet garde son état, et l'on peut répartir le travail classe par classe</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition tip">
+<p class="admonition-title">Méthode : justifier un choix</p>
+<p>On relie une <strong>caractéristique du programme</strong> à une <strong>qualité du paradigme</strong> : « Je choisis le style … parce que le programme doit …, et que ce style permet de … »</p>
+<p>Par exemple : « Je choisis le style objet parce que le jeu contient beaucoup de personnages, et que ce style permet à chacun de garder ses propres points de vie. »</p>
+</div>
+<p>Dans un vrai projet, on choisit souvent un style par <strong>partie</strong> : des objets pour les entités, des fonctions pures pour les calculs, une boucle pour le programme principal. C'est ce que fait le <a href="C12TP1.html">TP Chronométrer un trail</a>.</p>
+<h2 id="7-synthese">7. 🧠 Synthèse<a class="headerlink" href="#7-synthese" title="Permanent link">⚓︎</a></h2>
+<div class="admonition abstract">
+<p class="admonition-title">À retenir</p>
+<ul>
+<li>Un <strong>paradigme</strong> est une façon d'organiser un programme. Un même langage, et même un seul programme, peut en utiliser plusieurs.</li>
+<li><strong>Impératif</strong> : des instructions modifient des variables ; affectations et boucles.</li>
+<li><strong>Fonctionnel</strong> : des fonctions pures calculent de nouvelles valeurs sans rien modifier ; récursivité, compréhension, fonction donnée en argument.</li>
+<li><strong>Objet</strong> : des objets gardent chacun leur état, et on les utilise par leurs méthodes.</li>
+<li>Une fonction a un <strong>effet de bord</strong> si elle modifie quelque chose en dehors d'elle. Si <code>t</code> est une liste, <code>t.sort()</code> la modifie, alors que <code>sorted(t)</code> en crée une nouvelle.</li>
+<li>Une fonction <strong>pure</strong> n'a pas d'effet de bord, et renvoie toujours la même valeur pour les mêmes arguments.</li>
+<li>On <strong>choisit</strong> selon le programme : suite d'actions, transformation de données, ou entités qui ont un état.</li>
+</ul>
+</div>
+<h2 id="8-pour-sentrainer">8. 📝 Pour s'entraîner<a class="headerlink" href="#8-pour-sentrainer" title="Permanent link">⚓︎</a></h2>
+<ul>
+<li>La <a href="C12E1.html">série 1</a>, sur papier : reconnaître un paradigme, repérer un effet de bord, choisir.</li>
+<li>La <a href="C12E2.html">série 2</a>, sur machine : écrire un même traitement dans plusieurs styles.</li>
+<li>Le <a href="C12TP1.html">TP Chronométrer un trail</a> utilise les trois styles dans un même programme.</li>
+<li>Pour aller plus loin : <a href="../../perso/videos.html#guido">le créateur de Python explique</a> pourquoi Python n'est pas, pour lui, un langage fonctionnel.</li>
+</ul>
+  
+  
 
 
 
 
 
 
+  
+  
 
 
+  
 
 
-
-
-                
+  
 
 <script src="../../pyodide-mkdocs/ide.js"></script> 
 

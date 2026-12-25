@@ -4706,12 +4706,12 @@
   
   
     <li class="md-nav__item">
-      <a href="../LP2/C12E2.html" class="md-nav__link">
+      <a href="../LP2/C12E1.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    ✏️ Exercices - Série 1
+    ✏️ Exercices 1: Reconnaître et choisir
     
   </span>
   
@@ -4729,12 +4729,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../LP2/C12E1.html" class="md-nav__link">
+      <a href="../LP2/C12E2.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
-    ✏️ Exercices - Série 2
+    ✏️ Exercices 2: Programmer
+    
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../LP2/C12TP1.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    💻 TP: Chronométrer un trail
     
   </span>
   
@@ -6738,7 +6761,7 @@
 <p>Pour choisir entre les deux dernières, on se pose une seule question : <strong>retrouve-t-on plusieurs fois le même sous-problème ?</strong> Dans le tri fusion, les deux moitiés du tableau sont différentes : garder les résultats ne servirait à rien.</p>
 <h2 id="5-retour-au-chapitre-xii-a-t-on-le-droit-de-garder-un-resultat">5. 🔁 Retour au chapitre XII : a-t-on le droit de garder un résultat ?<a class="headerlink" href="#5-retour-au-chapitre-xii-a-t-on-le-droit-de-garder-un-resultat" title="Permanent link">⚓︎</a></h2>
 <p>La mémoïsation suppose que la fonction donne toujours <strong>le même résultat pour les mêmes entrées</strong>. C'est vrai de <code>fib</code> : <code>fib(10)</code> vaut 55, aujourd'hui comme demain.</p>
-<p>Ce ne serait pas vrai d'une fonction qui simule un lancer de dé, ou qui lit l'heure : relire l'ancien résultat donnerait une réponse fausse. Le <a href="../LP2/C12C1.html">cours sur la programmation fonctionnelle</a> étudie les fonctions <strong>sans effet de bord</strong>. Ce sont celles dont on peut garder les résultats sans risque.</p>
+<p>Ce ne serait pas vrai d'une fonction qui simule un lancer de dé, ou qui lit l'heure : relire l'ancien résultat donnerait une réponse fausse. Le <a href="../LP2/C12C1.html">cours sur les paradigmes de programmation</a> étudie les fonctions <strong>pures</strong> : elles n'ont pas d'effet de bord, et renvoient toujours la même valeur pour les mêmes arguments. Ce sont celles dont on peut garder les résultats sans risque.</p>
 <details class="info">
 <summary>Pour aller plus loin : d'où vient le nom ?</summary>
 <p>La méthode a été mise au point dans les années 1950 par le mathématicien américain Richard Bellman. Le mot « programmation » n'y désigne pas l'écriture d'un programme, mais une planification, comme dans « la programmation d'un festival ». L'algorithme de routage du chapitre IX, celui du protocole RIP, porte aussi son nom : on l'appelle l'algorithme de Bellman-Ford.</p>
